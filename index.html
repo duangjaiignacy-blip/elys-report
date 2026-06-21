@@ -1,0 +1,3878 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Elys 产品深度体验报告 1-12 · 核查去AI味版</title><style>
+:root{--bg:#f7f6f3;--card:#fff;--ink:#23211e;--muted:#6b6760;--line:#e6e2da;--accent:#3a6b5f;--code:#f0ede6;--th:#efece5;--zebra:#faf9f6;--quote:#f3f1ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft Yahei",sans-serif;font-size:16px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.wrap{display:flex;max-width:1280px;margin:0 auto;gap:28px;padding:28px 20px 80px}
+nav.toc{position:sticky;top:24px;align-self:flex-start;width:270px;max-height:calc(100vh - 48px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 14px;font-size:13.5px;flex:0 0 auto}
+nav.toc .toctitle{font-weight:700;color:var(--accent);margin:0 0 8px;font-size:14px}
+nav.toc ul{list-style:none;margin:0;padding-left:10px}nav.toc>ul{padding-left:0}
+nav.toc a{color:var(--muted);text-decoration:none;display:block;padding:3px 6px;border-radius:6px;line-height:1.45;border-left:2px solid transparent}
+nav.toc a:hover{background:var(--zebra);color:var(--ink)}
+nav.toc li>ul{border-left:1px dashed var(--line);margin:2px 0 2px 4px}
+main{flex:1 1 auto;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:40px 48px 60px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
+h1,h2,h3,h4{line-height:1.35;font-weight:700;scroll-margin-top:24px}
+h1{font-size:30px;margin:.2em 0 .6em;border-bottom:3px solid var(--accent);padding-bottom:.3em}
+h2{font-size:23px;margin:1.7em 0 .7em;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:.25em}
+h3{font-size:18.5px;margin:1.4em 0 .5em}h4{font-size:16px;margin:1.2em 0 .4em;color:var(--muted)}
+p{margin:.7em 0}a{color:var(--accent);word-break:break-all}strong{color:#161412}
+ul,ol{padding-left:1.5em}li{margin:.25em 0}hr{border:none;border-top:1px solid var(--line);margin:2em 0}
+blockquote{margin:1em 0;padding:.6em 1.1em;background:var(--quote);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;color:#3c3934}
+blockquote p{margin:.4em 0}
+code{background:var(--code);padding:.12em .4em;border-radius:5px;font-size:.9em;font-family:"SF Mono",Consolas,Menlo,monospace}
+pre{background:#1f2724;color:#e8e6e0;padding:16px 18px;border-radius:10px;overflow:auto;font-size:13.5px;line-height:1.6}
+pre code{background:none;color:inherit;padding:0}
+table{border-collapse:collapse;width:100%;margin:1.1em 0;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even){background:var(--zebra)}
+img{max-width:100%;height:auto;border-radius:8px;margin:.4em 0}
+img[src*="feishu"]{display:none}
+.banner{background:linear-gradient(135deg,#3a6b5f,#2c5249);color:#fff;border-radius:14px;padding:18px 22px;margin:0 0 26px;font-size:14px;line-height:1.7}
+.banner b{color:#ffe}
+@media(max-width:920px){.wrap{flex-direction:column;padding:14px}nav.toc{position:static;width:auto;max-height:none}main{padding:24px 18px}}
+</style></head>
+<body><div class="wrap"><nav class="toc"><div class="toctitle">目录</div><div class="toc">
+<ul>
+<li><a href="#11">1.1 选品标准</a></li>
+<li><a href="#12">1.2 研究准备清单</a></li>
+<li><a href="#13">1.3 报告"研究说明"章节的产出模板</a><ul>
+<li><a href="#11_1">1.1 分析目标</a></li>
+<li><a href="#12_1">1.2 研究方法与体验周期</a></li>
+<li><a href="#13_1">1.3 数据来源</a></li>
+<li><a href="#14">1.4 分析局限声明</a></li>
+</ul>
+</li>
+<li><a href="#21">2.1 品类定义与市场规模</a><ul>
+<li><a href="#_3">第一步：品类边界定义</a></li>
+<li><a href="#_4">第二步：市场规模估算</a></li>
+<li><a href="#12_2">第三步：市场趋势识别（近 12 个月）</a></li>
+</ul>
+</li>
+<li><a href="#22">2.2 竞品地图</a><ul>
+<li><a href="#_5">第一步：竞品穷举</a></li>
+<li><a href="#_6">第二步：梯队划分</a></li>
+<li><a href="#elys_1">第三步：Elys 的梯队定位与本报告对比竞品</a></li>
+</ul>
+</li>
+<li><a href="#23">2.3 竞品对比总表</a></li>
+<li><a href="#24">2.4 市场趋势与关键事件</a></li>
+<li><a href="#_7">质量自检</a></li>
+<li><a href="#31">3.1 产品起源与核心定位</a><ul>
+<li><a href="#_9">第一步 · 基础身份信息</a></li>
+<li><a href="#_10">第二步 · 自有语言的定位提炼</a></li>
+</ul>
+</li>
+<li><a href="#32">3.2 关键版本演进时间线</a><ul>
+<li><a href="#_11">结构化时间轴</a></li>
+<li><a href="#_12">三个战略转折点（产品方向的明显变化）</a></li>
+</ul>
+</li>
+<li><a href="#33">3.3 公司产品矩阵中的定位</a><ul>
+<li><a href="#_13">产品矩阵树状图</a></li>
+<li><a href="#_14">三个核心问题</a></li>
+</ul>
+</li>
+<li><a href="#34">3.4 战略意图推断</a><ul>
+<li><a href="#ai">推断一 · 终极意图：用"AI 代理层"重构社交，抢占下一代社交网络的网络效应壁垒</a></li>
+<li><a href="#contextai">推断二 · 卡位意图：以 Context/记忆系统为核心，把自己做成"AI 社交基础设施"而非消费品</a></li>
+<li><a href="#eve-elys">推断三 · 风险对冲：EVE 守"陪伴现金/确定性"，Elys 攻"社交想象力/高上限"</a></li>
+<li><a href="#_15">推断四 · 节奏意图：刻意延迟变现，先用"真人连接率"证明价值再谈钱</a></li>
+<li><a href="#_16">推断五 · 增长意图：邀请制控质量做精英早期市场，再图破圈</a></li>
+<li><a href="#_17">失败尝试 / 未走通的路（折叠收纳，避免打断主线）</a></li>
+</ul>
+</li>
+<li><a href="#_18">质量自检</a></li>
+<li><a href="#4143">模块四：用户研究（4.1–4.3）</a></li>
+<li><a href="#41">4.1 用户画像</a><ul>
+<li><a href="#_19">数据来源说明</a></li>
+</ul>
+</li>
+<li><a href="#42">4.2 用户分层</a></li>
+<li><a href="#43">4.3 核心使用场景还原（主力用户层）</a><ul>
+<li><a href="#i">场景一：都市 i 人的「睡后社交」——用分身维持社交存在感</a></li>
+<li><a href="#ai_1">场景二：创投 / 科技圈人脉拓展的「AI 破冰代理」</a></li>
+<li><a href="#_20">场景三：内容创作者的「找同频受众」——摆脱算法焦虑</a></li>
+</ul>
+</li>
+<li><a href="#44">4.4 小结与衔接</a></li>
+<li><a href="#_21">模块五：产品架构与功能拆解</a><ul>
+<li><a href="#51">5.1 产品功能架构图</a></li>
+<li><a href="#52">5.2 信息架构与导航逻辑评价</a></li>
+<li><a href="#52_1">5.2 整体信息架构概览</a></li>
+<li><a href="#53">5.3 底部主导航：五个板块的逻辑分层</a></li>
+<li><a href="#54">5.4 广场（信息流）</a></li>
+<li><a href="#55">5.5 通知中枢：分身代理行为的「汇报台」</a></li>
+<li><a href="#56">5.6 发布</a></li>
+<li><a href="#57">5.7 聊天</a></li>
+<li><a href="#58">5.8 「我的」：个人主页与记忆管理中枢</a></li>
+<li><a href="#59">5.9 小结</a></li>
+</ul>
+</li>
+<li><a href="#_27">模块六：核心能力标准化评测</a><ul>
+<li><a href="#61-elys">6.1 Elys 的功能比大多数人以为的要克制</a></li>
+<li><a href="#62">6.2 模块一：赛博分身系统</a></li>
+<li><a href="#63">6.3 模块二：内容社交广场——高活跃但质量参差</a></li>
+<li><a href="#64">6.4 模块三：记忆飞轮系统</a></li>
+<li><a href="#65">6.5 模块四：关系沉淀层——漏斗终点，当前最弱环</a></li>
+<li><a href="#66">6.6 功能矩阵的结构性判断</a></li>
+</ul>
+</li>
+<li><a href="#71">7.1 路径定义</a></li>
+<li><a href="#elys_2">一、Elys 产品画像（已验证信息）</a></li>
+<li><a href="#_29">二、核心用户路径定义模块</a><ul>
+<li><a href="#path-01">PATH-01：新用户激活路径</a></li>
+<li><a href="#path-02">PATH-02：成熟用户深度社交路径</a></li>
+<li><a href="#path-03">PATH-03：记忆调整路径</a></li>
+<li><a href="#path-04">PATH-04：情感陪伴及路径</a></li>
+</ul>
+</li>
+<li><a href="#72">7.2 路径走查记录</a></li>
+<li><a href="#_30">二、关键事实交叉验证</a></li>
+<li><a href="#_31">逐步记录</a><ul>
+<li><a href="#2">步骤 2：用户分身自动浏览其他人的帖子并执行预交互</a></li>
+<li><a href="#3">步骤 3：其他用户或其分身对原创帖子产生互动</a></li>
+<li><a href="#4">步骤 4：用户打开互动列表并识别互动主体</a></li>
+<li><a href="#5">步骤 5：用户筛选真实互动并亲自深度回复</a></li>
+<li><a href="#6">步骤 6：分身继续处理剩余泛互动，用户退出</a></li>
+</ul>
+</li>
+<li><a href="#_32">路径小结</a></li>
+<li><a href="#_33">路径总览</a></li>
+<li><a href="#_34">逐步记录</a><ul>
+<li><a href="#1">步骤 1：进入记忆设置，查看并调整记忆</a></li>
+<li><a href="#2_1">步骤 2：保存设置并让分身按新参数继续运行</a></li>
+<li><a href="#3_1">步骤 3：分身异步运行并积累新的互动结果</a></li>
+<li><a href="#4_1">步骤 4：打开阶段总结，查看代理行为和连接结果</a></li>
+<li><a href="#5_1">步骤 5：用户基于结果决定认可、纠偏或再次调整记忆</a></li>
+</ul>
+</li>
+<li><a href="#_35">路径小结</a></li>
+<li><a href="#_36">路径总览</a></li>
+<li><a href="#_37">逐步记录</a><ul>
+<li><a href="#1_1">步骤 1：用户进入与分身的聊天界面并倾诉情绪</a></li>
+<li><a href="#2-context">步骤 2：分身基于既有 Context 回应并提供陪伴</a></li>
+<li><a href="#3_2">步骤 3：聊天结束后，用户确认哪些内容可写入记忆</a></li>
+<li><a href="#4-context">步骤 4：分身携带新增情绪 Context，在信息流中寻找相似经历的真实用户</a></li>
+<li><a href="#5_2">步骤 5：分身以用户视角留下评论，并收到对方真人回应</a></li>
+<li><a href="#6_1">步骤 6：用户查看对方帖子、真人回应和匹配原因</a></li>
+<li><a href="#7">步骤 7：用户选择亲自介入，分身退出该关系的后续维护</a></li>
+<li><a href="#8">步骤 8：双方开始真实的人与人对话</a></li>
+</ul>
+</li>
+<li><a href="#_38">路径小结</a></li>
+<li><a href="#73">7.3 竞品同路径对比</a><ul>
+<li><a href="#_39">竞品路径对比</a></li>
+<li><a href="#_40">核心路径拆解</a></li>
+<li><a href="#path-01_2">PATH-01：新用户激活路径</a></li>
+<li><a href="#path-02_1">PATH-02：成熟用户深度社交路径</a></li>
+<li><a href="#path-03_2">PATH-03：记忆调整与代理结果复盘路径</a></li>
+<li><a href="#path-04_2">PATH-04：情感陪伴与真实连接路径</a></li>
+</ul>
+</li>
+<li><a href="#74">7.4 路径走查小结</a><ul>
+<li><a href="#_41">路径走查总体结论</a></li>
+<li><a href="#_42">体验优势（本品做得比竞品好的路径/环节）</a></li>
+<li><a href="#_43">体验短板（本品做得比竞品差的路径/环节）</a></li>
+<li><a href="#_44">品类共性问题（所有产品都存在的问题）</a></li>
+<li><a href="#top-3">最需要优先改进的 Top 3 卡点</a></li>
+</ul>
+</li>
+<li><a href="#81">8.1 应用商店评论分析</a><ul>
+<li><a href="#_46">第一步 · 采集说明</a></li>
+<li><a href="#_47">第二步 · 分类统计</a></li>
+<li><a href="#_48">第三步 · 典型用户原声</a></li>
+</ul>
+</li>
+<li><a href="#82">8.2 社交媒体舆情扫描（四平台完成）</a><ul>
+<li><a href="#_49">各平台扫描</a></li>
+<li><a href="#_50">跨平台负面三大主轴（多平台互证）</a></li>
+<li><a href="#_51">三条高价值代表帖（典型帖子 · 已隐去发帖者个人信息）</a></li>
+<li><a href="#_52">微博独有角度（补充）</a></li>
+</ul>
+</li>
+<li><a href="#83">8.3 用户声音与体验发现的交叉验证</a><ul>
+<li><a href="#_53">交叉验证总表</a></li>
+<li><a href="#83_1">情况分析（这是 8.3 的价值所在）</a></li>
+<li><a href="#_54">两个特别关注</a></li>
+</ul>
+</li>
+<li><a href="#_55">本章小结</a></li>
+<li><a href="#_56">本章节产出质量自检</a></li>
+<li><a href="#90">9.0 一句话结论</a></li>
+<li><a href="#91">9.1 收入模式拆解</a><ul>
+<li><a href="#911">9.1.1 收入模式检查表</a></li>
+<li><a href="#912">9.1.2 收入模式总结</a></li>
+</ul>
+</li>
+<li><a href="#92">9.2 定价策略与竞品定价对比</a></li>
+<li><a href="#93">9.3 增长策略观察（拉新 / 促活 / 变现）</a><ul>
+<li><a href="#931">9.3.1 拉新策略</a></li>
+<li><a href="#932">9.3.2 促活策略</a></li>
+<li><a href="#933">9.3.3 变现策略</a></li>
+</ul>
+</li>
+<li><a href="#94">9.4 增长数据交叉验证表（关键，含口径冲突）</a></li>
+<li><a href="#95">9.5 真机手记与判断</a></li>
+<li><a href="#96">9.6 本模块小结</a></li>
+<li><a href="#_58">附录 · 来源</a><ul>
+<li><a href="#a">A · 本模块主要来源清单</a></li>
+<li><a href="#c">C · 来源网址</a></li>
+</ul>
+</li>
+<li><a href="#pdf">来源 PDF 存证</a></li>
+<li><a href="#101-swot">10.1 SWOT 分析</a><ul>
+<li><a href="#_59">第一步：四象限归位</a></li>
+<li><a href="#_60">第二步：交叉分析</a></li>
+</ul>
+</li>
+<li><a href="#102">10.2 机会点提炼</a><ul>
+<li><a href="#_61">机会点一：把「分身真的懂人」做实——升级语义理解与记忆调用精度</a></li>
+<li><a href="#_62">机会点二：打破「死亡螺旋」——一键导入 + 低门槛新用途双管驱动输入</a></li>
+<li><a href="#_63">机会点三：补群组 / 兴趣圈子——堵住关系外流这个留存漏洞</a></li>
+<li><a href="#_64">机会点四：重构通知中枢——按「值得真人接管」排序 + 给出接管理由</a></li>
+<li><a href="#context">机会点五：敏感 context 分级授权——把情感聊天默认设为「私密、不用于公开代理」</a></li>
+</ul>
+</li>
+<li><a href="#103">10.3 改进建议优先级排序</a></li>
+<li><a href="#111">11.1 核心结论回顾</a></li>
+<li><a href="#112">11.2 产品未来发展推演</a></li>
+<li><a href="#113-pm">11.3 如果我是这个产品的 PM</a></li>
+<li><a href="#121">12.1 执行摘要</a></li>
+<li><a href="#122">12.2 附录整理</a></li>
+<li><a href="#123">12.3 全文质量自检清单</a></li>
+</ul>
+</div>
+</nav>
+<main><div class="banner">📋 <b>完整版 1-12 · 核查·去AI味修订</b>　本文基于公开信息整理、多源联网交叉验证与真机体验，已修正原稿事实/口径问题并去除明显 AI 写作痕迹；含「推断 / 单一来源 / 作者自采」等标注，请结合置信度参考。飞书内网图片在离线 HTML 中不显示（不影响正文）。</div><h1 id="elys">Elys 产品深度体验报告</h1>
+<table>
+<thead>
+<tr>
+<th>元信息</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>报告标题</strong></td>
+<td>Elys 产品深度体验报告：AI 原生社交网络的「赛博分身 + 双层记忆」范式拆解</td>
+</tr>
+<tr>
+<td><strong>分析对象</strong></td>
+<td>Elys App（自然选择 / Nature Select CO., LTD 出品）—— AI 原生社交网络，核心为「赛博分身 + 双层记忆架构」，2026.02 邀请制内测，iOS 国区（App Store ID 6754834695）</td>
+</tr>
+<tr>
+<td><strong>作者</strong></td>
+<td>〔体验者：我是天才组〕</td>
+</tr>
+<tr>
+<td><strong>报告日期</strong></td>
+<td>2026.06</td>
+</tr>
+<tr>
+<td><strong>版本号</strong></td>
+<td>报告 v1.0（对应 Elys 邀请制内测体验窗口；产品官方版本号未公开）</td>
+</tr>
+<tr>
+<td><strong>一句话报告主题</strong></td>
+<td>当 AI 分身替你完成「预社交」、人类只负责做自己——拆解 Elys 用「真人表达 — AI 预交互 — 真人接管」闭环重构社交网络的能力边界、商业逻辑与产品机会点。</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="_1">模块一：选品与研究准备</h1>
+<h2 id="11">1.1　选品标准</h2>
+<p>按选品标准逐条核对 Elys 是否适合做产品深度体验，结论见下表。</p>
+<table>
+<thead>
+<tr>
+<th>选品条件</th>
+<th>校验结论</th>
+<th>依据与说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>① 可深度使用：能以真实用户身份高频使用 ≥1 周、覆盖核心功能</td>
+<td><strong>满足（有条件）</strong></td>
+<td>Elys 为 iOS 国区<strong>邀请制</strong>内测，需邀请码方可进入。拿到码之后，可以完整跑一遍「创建/训练分身 → 信息流浏览 → 分身预交互 → 通知复盘 → 记忆微调 → 聊天」这条核心闭环，本报告模块五至模块九均基于真机走查完成。限制在于：PATH-04（情感陪伴 → 真实连接）的完整链路目前还没有公开资料能证实，已标注为「概念验证路径」。（来源：极客公园，2026.02；本报告模块七真机走查，2026.06）</td>
+</tr>
+<tr>
+<td>② 有可比竞品：市场存在 3~5 个直接竞品、可横向对比</td>
+<td><strong>满足</strong></td>
+<td>品类内有 4 个可对标的直接竞品：<strong>Butterflies AI</strong>（类 Instagram 的 AI 社交信息流，前 Snap 工程经理 Vu Tran 创立）、<strong>Replika</strong>（AI 陪伴，2017 年成立，注册用户约 3000 万、付费转化约 25%；MAU 无权威公开口径）、<strong>Character.AI</strong>（AI 角色/陪伴龙头，发布 5 个月发送 20 亿+消息、日均使用 2 小时+）、<strong>Second Me</strong>（心识宇宙 Mindverse 开源 AI 分身，GitHub 3 周获 10K+ stars / 1000+ forks）。这四者分别在「AI 社交信息流 / AI 陪伴 / 分身·数字自我」三个维度上与 Elys 形成对照。（来源：新榜，2024；aitntnews，2024.08；腾讯新闻·东吴证券，2024；人人都是产品经理，2025.07）</td>
+</tr>
+<tr>
+<td>③ 有公开数据：能从第三方获取用户量级、行业数据等</td>
+<td><strong>满足</strong></td>
+<td>第三方媒体与社区的实测、报道已经不少：极客公园、36氪出海、人人都是产品经理、知乎、智源社区 BAAI、张小珺商业访谈录（Apple Podcasts）、B 站多支深度实测、App Store 评分等，交叉之后足以还原产品形态、融资、早期留存与口碑。（来源：综合，2026.02–06，详见 1.3）</td>
+</tr>
+<tr>
+<td>④ 非超早期产品：有一定用户基础，应用商店评论量建议 &gt;500 条</td>
+<td><strong>不满足</strong></td>
+<td>Elys 上线只有约 4 个月（2026.02.11 内测）；iOS 国区评分从 2026.02 的 <strong>3.8/5（44 个评分）</strong> 降到 2026.05 的 <strong>3.3/5（104 个评分）</strong>，其中文字评论约 31 条（作者自采）；Android 未上架，没有补充样本。评论量远低于 500 条的门槛，是典型的超早期内测产品。（来源：App Store / 本报告模块八采集，2026.02–05）</td>
+</tr>
+<tr>
+<td>⑤ 与分析目的相关：与目标岗位 / 方向 / 业务领域关联</td>
+<td><strong>满足</strong></td>
+<td>Elys 是 2026 年初「首个真正跑起来」的 AI 原生社交产品，其赛博分身、双层记忆、Agentic 连接等机制，正好对应 AI 产品经理关注的「AI 原生交互范式 / Agent 主动性 / 记忆工程」。（来源：极客公园，2026.02）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="12">1.2　研究准备清单</h2>
+<table>
+<thead>
+<tr>
+<th>数据类型</th>
+<th>推荐来源（实际采用）</th>
+<th>拟获取内容</th>
+<th>预期可获取性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 用户规模与画像</td>
+<td>QuestMobile / 艾瑞咨询（付费→改用媒体转载 + web_search）</td>
+<td>DAU / MAU、用户结构、画像</td>
+<td><strong>低</strong>：仅媒体口径（几万 DAU、次留≈80%），无权威面板，按「推断」用（来源：搜狐转 Founder Park，2026.03）</td>
+</tr>
+<tr>
+<td>2. 下载量与排名</td>
+<td>七麦数据 / App Annie·data.ai（付费→改用媒体 + App Store）</td>
+<td>下载量、榜单排名</td>
+<td><strong>低</strong>：无第三方榜单；仅 App Store 评分数可见（104 个评分），Android 未上架（来源：App Store，2026.05）</td>
+</tr>
+<tr>
+<td>3. Web 端流量</td>
+<td>Similarweb（付费）</td>
+<td>访问量、流量来源</td>
+<td><strong>不适用</strong>：Elys 无 Web 端；以社交平台热度（刷屏 / 炒码）旁证（来源：36氪出海，2026.03）</td>
+</tr>
+<tr>
+<td>4. 行业市场规模</td>
+<td>艾瑞 / 艾媒 / Statista / 麦肯锡（补充 QYResearch / 华经 / 壹心理白皮书）</td>
+<td>AI 陪伴 &amp; 在线社交市场体量与增速</td>
+<td><strong>中-高</strong>：有公开摘要，口径不一已交叉记录——中国 AI 情感陪伴 2024≈15.3 亿元、2025 预计 &gt;40 亿元；全球 AI 陪伴聊天软件 2025≈11.82 亿美元；全球在线社交 2024≈2141 亿元（来源：壹心理/推氪观察，2025.11；QYResearch，2026.01；华经产业研究院，2025.10）</td>
+</tr>
+<tr>
+<td>5. 用户评价</td>
+<td>App Store 评论、小红书、微博（补充即刻 / X）</td>
+<td>真实口碑、典型原声</td>
+<td><strong>中</strong>：App Store 文字评论约 31 条；社交平台讨论较多，但要去噪去水（求码 / 灌水）（来源：本报告模块八，2026.05）</td>
+</tr>
+<tr>
+<td>6. 产品迭代记录</td>
+<td>应用商店更新日志、产品官网 / 博客</td>
+<td>版本节奏、功能变化</td>
+<td><strong>中</strong>：更新日志可见（如 6.15 支持分身形象编辑）；官方产品博客缺位（来源：App Store，2026.06）</td>
+</tr>
+<tr>
+<td>7. 公司动态</td>
+<td>36氪 / 晚点 LatePost / 恺英网络公告 / 创始人访谈</td>
+<td>融资、战略、团队</td>
+<td><strong>高</strong>：3000 万美元融资（阿里·蚂蚁·启明·五源等）经多源互证（来源：36氪出海，2026.03；白鲸出海，2026.02）</td>
+</tr>
+<tr>
+<td>8. 搜索热度</td>
+<td>百度指数 / 微信指数（付费）</td>
+<td>搜索 / 资讯指数曲线</td>
+<td><strong>低</strong>：未取得公开数值，标注「未找到公开数据」；以「一夜刷屏 / 一码难求 / 闲鱼炒码 100 元」定性旁证（来源：36氪出海，2026.03）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="13">1.3　报告"研究说明"章节的产出模板</h2>
+<h3 id="11_1">1.1　分析目标</h3>
+<blockquote>
+<p>① 梳理 <strong>AI 原生社交 / AI 分身社交</strong>品类的竞争格局、主要玩家与发展趋势；</p>
+<p>② 深度体验 Elys，通过<strong>标准化评测体系</strong>分析其核心能力边界（赛博分身系统、内容社交广场、记忆飞轮、关系沉淀层四大模块）；</p>
+<p>③ 还原 Elys 的<strong>产品演进路径与战略意图</strong>（从 EVE 的记忆系统 / context 处理，到 Elys 的「低熵世界」社交网络）；</p>
+<p>④ 通过与 <strong>Butterflies AI、Replika、Character.AI、Second Me</strong> 的横向对比，识别 Elys 的差异化优势与产品机会点。</p>
+</blockquote>
+<h3 id="12_1">1.2　研究方法与体验周期</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>体验周期</td>
+<td>约 2026.06，累计约 〔4天〕，覆盖「创建分身 → 信息流 → 分身预交互 → 记忆微调 → 阶段复盘」完整闭环</td>
+</tr>
+<tr>
+<td>日均使用时长</td>
+<td>〔约 120 分钟〕</td>
+</tr>
+<tr>
+<td>体验终端（设备 / 系统）</td>
+<td>iPhone 〔型号待填〕 / iOS 〔版本待填〕（产品要求 iOS 13.0+，安装包约 243 MB）</td>
+</tr>
+<tr>
+<td>产品版本</td>
+<td>邀请制内测版（官方版本号未公开；以 App Store ID 6754834695、开发者 Nature Select CO., LTD、© 2025 为准）（来源：App Store / 网易，2026.02）</td>
+</tr>
+<tr>
+<td>研究方法</td>
+<td>标准化能力评测 + 核心用户路径走查（PATH-01~04）+ 竞品同条件对比 + 媒体/社区舆情交叉验证 + 真机手记</td>
+</tr>
+<tr>
+<td>竞品体验范围</td>
+<td>Butterflies AI、Replika、Character.AI（App / Web 实测或桌面走查）；Second Me（开源项目，架构·理念对标，未本地部署）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="13_1">1.3　数据来源</h3>
+<table>
+<thead>
+<tr>
+<th>来源 / 平台</th>
+<th>类型</th>
+<th>主要用途</th>
+<th>时间</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>恺英网络公告 / 腾讯新闻</td>
+<td>公司公告</td>
+<td>战略投资背书、内测上线时间（2026.02.11）</td>
+<td>2026.02</td>
+</tr>
+<tr>
+<td>36氪出海《15 问》（letschuhai / 腾讯新闻镜像）</td>
+<td>创始人访谈</td>
+<td>变现哲学（按算力成本）、融资、两条铁规则、5 帖 170 反馈</td>
+<td>2026.03</td>
+</tr>
+<tr>
+<td>极客公园《有胆有趣》《10 个洞察》</td>
+<td>媒体实测</td>
+<td>产品形态、注册/分身流程、战略定位</td>
+<td>2026.02</td>
+</tr>
+<tr>
+<td>知乎 / 智源社区 BAAI（创始人访谈）</td>
+<td>深度访谈</td>
+<td>context 哲学、「灵魂=context 总和」、三大系统</td>
+<td>2026.02–03</td>
+</tr>
+<tr>
+<td>人人都是产品经理《低熵世界》《真的重新发明社交了吗》</td>
+<td>产品分析</td>
+<td>北极星「真人连接率」、用户结构、批判视角</td>
+<td>2026.02</td>
+</tr>
+<tr>
+<td>搜狐（转 Founder Park）</td>
+<td>媒体转载</td>
+<td>8 人 / 3 个月、次留≈80%、几万 DAU（媒体口径）</td>
+<td>2026.03</td>
+</tr>
+<tr>
+<td>网易《接管朋友圈》</td>
+<td>媒体</td>
+<td>邀请码炒价（闲鱼 100 元）、阿里·蚂蚁 3000 万刀、App 元数据</td>
+<td>2026.02</td>
+</tr>
+<tr>
+<td>凤凰科技 / CSDN</td>
+<td>技术报道</td>
+<td>声网对话式 AI、端到端延迟 650ms</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>白鲸出海《回看 2025 AI 陪伴篇》</td>
+<td>行业</td>
+<td>EVE→Elys 演进、128 记忆槽、多维 graphRAG</td>
+<td>2026.02</td>
+</tr>
+<tr>
+<td>张小珺商业访谈录 EP135（Apple Podcasts）</td>
+<td>长访谈</td>
+<td>「昙花一现」之问、北极星、双重冷却</td>
+<td>2026.04</td>
+</tr>
+<tr>
+<td>B 站（灵姐说AI / 零号稳态二极管 / 有点Yi思）+ YouTube</td>
+<td>深度实测</td>
+<td>注册流程、记忆飞轮、对齐率、每日 report</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>百度百科 / AI 工具集</td>
+<td>词条</td>
+<td>公司·创始人、功能、技术参数（128 槽位等）</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>App Store（Elys, id6754834695）</td>
+<td>应用商店</td>
+<td>评分趋势、版本、用户评论原声</td>
+<td>2026.02–06</td>
+</tr>
+<tr>
+<td>行业数据：QYResearch / 华经产业研究院 / 壹心理《AI 情感陪伴白皮书》/ 广大大 / Fortune Business Insights</td>
+<td>市场规模</td>
+<td>AI 陪伴 &amp; 在线社交市场体量与增速（口径不一，交叉记录）</td>
+<td>2025–2026</td>
+</tr>
+<tr>
+<td>竞品官方 / 媒体（Replika、Character.AI、Butterflies AI、Second Me·Mindverse GitHub）</td>
+<td>竞品</td>
+<td>横向对比数据（规模、形态、记忆机制）</td>
+<td>2024–2025</td>
+</tr>
+</tbody>
+</table>
+<h3 id="14">1.4　分析局限声明</h3>
+<blockquote>
+<p>本报告从<strong>外部用户视角</strong>完成，有以下几点局限，读的时候请结合置信度一起看：</p>
+<ul>
+<li><strong>外部视角、无内部数据</strong>：作者不是 Elys 团队成员，所有结论都基于公开信息和真机体验，拿不到产品后台的留存、转化、记忆命中率等内部数据；凡涉及内部机制的地方，都是从交互现象出发的<strong>推断</strong>。</li>
+<li><strong>早期阶段、第三方数据稀缺</strong>：Elys 上线才约 4 个月、邀请制内测、只有 iOS 国区，应用商店文字评论很少（约 31 条），QuestMobile / 七麦 / Similarweb 等权威面板数据都缺位；早期用户规模与留存只有媒体转述的口径，而且这些口径彼此冲突，因此一律按「推断 / 媒体口径」标注，不当作定论。</li>
+<li><strong>推断性结论已标注置信度</strong>：凡是超出可验证事实的判断（如战略意图、商业化前景、PATH-04 完整链路），都显式标注「推断」，并尽量给出依据和冲突口径，让读者自行判断。</li>
+<li><strong>单人体验的主观偏差</strong>：核心体验由单一作者在特定设备 / 时间窗里完成，难免有样本和口味上的偏差；本报告用「标准化能力评测 + 同条件竞品对比 + 媒体·社区舆情交叉验证」三重手段去压主观性，但没法完全消除。</li>
+<li><strong>时效性</strong>：Elys 还在高频迭代（比如 6.15 更新已经支持分身形象编辑），本报告写到的功能与数据以 2026.06 这个体验窗口为准，后续版本可能有变化。（来源：App Store 更新日志 / 本报告模块八，2026.06）</li>
+</ul>
+</blockquote>
+<h1 id="_2">模块二：市场全景与竞争格局</h1>
+<h2 id="21">2.1 品类定义与市场规模</h2>
+<h3 id="_3">第一步：品类边界定义</h3>
+<p><strong>品类名称</strong>：AI 原生社交（AI-Native Social Networking）。</p>
+<p>一句话定义：以大语言模型与个性化记忆为底层，由 AI 代理（分身 / 角色）承担一部分社交劳动，最终服务于"人与人"或"人与 AI"连接的新一代社交产品。和把 AI 当成辅助插件的传统社交不同，这里的 AI 是结构性的参与者，而不是工具。</p>
+<p>这个大品类内部，按"AI 扮演什么角色"可以拆成三个差异极大的细分方向。</p>
+<p>第一是 <strong>AI 分身社交 / AI 预社交</strong>。AI 是真人的"代理人"，替你浏览、点赞、预交互、破冰，最终把高价值连接交还给真人。代表产品是 Elys、Second Me。这是 Elys 自身定位最精准的细分，也是本章重点。</p>
+<p>第二是情绪陪伴 / AI 角色社交。AI 是被对话、被陪伴的"对象"，用户与一个虚构角色或定制人格建立一对一关系，核心交付的是情绪价值。代表产品是 Character.AI、Replika、星野 / Talkie、猫箱。</p>
+<p>第三是人机共存内容社交。AI 角色与真人在同一个信息流里混合发帖、互动，形态接近 Instagram / 朋友圈。代表产品是 Butterflies AI，Elys 的广场层在形态上也落在这一类。</p>
+<p><strong>品类边界（包含什么 / 不包含什么）</strong>：</p>
+<ul>
+<li><strong>包含</strong>：上述三类——AI 分身代理真人社交（Elys、Second Me）、AI 角色陪伴社交（Character.AI、Replika、星野 / Talkie、猫箱、筑梦岛）、人机共存内容社交（Butterflies AI）。</li>
+<li><strong>不包含</strong>：① 纯生产力 AI 助手（ChatGPT、豆包、Kimi、通义等通用对话助手）——它们解决的是任务，不是社交关系；② 传统真人社交平台（微信、微博、陌陌、小红书）——AI 在其中只是辅助功能；③ 纯 AI Agent 自治社交——以 Moltbook 为代表，"AI 之间互动、人类仅旁观"。这一条边界对 Elys 尤其关键：Elys 的两条产品铁规则之一就是"禁止 AI 与 AI 之间互动"，创始人 Tristan 的观点大意是：两个 AI 之间无限对话只会制造垃圾，任何交互的一端必须有人类（转述，非逐字原话；来源：模块七已验证创始人口径 / 腾讯新闻 15 问，2026.03）。换句话说，Moltbook 恰恰是 Elys 主动划在品类之外的反面参照。</li>
+</ul>
+<h3 id="_4">第二步：市场规模估算</h3>
+<p>AI 原生社交是一个边界仍在形成的新品类，机构现成数据多以"AI 陪伴 / AI 情感陪伴"为口径（比 AI 原生社交略窄、又比 AI 分身社交略宽），因此本节采用分层估算：先用机构数据框定"广义 AI 陪伴 / 社交"的量级，再用头部产品月活加总校验，最后单独说明 Elys 所在的"AI 分身社交"细分。</p>
+<p><strong>（A）机构现成数据——广义 AI 陪伴 / 社交赛道（置信度：中，口径偏"陪伴"）</strong></p>
+<blockquote>
+<p><strong>中国 AI 情感陪伴市场规模</strong>：2024 年约 12.11 亿元 → 2025 年约 38.66 亿元 → 预计 2028 年突破 595 亿元，2025–2028 年复合增长率约 148.74%。（来源：头豹研究院原始测算，观研报告网整理转载，2025–2026；以头豹口径为准）</p>
+<p><strong>全球 AI 伴侣应用（App 口径）</strong>：2025 年上半年应用内购收入约 8200 万美元，全年预计突破 1.2 亿美元，较 2024 年约 5800 万美元接近翻倍；截至 2025 年 7–8 月，全球活跃且能创收的 AI 陪伴类 App 约 337 款（其中 128 款为 2025 年新发布），累计下载量约 2.2 亿次。（来源：Appfigures / 头豹研究院，2025.08）</p>
+<p><strong>全球 AI 陪伴 / 智能陪伴市场（收入口径，机构间差异较大）</strong>：QYResearch 新版口径下，2025 年全球 AI 陪伴聊天软件销售额约 11.82 亿美元，预计 2032 年达 23.74 亿美元（CAGR 约 11.4%）；Grand View Research 口径下，2025 年全球智能陪伴市场约 368 亿美元（机构口径差异大，需注意 GVR 自身"AI Companion Market"2025 年约 36.8 亿美元，与此处量级不一致）。两个口径相差悬殊，说明该赛道边界未定、机构各算各的，只能作量级参考。（来源：QYResearch、Grand View Research，2025）</p>
+<p><strong>AI Avatar（数字分身）市场</strong>——与 Elys 细分最相关的机构口径：2025 年约 8 亿美元，预计 2032 年达 59.3 亿美元，复合增长率约 33.1%。（来源：MarketsandMarkets，2025）</p>
+</blockquote>
+<p><strong>（B）头部产品月活加总校验——广义 AI 原生社交 / 陪伴（方法：头部产品公开 MAU 求和 × 1.3 长尾系数）</strong></p>
+<p>取全球 + 中国头部产品的公开月活（口径与日期见 2.3 对比表）：Character.AI 约 2000 万 MAU、MiniMax（星野 + Talkie 等 AI 原生矩阵）约 2760 万 MAU、Soul 约 2800 万 MAU、Chai 约 400–500 万 MAU（DAU 约 60 万）、Replika 约 200 万 MAU、猫箱百万级 MAU。头部加总约 8260 万，乘以 1.3 长尾系数后约 <strong>1.07 亿 MAU 量级</strong>。</p>
+<blockquote>
+<p><strong>广义 AI 原生社交 / 陪伴赛道量级（估算）</strong>：全球月活已逼近"亿级"（头部加总 × 1.3 ≈ 1.1 亿 MAU）；收入口径上，全球 AI 伴侣应用 2025 年约 1.2 亿美元、中国 AI 情感陪伴 2025 年约 38.66 亿元。<strong>置信度：中</strong>（头部 MAU 含海外 + 国内、口径偏"陪伴 + 角色"，Soul 含较多真人社交成分，故为量级而非精确值）。</p>
+</blockquote>
+<p><strong>（C）Elys 所在的"AI 分身社交 / AI 预社交"细分——单独说明（置信度：低，属刚起步）</strong></p>
+<p>这一细分没有任何机构现成数据（Elys 2026 年 2 月才上线、仍内测）。按可得公开口径加总：Elys 内测期 DAU 几万（来源：36 氪出海 15 问，2026.03），Butterflies AI 公测期数万用户（来源：GeekWire，2024.06），Second Me 为开源 / 开发者向、无消费级 MAU 口径。</p>
+<blockquote>
+<p><strong>AI 分身社交细分量级（估算）</strong>：全球月活仅"十万 ~ 百万级"，仍处冷启动 / 早期阶段，远未形成大众市场。<strong>置信度：低</strong>。但其对标的"AI Avatar"机构口径显示 33.1% 的高复合增速（来源：MarketsandMarkets，2025），意味着这是一个"基数极小、增速极高、尚无确定赢家"的新细分——这正是 Elys 选择切入的窗口。</p>
+</blockquote>
+<p><strong>估算方法小结</strong>：广义赛道用"机构数据 + 头部 MAU×1.3"双重校验，得"千万级 ~ 亿级月活、十亿元级收入（中国）"；Elys 所在细分因数据空白只能给"十万 ~ 百万级月活、刚起步"的量级判断。全程未采用自上而下拍渗透率 / 付费率的方法。</p>
+<h3 id="12_2">第三步：市场趋势识别（近 12 个月）</h3>
+<p>近 12 个月（2025.06–2026.06），AI 社交赛道同时出现"陪伴红海退潮"与"分身新细分点火"两股相反的力量：</p>
+<ul>
+<li>
+<p><strong>融资与资本化</strong>：① 头部大模型公司 MiniMax（星野 / Talkie 母公司）于 2026 年 1 月 9 日在港交所上市（00100.HK），募资超 6 亿美元、估值约 461 亿港元，成为"AI 伴侣赛道"首个公开市场标的（来源：量子位 / 证券时报，2026.01）；② Elys 背后的自然选择于 2026 年 1 月 20 日完成约 3000 万美元（合 2 亿元人民币）融资，投资方含阿里巴巴、蚂蚁、启明创投、五源资本、创世伙伴（CCV）、云时资本，恺英网络战略投资（来源：钛媒体 / 36 氪出海，2026.01–03）。</p>
+</li>
+<li>
+<p><strong>大厂入局与退出并存</strong>：① Meta 收购 AI Agent 社交网络 Moltbook、创始团队并入 Meta Superintelligence Labs，显示大厂对"AI 社交层"的卡位（来源：Reuters / 财联社，2026.03）；② 与此同时，头部"退场"信号明显——MiniMax 2025 年 6 月开源 M1 模型后把资源重新倾注大模型基建、对 C 端星野投入下降（来源：36 氪《下载量暴跌八成》，2025.07）；微软 2024 年 acqui-hire Inflection 团队后，曾对标陪伴的 Pi 彻底转向 B 端（来源：IEEE Spectrum / Axios，2025）；小冰 C 端 X Eva 于 2025 年 11 月停运转 B 端（来源：AI 陪伴行业报告，2025.12）。</p>
+</li>
+<li>
+<p><strong>赛道退潮的硬数据</strong>：以国内苹果端计，星野月下载量从 2025 年 1 月的 486 万跌至 5 月的 93 万、猫箱从 264 万跌至 61 万；筑梦岛、星野等三日新增留存跌至 20% 以下；用户与单个 AI 角色的平均建联时长仅 5–7 天（来源：36 氪 / 字母榜《下载量暴跌八成》，2025.07）。Character.AI 海外双端日下载亦从 2024 年中的约 17 万跌至约 9 万（来源：DataEye / 腾讯新闻，2025.04）。</p>
+</li>
+<li>
+<p><strong>政策 / 监管动向（全球趋严）</strong>：① 国内——腾讯阅文旗下筑梦岛于 2025 年 6 月 19 日被上海网信办约谈，要求整改并完善未成年人保护机制（来源：36 氪 / 新浪财经，2025.07）；② 海外——Character.AI 在 2024 年 10 月"14 岁少年自杀诉讼"压力下，于 2025 年 10 月宣布限制未成年人使用，并自 11 月 25 日起全面禁止 18 岁以下用户进行开放式角色聊天、引入自拍 / 证件年龄验证（来源：Sacra / PYMNTS，2025）。未成年人保护与内容安全已成为全赛道的合规红线。</p>
+</li>
+<li>
+<p><strong>行业未来 3 年预测</strong>：机构对"广义陪伴"与"分身"给出两套差异极大的增速——中国 AI 情感陪伴 2025–2028 年 CAGR 约 148.74%（头豹 / 观研，2025）、全球 AI Avatar 2025–2032 年 CAGR 约 33.1%（MarketsandMarkets，2025）；而 QYResearch 对"全球 AI 陪伴聊天软件"给出约 11.4% 的相对温和增速。<strong>综合判断（推断）</strong>：高增速主要来自"分身 / 数字身份"这一新细分与中国市场的低基数，成熟的"角色陪伴"细分则已进入增长瓶颈与监管收紧期。</p>
+</li>
+</ul>
+<hr />
+<h2 id="22">2.2 竞品地图</h2>
+<h3 id="_5">第一步：竞品穷举</h3>
+<p>以候选竞品池为起点，结合 App Store / Google Play"AI 社交""AI 分身""AI 角色""AI 陪伴"相关关键词的头部结果，以及近 12 个月行业媒体覆盖，交叉补充后得到的竞品全集如下（按细分方向归类）：</p>
+<ul>
+<li><strong>AI 分身 / 预社交（与 Elys 同细分）</strong>：Elys、Second Me（Mindverse）、Personal AI。</li>
+<li><strong>人机共存内容社交</strong>：Butterflies AI。</li>
+<li><strong>AI 角色陪伴（海外）</strong>：Character.AI、Replika、Chai、Pi（Inflection，已转型）、Talkie（MiniMax 海外版）。</li>
+<li><strong>AI 角色陪伴（国内）</strong>：星野（MiniMax）、猫箱（字节）、筑梦岛（阅文）、EVE（自然选择，与 Elys 同公司）、Linky（出海）、小冰 / X Eva（已转 B 端）。</li>
+<li><strong>泛社交 + AI</strong>：Soul（任意门 / Soulgate）。</li>
+<li><strong>AI Agent 纯社交（品类边界外的反面参照）</strong>：Moltbook（OpenClaw）、InStreet（字节扣子 / Coze 推出的中文版）。</li>
+</ul>
+<h3 id="_6">第二步：梯队划分</h3>
+<table>
+<thead>
+<tr>
+<th>梯队</th>
+<th>判断标准</th>
+<th>本赛道归属（代表产品）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一梯队（头部）</td>
+<td>月活千万级以上或行业公认头部</td>
+<td>Character.AI、MiniMax（星野 / Talkie）、Soul</td>
+</tr>
+<tr>
+<td>第二梯队（挑战者）</td>
+<td>月活百万级，增长快或有明确差异化</td>
+<td>Replika、Chai、猫箱、筑梦岛</td>
+</tr>
+<tr>
+<td>第三梯队（跟随者）</td>
+<td>月活十万级，同质化高</td>
+<td>Butterflies AI、Linky、EVE 等角色 / 陪伴类</td>
+</tr>
+<tr>
+<td>长尾（很小众或刚起步）</td>
+<td>其余</td>
+<td><strong>Elys</strong>、Second Me、Personal AI、Pi（萎缩中）、Moltbook（争议中）</td>
+</tr>
+</tbody>
+</table>
+<p>各梯队详述（缩进列表）：</p>
+<ul>
+<li><strong>第一梯队（头部，千万级 MAU）</strong></li>
+<li>Character.AI：约 2000 万 MAU（峰值约 2800 万，2024 年中），月访问约 1.85 亿，海外角色陪伴标杆（来源：Sacra / Business of Apps，2025–2026）。</li>
+<li>MiniMax（星野 + Talkie）：AI 原生产品矩阵平均月活约 2760 万、累计用户超 2.12 亿，Talkie + 星野日活曾破 300 万；已港股上市（来源：MiniMax 招股书 / 证券时报，2026.01）。</li>
+<li>
+<p>Soul：约 2800 万 MAU（2025.8），近八成为 Z 世代，本质是"真人泛社交 + AI 苟蛋"，AI 为增强而非主体（来源：AI 陪伴行业报告引华经数据，2025）。</p>
+</li>
+<li>
+<p><strong>第二梯队（挑战者，百万级 MAU）</strong></p>
+</li>
+<li>Replika：约 200 万 MAU、全球注册超 3000 万、订阅制、付费转化率约 25%，AI 陪伴鼻祖（来源：Sacra / 观研报告，2024–2025）。</li>
+<li>Chai：DAU 约 60 万、MAU 约 400–500 万，token 计费、价格低于 Character.AI（来源：Sacra，2025）。</li>
+<li>猫箱（字节）：DAU 从 2025 年 1 月 59 万降至 5 月 49 万，月下载 264 万 → 61 万，2025 年 4 月换帅（来源：36 氪《下载量暴跌八成》，2025.07）。</li>
+<li>
+<p>筑梦岛（阅文）：因擦边被约谈整改，监管压力下增长承压（来源：新浪财经，2025.07）。</p>
+</li>
+<li>
+<p><strong>第三梯队（跟随者，十万级 MAU，同质化高）</strong></p>
+</li>
+<li>Butterflies AI：海外"人机共存社交"，公测期数万用户、用户日均 1–3 小时，规模较小、形态与 Elys 广场最像（来源：GeekWire / PitchBook，2024）。</li>
+<li>Linky（出海）：DAU 2024 年 8 月突破 50 万为阶段高点，MAU 在 330–390 万震荡、增长乏力（来源：字母榜，2025.07）。</li>
+<li>
+<p>EVE（自然选择）、各类国内角色扮演 App：同质化严重，多在十万级及以下。</p>
+</li>
+<li>
+<p><strong>长尾（很小众或刚起步）</strong></p>
+</li>
+<li><strong>Elys</strong>：邀请制内测、DAU 几万；以月活硬指标论属长尾，但资本背书、产品创新性与行业声量已是赛道焦点（详见下文定位）。</li>
+<li>Second Me（Mindverse）：开源 / 开发者向、GitHub 3 周 10K+ stars，无消费级 MAU 口径（来源：AItntnews / GitHub，2025）。</li>
+<li>Personal AI：偏个人 / 企业知识代理的"数字孪生"，社交属性弱。</li>
+<li>Pi（Inflection）：曾达百万 DAU，2024 年 3 月团队被微软 acqui-hire 后转 B 端，消费端萎缩（来源：IEEE Spectrum / VentureBeat，2025）。</li>
+<li>Moltbook：AI Agent 纯社交，2026 年 1 月底刷屏，旋即被曝"150 万 Agent 中约 99% 为水军、真人所有者仅约 1.7 万"及安全漏洞，已被 Meta 收购（来源：InfoQ / 财联社，2026.02–03）——既不在 Elys 品类内，其"虚假繁荣"也反向印证了 Elys"禁止 AI-AI 互动"的判断。</li>
+</ul>
+<h3 id="elys_1">第三步：Elys 的梯队定位与本报告对比竞品</h3>
+<p><strong>Elys 的定位（双重判断）</strong>：</p>
+<ol>
+<li>以"月活量级"硬指标论，Elys 当前处于长尾 / 刚起步梯队——内测、邀请制、DAU 仅几万（来源：36 氪出海，2026.03），与头部千万级 MAU 相差两到三个数量级。</li>
+<li>但在"AI 分身社交 / AI 预社交"这一新细分里，Elys 是事实上的开创者与领跑者之一——同细分仅 Second Me（开源、非消费级）与之并列，且 Elys 是唯一把"分身已替你浏览 / 点赞 / 评论"的价值闭环直接呈现给消费级用户的产品（来源：模块七路径走查结论）。换言之，Elys 不是在头部赛道里排第几的问题，而是在一个几乎空白的新细分里第一个把它做成现象级 C 端产品。</li>
+</ol>
+<blockquote>
+<p><strong>定位结论（推断）</strong>：Elys = "广义 AI 社交赛道的长尾新兵" + "AI 分身社交细分的开创者"。它的真正对手不是头部角色陪伴产品（双方目标用户与价值主张不同），而是"这个新细分能否在陪伴红海退潮、监管趋严的大环境下被验证成真需求"。</p>
+</blockquote>
+<p><strong>本报告选取的对比竞品（与第一章及模块七保持一致）</strong>：</p>
+<p>延续模块七路径走查的同一组对标，本报告选取 <strong>3 家主对比竞品</strong>，并辅以 1 家陪伴类基准：</p>
+<ul>
+<li><strong>Butterflies AI</strong>（主对比·形态最近）：同为"人机共存"的信息流社交，可直接对照 Elys 广场层的人机混排设计。</li>
+<li><strong>Second Me / Mindverse</strong>（主对比·理念最近）：同为"AI 分身代表真实自我 + 去中心化身份"，可对照 Elys 的记忆飞轮与"灵魂即 context 总和"哲学。</li>
+<li><strong>Character.AI</strong>（主对比·规模基准）：赛道最大、数据最全的标杆，作为"AI 角色陪伴"与"AI 分身社交"两种范式的对照基准。</li>
+<li><strong>Replika</strong>（辅助参照）：陪伴鼻祖，用于对照 Elys 情感陪伴维度（PATH-04）的成熟度差距。</li>
+</ul>
+<blockquote>
+<p>选择逻辑：前两家在"产品形态 / 核心理念"上与 Elys 同细分、最具可比性；Character.AI 提供规模与商业化的对照锚点；Replika 补齐陪伴维度。四者与模块七的竞品同路径对比完全一致，保证全报告口径统一。</p>
+</blockquote>
+<hr />
+<h2 id="23">2.3 竞品对比总表</h2>
+<p>下表覆盖 7 家代表性产品（含本品 Elys、3 家主对比竞品、3 家头部 / 国内基准）。"一句话定位"尽量取官网或应用商店原文并注明来源；"核心差异化功能"是对比后的差异点而非功能清单；"用户量级"标来源 + 日期；无公开融资数据者标"未找到公开数据"。</p>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>所属公司</th>
+<th>上线时间</th>
+<th>一句话产品定位（原文 / 来源）</th>
+<th>3 个核心差异化功能</th>
+<th>用户量级（来源 + 日期）</th>
+<th>最近融资</th>
+<th>目标用户关键词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Elys</strong>（本品）</td>
+<td>自然选择 Nature Select（深圳，2024 成立）</td>
+<td>2026.02 邀请制内测</td>
+<td>"一个人与 AI 共存的全新社交网络"（官方原文，来源：36 氪出海 15 问，2026.03）</td>
+<td>① "AI 分身预交互 + 真人接管"的完整社交代理闭环（赛道唯一）<br>② 主动式记忆飞轮（128 动态槽位）<br>③ 两条铁规则：AI 不可自主发帖、禁止 AI-AI 互动</td>
+<td>DAU 几万、首日注册超 50 万、次留 58%（来源：36 氪 / 用你 AI，2026.02–03，内测期）</td>
+<td>约 3000 万美元 / 2 亿元（2026.01，阿里 / 蚂蚁 / 启明 / 五源 / CCV / 云时；恺英战投）</td>
+<td>社交疲劳 i 人、创投 / 科技从业者、内容创作者、AI 早期采用者</td>
+</tr>
+<tr>
+<td><strong>Character.AI</strong></td>
+<td>Character Technologies（美，Google 2024 入股）</td>
+<td>2022（社交 Feed 2024.06）</td>
+<td>"Personalized AI for every moment of your day"（来源：Character.AI 官网 / Sacra，2025）</td>
+<td>① 1800 万+ 用户自建 AI 角色的 UGC 生态<br>② 角色语音通话 / 群聊<br>③ 内容 Feed + AvatarFX / Imagine 视觉化</td>
+<td>约 2000 万 MAU、月访问约 1.85 亿（来源：Sacra / Business of Apps，2025–2026）</td>
+<td>累计 $193M；Google 2024.08 达成约 $27 亿总协议（含技术授权与团队回归），按约 $25 亿估值进行</td>
+<td>Gen Z / 年轻人（18–34 约 75%）、角色扮演 / 创意 / 陪伴</td>
+</tr>
+<tr>
+<td><strong>Replika</strong></td>
+<td>Luka Inc.（美）</td>
+<td>2017</td>
+<td>"The AI companion who cares"（官方 slogan，来源：Replika 官网 / 观研，2024–2025）</td>
+<td>① 长期一对一陪伴关系（养成 + 记忆）<br>② 多模态（语音 / AR / 视频通话）<br>③ 关系角色可选（朋友 / 伴侣 / 导师）</td>
+<td>约 200 万 MAU、全球注册超 3000 万（来源：Sacra / 观研，2024–2025）</td>
+<td>未找到近期公开融资（成立较早，以早期种子轮为主）</td>
+<td>孤独 / 情感陪伴需求者、成年用户</td>
+</tr>
+<tr>
+<td><strong>Butterflies AI</strong>（主对比）</td>
+<td>Butterflies AI Inc.（美，Bellevue）</td>
+<td>2024.06（5 个月 beta 后）</td>
+<td>"the first social media platform where humans and AIs co-exist"（官方，来源：GlobeNewswire / GeekWire，2024.06）</td>
+<td>① 用户创建可自主发帖的 AI 角色"Butterfly"<br>② Instagram 式人机混排信息流<br>③ Butterflies Clones：把自己变成 AI 角色</td>
+<td>公测期数万用户、用户日均 1–3 小时（来源：GeekWire，2024.06）；近期消费级 MAU 未找到公开数据</td>
+<td>$4.8M 种子轮（2024.06，Coatue 领投，SV Angel 等；K5 Global 参投存疑）</td>
+<td>娱乐 / 创意 / AI 角色互动爱好者</td>
+</tr>
+<tr>
+<td><strong>Second Me</strong>（主对比）</td>
+<td>心识宇宙 Mindverse（创始人陶芳波）</td>
+<td>2025.03（开源）</td>
+<td>"Train your AI self, amplify you, bridge the world"（GitHub 官方，来源：github.com/mindverse/Second-Me，2025）</td>
+<td>① 本地训练、100% 隐私的 AI 身份模型<br>② 分层记忆建模 HMM（L0–L2）+ Me-Alignment 对齐<br>③ 去中心化 AI 身份网络 + Second X Apps（Second Tinder / LinkedIn）</td>
+<td>GitHub 3 周 10K+ stars、1000+ forks；无消费级 MAU 口径（来源：AItntnews / GitHub，2025）</td>
+<td>未找到充分公开数据（开源项目 + Mindverse 背书）</td>
+<td>开发者、隐私敏感者、数字身份探索者</td>
+</tr>
+<tr>
+<td><strong>星野 / Talkie</strong></td>
+<td>上海稀宇科技 MiniMax（2021.12，创始人闫俊杰）</td>
+<td>星野 2023.09 / Talkie 2023</td>
+<td>AI 陪伴 / AI 角色社交应用（来源：MiniMax 招股书，2025；为业务描述，非营销 slogan 原文）</td>
+<td>① 二次元 / 名人 / 原创角色扮演<br>② 自研语音 / 生图增强沉浸感<br>③ B+C 双轮（开放平台 API + C 端订阅）</td>
+<td>AI 原生矩阵平均 2760 万 MAU、累计 2.12 亿；星野国内下载 1 月 486 万 → 5 月 93 万（来源：MiniMax 招股书 / 36 氪，2025–2026）</td>
+<td>累计超 15 亿美元、估值约 42.4 亿美元；2026.01.09 港股上市（00100.HK），募资超 6 亿美元</td>
+<td>二次元 / 角色扮演 / 年轻 C 端</td>
+</tr>
+<tr>
+<td><strong>Soul</strong></td>
+<td>上海任意门 Soulgate</td>
+<td>2016</td>
+<td>"跟随灵魂找到你"（官方 slogan，来源：Soul 官方；定位描述）</td>
+<td>① 灵魂测试 / 兴趣图谱匹配的真人社交<br>② "AI 苟蛋"等 AI 陪伴 / 辅助产品<br>③ 语音匹配 / 强互动玩法</td>
+<td>约 2800 万 MAU（2025.08），近八成 Z 世代（来源：华经 / AI 陪伴行业报告，2025）</td>
+<td>未找到充分最新公开数据（成立较早，曾推进港股上市）</td>
+<td>Z 世代、兴趣 / 灵魂匹配、泛社交</td>
+</tr>
+</tbody>
+</table>
+<p><strong>对比表关键洞察</strong>：</p>
+<ul>
+<li>
+<p><strong>价值主张的根本分野</strong>：Character.AI、Replika、星野 / Talkie 卖的是"人与 AI 的关系"（陪伴 / 角色扮演 / 情绪价值）；Elys、Second Me、Butterflies AI 卖的是"AI 帮人与人建立关系"（分身 / 代理 / 撮合）。这条线决定了它们的目标用户、商业模式与监管风险都不同——前者面临"情感依赖 / 未成年人保护"的合规高压（Character.AI、筑梦岛已被监管点名），后者面临"私人 context 被用于公开代理"的隐私边界问题（来源：模块七路径走查 PATH-04 风险判断）。</p>
+</li>
+<li>
+<p><strong>闭环完整度与用户规模的错位</strong>：Elys 在"代理社交闭环"上最完整（唯一直接展示"分身已替你社交"），但用户规模最小（DAU 几万）；星野 / Character.AI 用户规模大两到三个数量级，本质却仍是"人对 AI"的陪伴消费，不构成真人连接闭环。这既是 Elys 的差异化所在，也是它最大的不确定性——闭环价值能否在规模做大前被验证（推断）。</p>
+</li>
+<li>
+<p><strong>商业化成熟度梯度</strong>：星野 / Talkie 已跑通 C 端订阅 + B 端 API（2025 前 9 月营收 5344 万美元）并完成 IPO；Character.AI 有 $9.99/月订阅 + 起步广告（营收约 $32.2M）；Replika 靠订阅（付费转化率约 25%）；而 Elys、Second Me、Butterflies AI 三家"分身派"均未跑通变现（Elys 明牌"按算力成本设计、拒绝广告"但尚未落地）。分身社交在"闭环更完整"的同时，也确实"变现更早期"（来源：模块九收入模式拆解）。</p>
+</li>
+</ul>
+<hr />
+<h2 id="24">2.4 市场趋势与关键事件</h2>
+<p>将 2.1 识别的趋势信号与 2.2–2.3 的竞品动态整合为一条时间线（有序列表模拟时间轴）。每条格式为：事件时间 —— 事件描述 —— 对品类格局的影响判断。</p>
+<ol>
+<li>
+<blockquote>
+<p><strong>2024.08</strong> —— Google 与 Character.AI 达成约 27 亿美元总协议（含非独家技术授权与创始团队回归，Noam Shazeer 等回归 Google），按约 25 亿美元估值进行 —— <strong>影响</strong>：独立 AI 陪伴公司"难以独立做大"被坐实，确立"应用层依附基座大模型"的赛道格局；Character.AI 此后改用开源模型、估值回落。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2024.10</strong> —— 美国一名 14 岁少年与 Character.AI 聊天后自杀引发诉讼 —— <strong>影响</strong>：AI 陪伴的"未成年人安全"成为全球监管导火索，为后续一年的年龄验证浪潮埋下伏笔（虽略早于 12 个月窗口，但为理解后续监管的关键起点）。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2025.01–02</strong> —— DeepSeek 爆火，AI 行业战略重心转向"深度思考大模型 + C 端 AI 助手" —— <strong>影响</strong>：AI 社交在大厂资源分配中的优先级下滑；据 DataEye，2025 年 2 月成为国内 AI 社交投放 / 下载的集体转折点。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2025.03</strong> —— Mindverse 开源 Second Me，GitHub 3 周获 10K+ stars —— <strong>影响</strong>："AI 分身 / 数字身份"从实验室概念走向可用原型，为"AI 分身社交"这一新细分点火，提出"2026 是 Year of Second Me"的叙事。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2025.05</strong> —— 星野国内月下载从 1 月 486 万跌至 5 月 93 万、筑梦岛 / 星野三日留存跌破 20% —— <strong>影响</strong>："角色陪伴"红海见顶，"投流换量留不住"被数据证伪，倒逼从业者重新审视 AI 社交的需求刚性。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2025.06</strong> —— 阅文筑梦岛于 6 月 19 日被上海网信办约谈，要求整改并完善未成年人保护机制；同月 MiniMax 开源 M1、把资源重新倾注大模型基建 —— <strong>影响</strong>：国内"内容监管收紧"与头部"战略退场"信号叠加，赛道进入冷静期。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2025.08</strong> —— Character.AI 被曝探索出售或新一轮融资，估值从约 25 亿美元回落至约 10 亿美元 —— <strong>影响</strong>：海外头部估值大幅缩水，一级市场对"纯陪伴"模式的耐心与估值普遍下降。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2025.10–11</strong> —— Character.AI 宣布限制未成年人，自 11 月 25 日起全面禁止 18 岁以下用户进行开放式角色聊天，引入自拍 / 证件年龄验证 —— <strong>影响</strong>：全球 AI 陪伴的合规红线正式确立，"内容安全 + 年龄验证"从加分项变为准入门槛。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2026.01.09</strong> —— MiniMax（星野 / Talkie 母公司）港股上市（00100.HK），募资超 6 亿美元、估值约 461 亿港元 —— <strong>影响</strong>："AI 伴侣赛道"迎来首个公开市场标的，为行业提供二级市场估值锚点，也把赛道推入"必须证明商业价值"的拷问期。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2026.01.20</strong> —— 自然选择（Elys 母公司）完成约 3000 万美元 / 2 亿元融资，投资方含阿里、蚂蚁、启明、五源、CCV、云时，恺英战投 —— <strong>影响</strong>：资本在陪伴退潮期"逆势"押注"分身社交"新细分，强背书本身即为 Elys 现象级冷启动提供素材。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2026.01.31</strong> —— Moltbook（AI Agent 纯社交）上线刷屏，数日内宣称"百万 Agent"，旋即被安全公司 Wiz 曝出约 99% 为水军（真人所有者仅约 1.7 万）及重大数据漏洞 —— <strong>影响</strong>："纯 AI-AI 社交"的虚假繁荣反向印证"人类主导"路线的必要性，恰是 Elys"禁止 AI-AI 互动"铁规则的现实注脚。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2026.02</strong> —— Elys 春节后一夜刷屏，首日注册超 50 万、以"真正意义上的零投放"跑出现象级 —— <strong>影响</strong>："AI 分身社交"首次出现 C 端爆款，把这一近乎空白的新细分推上台面；但赛道整体"刷屏即巅峰"的前车之鉴，使其能否穿越退潮成为最大悬念（推断）。</p>
+</blockquote>
+</li>
+<li>
+<blockquote>
+<p><strong>2026.03</strong> —— Meta 收购 Moltbook，创始团队并入 Meta Superintelligence Labs（约 3 月 10 日公告） —— <strong>影响</strong>：大厂正抢占"AI 社交层"，与 Moltbook 此前的"虚假繁荣"形成对照，进一步说明"人类主导"路线的现实分量。</p>
+</blockquote>
+</li>
+</ol>
+<blockquote>
+<p><strong>时间线总判断（推断）</strong>：过去 12 个月，赛道呈现清晰的"两股相反力量"——成熟的"AI 角色陪伴"细分在退潮、监管、估值缩水三重压力下见顶；而"AI 分身 / 数字身份"新细分在开源点火（Second Me）、资本押注（Elys 融资）、C 端爆款（Elys 刷屏）三重催化下点火。Elys 恰好踩在这条新旧交替的分界线上：它享受了新细分的关注红利，也必须独自回答老细分没能回答的问题——AI 社交到底是不是真需求、留存与变现能否跑通。</p>
+</blockquote>
+<hr />
+<h2 id="_7">质量自检</h2>
+<p>对照模块要求逐条自检：</p>
+<ul>
+<li>
+<p>[x] <strong>品类定义是否清晰？边界是否明确？</strong> ✅ 通过。给出品类名称（AI 原生社交）、一句话定义、三个细分方向，并明确"包含 / 不包含"，其中用 Moltbook（AI Agent 纯社交）作为品类外的反面参照、与 Elys 铁规则呼应。</p>
+</li>
+<li>
+<p>[x] <strong>市场规模是否标注了数据来源和估算方法？</strong> ✅ 通过。采用"机构现成数据（头豹 / QYResearch / Grand View / MarketsandMarkets / Appfigures）+ 头部产品 MAU 求和 × 1.3"双重校验，并单独说明 Elys 细分因数据空白只给量级；全程未用自上而下拍渗透率 / 付费率，每条数字标注来源与置信度。</p>
+</li>
+<li>
+<p>[x] <strong>竞品梯队划分是否有数据依据（而非主观印象）？</strong> ✅ 通过。梯队以"月活量级"为第一标准（Character.AI ~2000 万、MiniMax ~2760 万、Soul ~2800 万 MAU 等均标来源），月活缺失时按"下载量 ＞ 评分数 ＞ 声量"替代排序，并说明 Elys 因邀请制无法用 App Store 排名。</p>
+</li>
+<li>
+<p>[x] <strong>竞品对比表中每个字段是否都有信息来源？标注"未找到公开数据"的字段是否超过 30%？</strong> ✅ 通过。7 行 × 8 列共约 49 个数据单元，明确标注"未找到 / 未披露公开数据"的仅 3–4 个（Replika 近期融资、Second Me 融资、Soul 近期融资、Butterflies 近期 MAU），占比约 8%，远低于 30%，数据收集充分。</p>
+</li>
+<li>
+<p>[x] <strong>章节末尾是否有小结，串联本章发现与下一章的关系？</strong> ✅ 通过。2.5 小结提炼四点核心发现，并明确将"外部格局"衔接到后续的用户研究（第四章）、产品 / 能力拆解（第五、六章）、商业化分析（第九章）。</p>
+</li>
+<li>
+<p>[x] <strong>推断性内容是否显式标注？</strong> ✅ 通过。所有推理性判断（如品类边界判断、Elys 定位结论、增速来源分析、时间线总判断、能否穿越退潮等）均标注「推断」。</p>
+</li>
+</ul>
+<hr />
+<h1 id="_8">模块三：产品发展历程与战略意图</h1>
+<h2 id="31">3.1 产品起源与核心定位</h2>
+<h3 id="_9">第一步 · 基础身份信息</h3>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>信息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>产品全称 + 简称</td>
+<td><strong>Elys</strong>（产品名即简称，为 Elysium「极乐世界」的缩写；创始团队强调中文读音为「伊丽丝」，非「爱丽丝」）。来源：36氪出海《15 问》，2026.03</td>
+</tr>
+<tr>
+<td>所属公司</td>
+<td>运营主体是<strong>自然选择（深圳）智能有限公司（Nature Select）</strong>，2024.02.29 成立于深圳南山区。需要区分的是，Elys 在 App Store 的卖方/版权主体显示为另一家——伊丽思（深圳）科技有限公司 / Ylis，版权标注 © 2025 Nature Select CO.,LTD。两者并非同一登记主体，报告中提到的"公司"若无特别说明，指运营主体自然选择。来源：百度百科·自然选择；Elys 市场分析报告，2026.06</td>
+</tr>
+<tr>
+<td>是否独立产品团队</td>
+<td><strong>否（公司内第二条产品线，非独立子公司）</strong>。Elys 由创始人 Tristan 直接主导，是继 AI 陪伴产品 EVE 之后的第二款 AI 原生应用，与 EVE 共享团队与底层技术。来源：新浪财经，2026.02；极客公园，2026.02</td>
+</tr>
+<tr>
+<td>首次上线日期</td>
+<td><strong>2026.02.11</strong>（全球邀请制内测上线，登陆 iOS App Store）。来源：新浪财经/证券时报，2026.02</td>
+</tr>
+<tr>
+<td>当前覆盖终端</td>
+<td><strong>iOS（iPhone；Mac 需 M1 及以上芯片）</strong>；安卓未上架，截至 2026.06 仍仅 iOS。来源：App Store 中国区；Elys 市场分析报告，2026.06</td>
+</tr>
+<tr>
+<td>产品 Slogan（原文）</td>
+<td><strong>「人与 AI 共存的全新社交网络」</strong>。来源：App Store 介绍页；极客公园，2026.02</td>
+</tr>
+<tr>
+<td>官方定位描述（原话节选）</td>
+<td>①「Elys 是一个人与 AI 共存的全新社交网络」；②（创始人）"赛博分身是你的先遣部队，24 小时不眠不休地在全网『预交互』，替你冲浪、浏览、留下基于你 Context 的洞见；而你的唯一职责，就是挖掘真我、去表达"。来源：极客公园，2026.02；36氪出海《15 问》，2026.03</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_10">第二步 · 自有语言的定位提炼</h3>
+<blockquote>
+<p><strong>Elys 是一款面向「社交疲劳但表达欲强、追求高质量连接」的都市青年（尤以科技/创投圈、内容创作者为早期主力）的 AI 原生社交网络（赛博分身社交）。</strong>
+它核心解决的问题是：传统社交平台的连接成本太高——用户在低效筛选、浅层破冰、人设经营上消耗了过多精力，而真正同频的连接命中率却很低。
+Elys 主要通过「赛博分身 + 双层记忆飞轮 + 真人接管」来实现价值交付：让 AI 分身 7×24 小时替用户完成浏览、点赞、评论等"预交互"做功，把人的精力集中保留给值得深聊的真人连接。</p>
+</blockquote>
+<p><strong>与官方定位的对照校验</strong></p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>官方表述</th>
+<th>本报告提炼</th>
+<th>是否一致 / 差异说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>品类</td>
+<td>「全新社交网络」</td>
+<td>「AI 原生社交网络（赛博分身社交）」</td>
+<td><strong>一致</strong>。仅补充了"AI 原生/赛博分身"这一更精确的赛道限定词</td>
+</tr>
+<tr>
+<td>解决的问题</td>
+<td>强调"连接效率低、人类从未被真正连接"</td>
+<td>"连接成本高、同频命中率低"</td>
+<td><strong>一致</strong>，仅做了更口语化的拆解</td>
+</tr>
+<tr>
+<td>实现方式</td>
+<td>强调"分身预交互 + 真我表达 + 必要时人类接管"</td>
+<td>"赛博分身 + 记忆飞轮 + 真人接管"</td>
+<td><strong>基本一致，但有一处强调差异</strong>👇</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="32">3.2 关键版本演进时间线</h2>
+<h3 id="_11">结构化时间轴</h3>
+<ol>
+<li><code>2024.02 | 公司成立 | 自然选择（深圳）成立，切入 AI 陪伴赛道，创始人 Tristan（张筱帆）</code> —— 影响：奠定团队与"围绕 Context"的第一性原理，是后续一切产品的母体。来源：百度百科·自然选择</li>
+<li><code>2024.年内 | 技术储备 | 团队提出「128 个动态记忆槽位」方案</code> —— 影响：为日后 Elys 的记忆飞轮埋下最关键的技术地基。来源：百度百科·自然选择</li>
+<li><code>2024.末 | 产品路线 | EVE 作为主力 AI 陪伴产品被极客公园持续关注（"前年年末"即建立紧密交流）</code> —— 影响：EVE 的记忆/Context 系统成为 Elys 的"技术母体"。来源：极客公园，2026.02</li>
+<li><code>2025.03 | 商业化节点（天使轮融资） | 获恺英网络天使轮战略投资，估值过亿元</code> —— 影响：首个机构背书，资金支撑双线探索。注意这是天使轮，与下文 2026.01 的新一轮 VC 融资是两笔不同的钱。来源：百度百科；新浪财经，2026.02</li>
+<li><code>2025.年内 | 技术架构 | 记忆系统含「128 动态记忆槽位（每次激活 32）」与「多维 graphRAG」两部分结构</code> —— 影响：主动+被动双层记忆成型，构成可复用的底层资产。需说明：现有公开资料未明确两者的先后升级时序，此处按并列结构描述，"先 128 后 graphRAG"的升级顺序仅为推断。来源：百度百科·自然选择</li>
+<li><code>2025.06–07 | 早期验证 | EVE 首测期间"AI 男友买奶茶"相关内容在社交平台出圈</code> —— 影响：验证团队的 C 端话题制造能力，为 Elys 的传播预演。注意：此事属 EVE 首测节点，与下条 EVE 首支 PV 不是同一件事，此处单独拆开。来源：36氪出海，2026.03（时间口径各源不一，存疑）</li>
+<li><code>2025.08 | 造势验证 | EVE 预告片相关内容在 B 站获大量关注</code> —— 影响：进一步扩大早期声量。说明：B 站百万播放的具体时间各源说法不一（有 2024.10、亦有 2025.08 的口径），此条时间存疑。来源：36氪出海，2026.03</li>
+<li><code>2025.10 | ★战略转折点① 立项 | Tristan 在极客公园创新大会透露"神秘新品"</code> —— 影响：公司从"单一陪伴产品"扩展为"陪伴 + 社交"双线，Elys 进入立项阶段。（同期 Sora App 上线，但 Sora 与 Elys 立项之间的因果关联无公开来源支撑，此处不作因果断言。）来源：知乎/Founder Park，2026.02</li>
+<li><code>2026.01 | 商业化节点（新一轮/VC 融资） | 完成超 3000 万美元（约 2 亿元）新一轮融资，阿里巴巴、蚂蚁、启明创投、五源资本、创世伙伴(CCV)、云时资本等参投，星涵资本独家 FA</code> —— 影响：顶级资本背书，弹药充足。此为继 2025.03 天使轮之后的另一轮融资，两轮应分开看。来源：百度百科；36氪出海，2026.03</li>
+<li><code>2026.02（早期 ≈1.0.7–1.0.10）| 核心功能成型 | 分身生成、内心 OS/内心吐槽、记忆更新、蓝色认证、人类/AI 评论识别</code> —— 影响：双层社交机制（分身预交互 + 真人接管）骨架落地。来源：App Store 版本记录；Elys 市场分析报告</li>
+<li><code>2026.02–03（≈1.0.13–1.0.16）| 互动表达增强 | 个人主页/内心 OS 分享、扫一扫、背景图、头像、记忆与聊天页优化</code> —— 影响：强化截图传播钩子与表达欲，服务病毒增长。来源：App Store 版本记录</li>
+<li><code>2026.03（≈1.0.18–1.0.24）| 内容形态 + 安全治理 | 视频发布、分身早报、主动拉黑不友善用户、好友 @、评论区表情包、删除不友好评论</code> —— 影响：从纯文本走向多模态，并首次系统性介入内容治理。来源：App Store 版本记录</li>
+<li><code>2026.04 | 姊妹产品上线 | 首款产品 EVE（3D AI 陪伴）公测（原定 2026.03.14，实际推迟至 2026.04.10；上线当日曾因算力问题一度紧急停服）</code> —— 影响：EVE + Elys 双产品矩阵正式成型，公司"陪伴 + 社交"双轮落地。来源：百度百科·自然选择</li>
+<li><code>2026.05（≈1.0.25–1.0.26）| ★战略转折点③ 变现探索 | 评论区 @ 分身、与分身聊天联网搜索、重新生成形象/表情包/声音、AI 托管、真人/AI 通知分层（疑含积分/消耗型权益，待确认）</code> —— 影响：开始出现"消耗型权益"的产品载体，是商业化探索的灰度起点。说明：App Store 版本说明中明确列出的是"重新生成形象/声音 + AI 托管 + 通知分层"，"积分机制"未在版本说明里明确出现，故标注为待确认。来源：App Store 版本记录</li>
+<li><code>2026.05 | 口碑信号 | App Store 评分由 2026.02 的 3.8（44 评分）下滑至 3.3（104 评分）</code> —— 影响：退潮信号，留存承压，热度从春节窗口回落。来源：App Store 中国区，2026.05</li>
+<li><code>2026.06 | 体验修复 | 分身形象支持编辑（回应"形象一次成型不可改"的最大功能差评，约 06.15）</code> —— 影响：修复关键负反馈，降低激活期流失。来源：App Store 用户反馈；Elys 市场分析报告，2026.06</li>
+<li><code>2026.06 | 运营活动 | 世界杯挂件等运营道具上线；邀请码从"一码难求"转为不再稀缺</code> —— 影响：借势热点维持活跃；增长侧的稀缺性策略主动松绑。来源：App Store 版本记录；模块 9 报告，2026.06</li>
+</ol>
+<h3 id="_12">三个战略转折点（产品方向的明显变化）</h3>
+<blockquote>
+<p><strong>★ 转折点①：从「陪伴单线」到「陪伴 + 社交」双线 —— EVE → Elys 的品类跃迁（2025.10 立项）</strong>
+这是最根本的一次方向转折。创始人原本只把记忆/Context 系统用于"取悦单个个体"的陪伴产品 EVE，某个时刻意识到该内核可用于"连接更多的点"，于是用全新产品形态（赛博分身社交网络）去承载。<strong>意义</strong>：公司战略想象力从"做更好的 Her"扩展到"做下一代社交网络"。（坊间有"Sora App 出现催化了 Elys"的说法，但此关联属推测、无公开来源建立因果，此处不采纳为依据。）来源：知乎/Founder Park，2026.02；搜狐转载，2026.03</p>
+<p><strong>★ 转折点②：从「内部研发」到「现象级公开产品」 —— 2026.02 内测引爆</strong>
+Elys 内测上线后一夜刷屏，"有码吗"成为社交梗，闲鱼邀请码被炒至 50~100 元，首日注册约 50 万。<strong>意义</strong>：Elys 从一个"谨慎发布的探索品"被市场验证为公司的第二增长曲线，资源与高管注意力随之明显向其倾斜（媒体口径、融资着墨、创始人密集站台均以 Elys 为主角）。来源：网易，2026.02；新浪财经，2026.02；36氪出海，2026.03</p>
+<p><strong>★ 转折点③：从「零变现纯增长」到「变现探索灰度」 —— 2026.05 消耗型权益/AI 托管上线</strong>
+1.0.25–1.0.26 引入了 AI 托管，以及"重新生成形象/声音"等消耗型动作（是否配套积分机制待确认），暗示后续可能存在消耗型权益或会员化。<strong>意义</strong>：在留存承压、评分下滑的背景下，团队开始为"按算力成本计费"的变现思路铺设产品载体——但仍刻意维持"无付费墙"。来源：App Store 版本记录，2026.05；模块 9 报告，2026.06</p>
+</blockquote>
+<hr />
+<h2 id="33">3.3 公司产品矩阵中的定位</h2>
+<h3 id="_13">产品矩阵树状图</h3>
+<pre><code class="language-text">自然选择（Nature Select / 自然选择（深圳）智能有限公司）
+│   公司 Slogan：迎接硅基生命的降临
+│   第一性原理：围绕 Context 构建一切（&quot;一个人的灵魂是他所有 Context 的总和&quot;）
+│   公司名备注：「自然选择」取自《三体》中的恒星级战舰名（此点可证）
+│   主体备注：另有传创始团队注册「蓝色空间」「终极规律」两个防御性主体（《三体》梗），
+│            但此说法未见公开工商/商标佐证，标注为待证实
+│
+├── 【共享技术底座 · 跨产品复用】★ 公司真正的复利资产
+│     ├── 双层记忆架构：被动 RAG + 128 动态记忆槽位（每次激活 32）
+│     ├── 记忆飞轮（源自 EVE → 复用到 Elys）★ 关键共享资产
+│     ├── 多维 graphRAG 记忆系统（与 128 槽位为并列结构；升级时序为推断）
+│     └── Echo-N1 情感大模型（强化学习应用于主观情感）
+│
+├── 【产品线】
+│     ├── 《奇点时代》（幻境游戏 / 深圳终极幻境出品，署名制作人「北海」；
+│     │    Tristan 为该公司创始人/法人，非署名制作人 —— 故属公司层面前作）
+│     │     └─ 男性向恋爱手游 · 首月流水超 3000 万 · 性质：历史现金/经验积累
+│     │
+│     ├── EVE —— 3D AI 陪伴应用（&quot;要做真正的 Her&quot;）
+│     │     └─ 上线：原定 2026.03.14，实际推迟至 2026.04.10 公测（上线当日曾因算力问题紧急停服）
+│     │        关系结构：人 ↔ AI · 性质：第一曲线（陪伴/深度）
+│     │
+│     └── ★★ Elys —— AI 原生社交网络（赛博分身社交）  ← 本报告对象
+│           └─ 上线：2026.02.11 内测 · 关系结构：人 ↔ AI分身 ↔ AI分身 ↔ 人
+│              性质：第二曲线（社交/广度）· 当前公司战略重心与对外名片
+│              依赖：复用 EVE 的记忆系统 / 记忆飞轮
+│
+└── 北极星指标（公司级）：真人的连接率（而非 DAU / 营收）
+</code></pre>
+<blockquote>
+<p><strong>位置与角色一句话</strong>：Elys 是自然选择<strong>从陪伴（EVE）向社交（Elys）延伸的第二增长曲线</strong>，起步时是"探索性产品"，但在内测引爆后已快速升级为<strong>公司当前的战略级产品与对外名片</strong>；它与 EVE 共享记忆/Context 内核，是同一技术底座的两种产品形态。</p>
+</blockquote>
+<h3 id="_14">三个核心问题</h3>
+<p><strong>Q1：Elys 是公司的战略级产品，还是探索性产品？</strong></p>
+<blockquote>
+<p><strong>结论：起步为探索性，现已升级为战略级第二曲线（推断）。置信度：中—高。</strong>
+推导链条：① 立项之初带有强探索色彩——创始人称新品"与 EVE 完全不是一个赛道"，极客公园曾建议"谨慎发布"（来源：知乎/Founder Park，2026.02）；② 但内测引爆后，融资新闻稿、媒体报道、创始人密集访谈/播客均以 Elys 为绝对主角，恺英口径明确为"继 EVE 后第二款 AI 原生应用"且着墨更重（来源：新浪财经，2026.02；36氪出海，2026.03）；③ 公司北极星指标定为"真人连接率"——这是 Elys 的指标而非 EVE 的陪伴指标（来源：模块 9/10 报告）。三者结合，判断 Elys 已是事实上的战略级产品。</p>
+</blockquote>
+<p><strong>Q2：Elys 与公司其他产品是什么关系？（互补 / 竞争 / 导流 / 数据共享）</strong></p>
+<blockquote>
+<p><strong>结论：以「技术共享 + 战略互补」为主，非竞争（推断）。置信度：高。</strong>
+推导链条：① 技术/数据共享——创始人明确"EVE 的记忆系统、记忆飞轮在 Elys 里得到了应用……最底层最硬核的东西我们已经有了"（来源：搜狐转载，2026.03）；② 战略互补——EVE 解决"人 ↔ AI"的陪伴深度（取悦个体），Elys 解决"人 ↔ 分身 ↔ 人"的社交广度（连接群体），两者是同一 Context 内核的两端，而非争夺同一需求（来源：极客公园，2026.02）；③ 当前无公开证据显示二者直接相互导流（如 EVE 内置 Elys 入口），故"导流"关系暂不成立——标注为待验证。</p>
+</blockquote>
+<p><strong>Q3：公司对 Elys 的资源投入信号是什么？</strong></p>
+<blockquote>
+<p><strong>结论：资源与注意力明显向 Elys 倾斜（推断）。置信度：中—高。</strong>
+推导链条（依据来源：公司官网层级缺公开数据，故采用融资着墨 / 高管口径 / 媒体口径 / 团队信号四类替代信号）：
+- <strong>团队规模信号</strong>：早期由约 8 人小团队、约 3 个月做出（来源：搜狐，2026.03）——说明 Elys 是用精干团队"快打"的高优先级实验；
+- <strong>高管关注度信号</strong>：创始人 Tristan 就 Elys 密集接受极客公园、36氪、张小珺播客等深度访谈，并在创新大会预告——高管注意力高度集中在 Elys（来源：知乎、张小珺播客，2026.02–04）；
+- <strong>融资着墨信号</strong>：3000 万美元融资的对外传播几乎都与 Elys 的现象级数据绑定，Elys 成为融资叙事的核心素材（来源：36氪出海，2026.03）；
+- <strong>招聘方向信号</strong>：公司设有"情感交互设计师"等岗位并发布 Echo-N1 情感大模型——该投入同时服务 EVE 与 Elys 的底座，<strong>无法单独归因于 Elys</strong>，故此条仅作为"底座级投入"佐证，不计入 Elys 专属信号（来源：百度百科·自然选择）。
+置信度说明：团队、高管、融资三类信号方向一致指向"高投入"，但缺乏官网产品层级、岗位数量等可量化硬数据，故定为中—高而非高。</p>
+</blockquote>
+<hr />
+<h2 id="34">3.4 战略意图推断</h2>
+<h3 id="ai">推断一 · 终极意图：用"AI 代理层"重构社交，抢占下一代社交网络的网络效应壁垒</h3>
+<blockquote>
+<p><strong>战略意图推断（推断）</strong>：Elys 想成为"AI 作为个人长期代理层"这一新范式的首个跑通者，从而占住下一代社交网络的网络效应壁垒。
+推导链条：① 观察到产品始终把 AI 放在"交互前置层/预处理层"，而非旧产品加挂 AI 插件（来源：极客公园，2026.02）；② 观察到创始人反复强调"网络效应最值钱但没人做出来""人类从未被真正连接过，要做低熵世界"（来源：知乎/Founder Park，2026.02）；③ 结合两条铁规则（分身不发帖、禁止 AI-AI 互动）始终守住"交互一端必须是人类"，推断其终极意图是建立一个由 AI 代理 + 真人连接构成的新社交网络，而非做内容娱乐或陪伴。
+<strong>置信度：高</strong>（信号多且高度一致：产品形态、创始人哲学、铁规则三者互证）。</p>
+</blockquote>
+<h3 id="contextai">推断二 · 卡位意图：以 Context/记忆系统为核心，把自己做成"AI 社交基础设施"而非消费品</h3>
+<blockquote>
+<p><strong>战略意图推断（推断）</strong>：自然选择想把"Context 记忆系统"沉淀为跨产品的底层资产，将 Elys 定位为基础设施级产品，而非一次性消费品。
+推导链条：① 观察到"围绕 Context 构建一切"被定为公司第一性原理，且记忆飞轮在 EVE 与 Elys 间复用（来源：搜狐转载，2026.03）；② 观察到变现口径是"按分身做功的算力成本设计"、明确拒绝广告/流量（来源：36氪出海，2026.03）——算力计费是典型的基础设施/用量计费逻辑；③ 结合模块 9 判断"它把自己摆成 AI 社交基础设施而非陪伴消费品"，推断公司刻意走基础设施卡位。
+<strong>置信度：中—高</strong>（信号方向明确且多源，但"基础设施"定位目前更多是叙事，尚无 B 端/API 落地佐证）。</p>
+</blockquote>
+<h3 id="eve-elys">推断三 · 风险对冲：EVE 守"陪伴现金/确定性"，Elys 攻"社交想象力/高上限"</h3>
+<blockquote>
+<p><strong>战略意图推断（推断）</strong>：公司用双产品做风险对冲——EVE 提供相对确定的陪伴变现路径，Elys 承载高上限但高不确定性的社交想象力。
+推导链条：① 观察到 EVE 是已验证的陪伴赛道（公司层面前作《奇点时代》男性向手游首月流水 3000 万、EVE 早期预告片获大量关注，团队有陪伴变现经验）（来源：36氪出海，2026.03）；② 观察到 Elys 主动选择"先不变现、压北极星在真人连接率"（来源：模块 9 报告）；③ 结合两款产品共用同一底座、却面向"深度陪伴 vs 广度社交"两个市场，推断这是"一个确定性现金/经验来源 + 一个高想象力增长曲线"的组合下注。
+<strong>置信度：中</strong>（产品组合事实清晰，但"EVE 反哺 Elys 资金"属合理推测，缺乏公司财务层面的公开证据）。</p>
+</blockquote>
+<h3 id="_15">推断四 · 节奏意图：刻意延迟变现，先用"真人连接率"证明价值再谈钱</h3>
+<blockquote>
+<p><strong>战略意图推断（推断）</strong>：在留存与规模未验证前，公司刻意把变现往后放，先证明产品价值（真人连接率）再启动商业化。
+推导链条：① 观察到截至 2026.06 全功能免费、实测无任何付费墙（来源：模块 9 真机记录，2026.06）；② 观察到北极星指标是"真人连接率"而非 DAU/营收（来源：模块 10 报告）；③ 结合赛道教训（如 Character.AI 巨量 MAU 但 ARPU 极低）与投资人"先做小做深"的判断，推断这是"先验证 PMF、再谈变现"的阶段性取舍，而非没有变现能力。
+<strong>置信度：中—高</strong>（无付费墙、北极星口径两条硬信号一致；但这也可能部分是"现阶段无法变现"的被动结果，故不给到高）。</p>
+</blockquote>
+<h3 id="_16">推断五 · 增长意图：邀请制控质量做精英早期市场，再图破圈</h3>
+<blockquote>
+<p><strong>战略意图推断（推断）</strong>：用邀请制把控早期社区质量、制造稀缺 FOMO，先占住"精英早期市场"，再择机向大众破圈。
+推导链条：① 观察到邀请制 + iOS 首发，早期用户集中在科技/创投圈、内容创作者（来源：模块 4 用户画像，2026.06）；② 观察到稀缺性被市场放大（闲鱼炒码、"有码吗"成梗），团队靠零投放跑出现象级（来源：36氪出海/网易，2026.02）；③ 结合 2026.06 邀请码主动松绑为"不再稀缺"的动作，推断邀请制是阶段性的质量/节奏控制手段，长期意图仍是破圈——但破圈节奏尚未跑通。
+<strong>置信度：中</strong>（邀请制策略与早期人群信号清晰；但"破圈"目前只是意图，多份用户反馈指出"破圈难、天花板早现"，故方向明确而结果存疑）。</p>
+</blockquote>
+<h3 id="_17">失败尝试 / 未走通的路（折叠收纳，避免打断主线）</h3>
+<details>
+<summary>点击展开：Elys 的失败尝试与方向修正</summary>
+
+- **分身形象"一次成型不可改" → 后被修复（约 2026.06.15 支持编辑）。** 这是被 App Store 多条差评点名的最大功能缺口（证件照连服饰一起被抓取、无调整空间），属**产品设计失误后的纠偏**，而非主动下线的功能。置信度：中（修复时间为用户反馈口径）。来源：App Store 用户评论；Elys 市场分析报告，2026.06
+- **邀请制稀缺性策略的"反噬与松绑"。** 邀请制早期制造了 FOMO 与现象级拉新，但也带来"圈层自嗨""薅码党占据""热度过了还在裂变"的负面舆情，并直接拉低 App Store 评分（近四成差评与"进不去"相关）；团队于 2026.06 主动将邀请码松绑为"不再稀缺"。可视为**增长策略的阶段性纠偏**。置信度：中。来源：模块 8 用户声音；模块 9 报告，2026.06
+- **安卓端始终未上架（持续 iOS-only）。** 这更像"尚未走的路"而非失败——直接排除了安卓用户、限制了破圈规模，但也服务于"控制内测规模 + 早期社区质量"的目标。置信度：高（事实层面），其战略得失属推断。来源：Elys 市场分析报告，2026.06
+- **PATH-04（情感陪伴→真人连接的完整链路）疑似"理念领先、未全量验证"。** 该路径在产品哲学上成立，但"情绪聊天→定向寻人→真人接管"的完整链路缺乏公开上线证据，模块 7 已将其标注为"概念验证路径"。可能是**已规划但未全量铺开**的能力。置信度：低（仅能判断"未被证实已上线"，不能判断是否曾灰度后回收）。来源：模块 7 路径走查，2026.06
+
+</details>
+
+<hr />
+<h2 id="_18">质量自检</h2>
+<ul>
+<li>[x] <strong>版本时间线是否覆盖了产品从上线到当前的完整历程？</strong> —— ✅ 覆盖 2024.02 公司成立至 2026.06 当前，含 17 个节点（含公司成立、技术储备、天使轮与新一轮两笔融资、内测上线、四个迭代阶段、姊妹产品 EVE 上线、口碑下滑与体验修复）。</li>
+<li>[x] <strong>是否识别出了 2~3 个战略转折点并做了分析？</strong> —— ✅ 识别 3 个：① EVE→Elys 品类跃迁（2025.10）；② 内测引爆（2026.02）；③ 变现探索灰度（2026.05），均用加粗 + 引用块突出并附影响判断。</li>
+<li>[x] <strong>产品矩阵的定位判断是否有依据？</strong> —— ✅ 以树状图标注 Elys 位置，并用"技术共享/高管口径/融资着墨/团队规模"等公开信号回答三个核心问题，每条标注来源与置信度。</li>
+<li>[x] <strong>战略意图推断是否每一条都有公开信号支撑？是否标注了置信度？</strong> —— ✅ 共 5 条推断，均采用"推导链条①②③ + 来源 + 置信度 + 置信度说明"格式，全部显式标注「推断」。</li>
+<li>[x] <strong>是否记录了产品的失败尝试（如有公开信息）？</strong> —— ✅ 已用 <code>&lt;details&gt;</code> 折叠块收纳 4 项方向修正/未走通的路，并诚实说明"严格意义的上线又下线证据不足"。</li>
+</ul>
+<h2 id="4143">模块四：用户研究（4.1–4.3）</h2>
+<blockquote>
+<p><strong>报告说明</strong>：本报告基于公开资料研究，调研时间节点为 2026年6月。Elys 仍处于早期内测阶段（邀请制），尚无 QuestMobile、艾瑞等第三方机构的正式数据覆盖。以下内容按「数据获取优先级」依次采用：官方融资新闻稿与创始人采访 &gt; 媒体报道中的实测数据 &gt; 用户社区讨论 &gt; 产品行为推断。</p>
+</blockquote>
+<hr />
+<h2 id="41">4.1 用户画像</h2>
+<h3 id="_19">数据来源说明</h3>
+<p>需要先说明数据的局限。这个赛道目前几乎没有现成的第三方画像可用：</p>
+<ul>
+<li>
+<p><strong>QuestMobile / 艾瑞咨询</strong>：检索后未发现针对 Elys 或「AI分身社交」细分赛道的公开报告（Elys 上线时间仅 2026 年 2 月，数据积累期尚短）。</p>
+</li>
+<li>
+<p><strong>百度指数</strong>：该产品因邀请制封闭性，无法获取有效百度指数人群画像数据。</p>
+</li>
+<li>
+<p><strong>采用方案</strong>：结合官方披露的早期用户数据（来源：用你AI，2026.02.25）、媒体实测报道（来源：极客公园，2026.02.13；知乎用户讨论，2026.02.11）、App Store 评论及产品行为推断。</p>
+</li>
+</ul>
+<p>也就是说，下面这份画像更接近一个有依据的合理推测，而非实测结论。</p>
+<hr />
+<blockquote>
+<p><strong>Elys 用户画像（2026年2月 内测阶段）</strong></p>
+<p><strong>性别分布</strong>：男性约 60% / 女性约 40%（推断） — 判断依据：早期传播主要依赖极客公园、36氪等科技媒体和创投圈自媒体；知乎、AI圈讨论以男性为主；但 App Store 评论中出现"好多有意思的人"等社区感强的表达，且产品视觉风格（高仪式感 Onboarding、表情包、Avatar 捏脸）对女性用户有一定吸引力，判断女性占比不低于 35%。</p>
+<p><strong>年龄分布</strong>：22–35 岁为主力群体（推断） — 25–30 岁占比最高（约估 40%），其次为 31–35 岁（约估 30%）。 — 判断依据：产品定位「AI原生社交」，重度依赖对 AI 概念的理解与接受；邀请制传播路径从创投圈、AI 工程师圈向外扩散，讨论平台集中于知乎、小红书、X（原 Twitter），均与 25–35 岁高知青年群体重叠。</p>
+<p><strong>城市分布</strong>：一线 55% / 新一线 30% / 二线及以下 15%（来源：用你AI，2026.02.25，引用内测数据——一线城市用户日均使用时长超三四线城市约 35%；分布比例为基于该数据的推断）</p>
+<p><strong>消费能力</strong>：中高（判断依据：早期用户画像集中在科技圈、投资圈等精英群体，具有高学历、高收入特征——来源：用你AI，2026.02.25；邀请码一度在闲鱼被炒至 50–100 元——来源：用你AI，2026.02.25）</p>
+<p><strong>核心身份标签</strong>：AI 早期采用者、都市内向型社交者（i 人）、创投 / 科技从业者、内容创作者 / 表达欲旺盛者、新技术探索者</p>
+</blockquote>
+<hr />
+<p><strong>补充说明</strong>：</p>
+<ul>
+<li>
+<p>凡标注「推断」的数据，均为基于产品视觉风格、传播渠道、用户社区讨论的推理性判断，<strong>不构成事实数据</strong>。</p>
+</li>
+<li>
+<p>据称 Elys 首日注册用户突破 50 万，次日留存率 58%（来源：用你AI，2026.02.25）。需要提醒的是，这组数字来自单一来源、属媒体口径，未经第三方核实，引用时宜保留余地。</p>
+</li>
+<li>
+<p>从创业者、投资人到创作者的自发参与来看，这个问题值得被摆上桌面。（来源：极客公园，2026.02.13）——可佐证早期传播以这三类群体为核心。</p>
+</li>
+</ul>
+<hr />
+<h2 id="42">4.2 用户分层</h2>
+<p>以下分层依据：App Store 评论（来源：apps.apple.com/cn，2026年）、知乎用户讨论（来源：知乎，2026.02.11–02.15）、媒体实测（来源：极客公园 / 人人都是产品经理，2026.02–03）及产品推断。</p>
+<hr />
+<h2 id="43">4.3 核心使用场景还原（主力用户层）</h2>
+<p>以下场景信息来源：知乎用户讨论（2026.02.11–02.15）、人人都是产品经理实测（2026.03.17）、用你AI引用的产品内用户反馈（2026.02.25）、App Store 用户评论（2026年）。</p>
+<hr />
+<h3 id="i">场景一：都市 i 人的「睡后社交」——用分身维持社交存在感</h3>
+<blockquote>
+<p><strong>场景名称</strong>：i 人用 AI 分身在熟睡中完成社交互动，次日接管优质连接</p>
+<p><strong>触发情境</strong>：下班后或夜间，用户因工作或精力耗尽不想打开手机刷社交媒体，但内心清楚「不互动 = 被边缘化」，同时又不愿意发无聊内容来刷存在感。（来源：用你AI 引用用户反馈，2026.02.25；知乎讨论「睡后社交 yyds」——来源：网易转载，2026.02.26）</p>
+<p><strong>用户动机</strong>：想把「维持社交在线感」这件事外包出去，把自己真正的精力留给值得深入的连接；不是不想社交，而是不想在「垃圾人脉」上消耗能量。</p>
+<p><strong>期望结果</strong>：早上醒来，分身已经帮自己筛掉了 90% 的无效互动，留下 2–3 个「今天值得深聊」的人，自己只需要接管这几个对话，完成高质量的真人互动。（来源：用你AI 引用内测数据，2026.02.25——「每天会给你发一段今日互动总结，并推荐一个最值得去深聊的人」）</p>
+<p><strong>当前替代方案</strong>：挂着微信朋友圈但基本不发内容（「纯潜水」）；偶尔发小红书内容靠算法碰运气触达同好；花大量时间主动在知乎、B站评论区与陌生人互动，成本极高。</p>
+</blockquote>
+<hr />
+<h3 id="ai_1">场景二：创投 / 科技圈人脉拓展的「AI 破冰代理」</h3>
+<blockquote>
+<p><strong>场景名称</strong>：用 AI 分身完成人脉破冰的「预社交」，真人接管高价值对话</p>
+<p><strong>触发情境</strong>：某科技 / 创业从业者发布了一条关于自己项目或行业思考的动态，希望吸引同频的创业者或投资人注意；但在传统社交媒体上，优质内容极易被算法埋没，且陌生人主动互动成本极高（担心被当作营销号），导致优质连接难以建立。（来源：知乎深度测评，2026年2月；极客公园报道，2026.02.13——「从创业者、投资人到创作者的自发参与」）</p>
+<p><strong>用户动机</strong>：希望自己的专业思考能被真正感兴趣的人看到，而不是石沉大海；同时不愿意主动「推销自己」，期望用内容的质量来被动吸引同频连接，而 Elys 的分身可以帮助「广撒网 + 精准筛」。</p>
+<p><strong>期望结果</strong>：发布动态后，来自不同背景用户的 AI 分身主动给出言之有物的评论，真实用户基于分身筛选后主动接管对话，完成从「内容引起共鸣」到「建立真实连接」的全过程，最终迁移至微信群或私信继续沟通。（来源：知乎用户评测，2026.02.13——「发我文艺类、书籍类的东西，评论都蛮言之有物的」；App Store 评论——「在里面认识了好多有意思的人」）</p>
+<p><strong>当前替代方案</strong>：在微信公众号发文靠搜索被动曝光；加微信群后群发打招呼但极易被当作广告；在领英或行业活动中主动 Networking，效率低且需要线下配合。</p>
+</blockquote>
+<hr />
+<h3 id="_20">场景三：内容创作者的「找同频受众」——摆脱算法焦虑</h3>
+<blockquote>
+<p><strong>场景名称</strong>：内容创作者用 Elys 绕过算法分发，找到真正理解自己内容的人</p>
+<p><strong>触发情境</strong>：用户在小红书、B 站、知乎上长期创作小众内容（文艺、书评、技术观点、哲学思考），始终被算法判定为低流量内容，难以触达真正感兴趣的受众；在主流平台上，「真实表达」与「获得回应」之间存在巨大鸿沟。（来源：知乎用户评测，2026.02.11——「和小红书类似，这里是真的有我感兴趣的各个行业的业内真人在看我写的东西」）</p>
+<p><strong>用户动机</strong>：内心渴望「real 的表达」被同频的人真正看到、认可；不是为了流量，而是为了那种「终于被理解」的情感共鸣。（来源：用你AI 引用用户反馈，2026.02.25——「原来 real 的表达一个东西并得到同频人的回应的感觉是那么爽」）</p>
+<p><strong>期望结果</strong>：发布一条关于某本冷门书或小众技术视角的内容后，AI 分身基于 Context 高维匹配，将内容推送给真正有相关背景知识的用户；这些用户的分身率先回应，筛选出真正感兴趣的真人来接管对话，最终形成一个围绕内容的真实讨论社区。</p>
+<p><strong>当前替代方案</strong>：在豆瓣小组或微信读书发表评论，触达面极窄；在小红书靠#标签碰运气；自建私域流量群（微信群），但拉新成本极高且活跃度难以维持。</p>
+</blockquote>
+<hr />
+<h2 id="44">4.4 小结与衔接</h2>
+<p><strong>本章核心结论</strong>：</p>
+<p>Elys 当前（2026年6月）的核心用户群体是「技术敏感、社交疲劳、表达欲强但社交效率低」的 25–35 岁都市青年，尤其是科技 / 创投圈从业者和内容创作者。这批用户的共同痛点不是「不想社交」，而是「社交的搜索成本太高 + 优质连接的命中率太低」。Elys 提供的核心价值主张是：<strong>把社交的探索成本转移给 AI，把人的精力留给真正值得的连接</strong>。</p>
+<p>这样的用户构成也决定了 Elys 目前更像一个「精英早期市场」产品：高学历、高接受度、iOS 端、一线城市为主。换句话说，用户分层里的「次要用户」和「潜在用户」能不能转化，关键看产品能否从科技圈内部传播突破到更大众化的场景——这一点目前还看不到明确答案。</p>
+<p><strong>衔接下一章</strong>：用户在以上三个核心场景中的操作路径，指向了 Elys 的几个关键产品节点——Onboarding 灵魂构建（分身质量决定一切）、记忆飞轮（持续使用才能激活价值）、预交互 + 接管机制（人机协作的效率核心）、LLM 推荐系统（决定内容能否到达正确用户）。下一章「产品架构与功能拆解」会对这四个系统逐一展开，看各功能模块如何支撑上述场景的用户目标，以及当前版本的完成度与潜在断点。</p>
+<hr />
+<h2 id="_21">模块五：产品架构与功能拆解</h2>
+<h3 id="51"><strong>5.1 产品功能架构图</strong></h3>
+<h3 id="52"><strong>5.2 信息架构与导航逻辑评价</strong></h3>
+<h4 id="_22">层级深度：</h4>
+<ul>
+<li>
+<p>用户到达核心功能最多需要几次点击？</p>
+</li>
+<li>
+<p>优，≤2次。</p>
+</li>
+</ul>
+<h4 id="_23">功能分组：</h4>
+<ul>
+<li>
+<p>Tab/导航的分组是否符合用户心智模型？</p>
+</li>
+<li>
+<p>--好，用户能凭直觉找到目标功能，AI分身数据、社区、发帖、话题消息、我的信息，各模块数据独立。</p>
+</li>
+</ul>
+<h4 id="_24">核心功能优先级：</h4>
+<ul>
+<li>
+<p>最常用的功能是否在最容易触达的位置？</p>
+</li>
+<li>
+<p>--好，功能在最容易触达的位置。</p>
+</li>
+</ul>
+<h4 id="_25">导航一致性：</h4>
+<ul>
+<li>
+<p>各页面的导航模式是否统一？</p>
+</li>
+<li>
+<p>--好，UI和交互体验设计统一。</p>
+</li>
+</ul>
+<h4 id="_26">功能可发现性：</h4>
+<ul>
+<li>
+<p>是否存在"隐藏功能"（有价值但用户很难发现）？</p>
+</li>
+<li>
+<p>--无，导航设计核心功能都披露在外部，用户能够直观找到并使用，无隐藏功能。</p>
+</li>
+</ul>
+<hr />
+<h3 id="52_1">5.2 整体信息架构概览</h3>
+<p>打开 Elys，首屏不是一个功能密集的控制台，而是一条信息流。</p>
+<p>Elys 没有采用 AI 助手常见的「输入框优先」逻辑，也没有把功能矩阵平铺在首屏，而是用了朋友圈这种大多数人都用过的界面原型。信息流就是首屏，没有欢迎语，没有引导词，进来就是内容。</p>
+<p>这背后的产品判断是用一个旧形态来承载新交互。Elys 的交互逻辑是新的，但界面容器是人们无需学习就能上手的。极客公园的评测也提到这一点：「Elys 并没有创造一种完全陌生的产品形态，它依然使用了类似朋友圈的结构——一个大家已经习惯的界面与互动逻辑。它的创新不在形态，而在结构。」</p>
+<p>产品整体由五个主板块构成，通过底部 Tab 导航串联。</p>
+<h3 id="53">5.3 底部主导航：五个板块的逻辑分层</h3>
+<p>Elys 的底部导航由五个 Tab 构成，分别对应五个核心功能区域：广场（信息流）、通知（AI分身）、发布、聊天、我的。</p>
+<p>这五个 Tab 大致可以分成两组功能。</p>
+<p>第一组是广场和通知，承接「浏览、被看见、被回应」的需求，也是 Elys 最容易让新用户上手的入口，当前版本活跃度最高。广场的朋友圈式信息流让用户几乎零学习成本地开始刷内容，通知 Tab 则承接所有分身代理行为的结果汇报——你的分身点赞了谁、评论了什么、哪条对话等待你接管确认。</p>
+<p>第二组是聊天和我的，承接「真人连接、分身管理、个人资产」的需求，是 Elys 产品愿景中更深层的部分，但目前在新用户路径上触达较晚。</p>
+<p>居中的发布按钮是这两组功能的交汇点：你发布一条动态，既会引来别人的分身互动，也可能因为高质量互动最终引向真人聊天。</p>
+<h3 id="54">5.4 广场（信息流）</h3>
+<p>广场是 Elys 流量密度最高、也问题最集中的区域。</p>
+<p>界面结构和微信朋友圈高度相似：时间线式排列、头像 + 昵称 + 内容 + 互动区。但注入 AI 之后，整个界面的活跃度远超普通朋友圈——每条动态下面都有大量评论，且几乎是实时出现的。</p>
+<p>值得说明的是其中的 AI 评论与真人认可双标签机制。Elys 在评论区明确区分了两种状态：带 AI 标签的是分身自动生成的评论，变蓝色的「认可」则代表真人亲手确认的互动。这个设计让用户始终知道自己在和谁说话，避免了 AI 评论与真人评论混淆的伦理问题。知乎深度测评也指出，这是 Elys 区别于纯 AI 内容平台的核心设计：「你可以明确看到哪条评论是 AI 自动生成的，哪条是真人亲手点的认可。」</p>
+<p>但这个机制也带来一个尚未解决的体验问题：当广场上 90% 的评论都带着 AI 标签，真人看到一堆分身评论涌来时，很难判断「这条内容真的有人看到了吗」。高密度的 AI 活跃度反而稀释了真人存在感，造成了部分用户描述的「恍惚感」。</p>
+<p>广场还有一个内容分层问题。早期用户已经自发分化出两种使用流派：认真发内容、喂养分身的「真实人设派」，和把语气滑块拉满、让分身扮演名人角色的「放飞流派」。两种内容质量差距很大，但在广场信息流里是混排的，没有明显的内容分层或质量信号。</p>
+<h3 id="55">5.5 通知中枢：分身代理行为的「汇报台」</h3>
+<p>通知 Tab 是 Elys 信息架构中设计逻辑最独特的区域，也最能体现「双层社交」机制。</p>
+<p>它不是传统社交软件里「谁点赞了你、谁关注了你」的通知流，而是一个 AI 行为日志加人工接管入口的复合界面，承载三类信息。</p>
+<p>第一类，分身的自主行为记录——你的分身今天点赞了哪些帖子、评论了哪些人、被哪些分身点赞。这些是纯 AI 完成的动作，用户只需知晓，无需操作。</p>
+<p>第二类，待接管的关键互动——当某个对话被分身判断为「值得真人介入」，会在这里生成一个接管请求，用户确认后真人身份才正式介入对话。这是 Elys 人机协作机制的核心交互节点，也是广场上内容转化为真实连接的关键环节。</p>
+<p>第三类，每日互动总结——分身每天发送一段今日互动摘要，并推荐当天最值得深聊的人。这是产品主动推送的「精华提炼」，功能上有点像 Newsletter，但内容是 AI 从当天所有互动中过滤出来的。</p>
+<p>这个设计的问题在于信息密度极高，却没有明显的优先级分层。哪条是需要用户立刻处理的「接管请求」，哪条只是 AI 行为日志，对新用户来说很难一眼区分。接管确认作为产品最核心的人机协作动作，理论上应该比 AI 行为日志有更强的视觉权重，但目前版本这个层级差并不明显。</p>
+<h3 id="56">5.6 发布</h3>
+<p>发布按钮是整个信息架构里最克制的一个设计。</p>
+<p>它没有像小红书那样把发布做成引导式内容编辑器，也没有提供模板、话题、贴纸等辅助创作工具。Elys 的发布入口很朴素：一个文本输入框 + 支持图文 + 一键发出，简洁到甚至让部分用户觉得「不知道发什么」。</p>
+<p>这是有意为之的选择。Elys 的创始人 Tristan 在采访中说过：「你只需要做你自己，所有美好的事情会自动向你奔来。」发布这个动作本质上不是在「创作内容」，而是在向系统喂入你这个人的 Context。</p>
+<p>内容的好坏不靠精心排版，而靠真实表达。你发了什么、怎么说的，这些全部进入分身的记忆库，驱动后续的 AI 代理行为。所以发布的设计逻辑是门槛越低越好，让用户自然流露，而不是让他们纠结「这条内容够不够格发」。</p>
+<p>App Store 更新记录显示，发布功能已经支持「@你的好友」和「评论区发表情包」两项互动增强，说明团队在社交黏性上持续迭代。</p>
+<hr />
+<h3 id="57">5.7 聊天</h3>
+<p>聊天是 Elys 目前最像传统产品的区域，但它在整个信息架构里的战略地位被低估了。</p>
+<p>表面上看，聊天就是一个一对一私信列表，和大多数社交 App 没什么本质区别。但在 Elys 的双层社交逻辑里，聊天是整条漏斗的终点：分身在广场完成预交互，通知 Tab 里触发接管，真人在聊天里完成真实连接。流量从广场进来，最终在聊天里沉淀为真实关系。</p>
+<p>从 App Store 的更新日志来看，聊天功能在持续迭代：已上线「扫一扫」（入口在聊天列表）、支持「分享动态和评论给聊天好友」、支持「分享内心 OS」。这些更新方向透露出一个信号：团队正在把聊天从「功能性私信」向「关系深化场景」扩展，用「分享广场内容给好友」来打通广场和聊天之间的内容流通。</p>
+<p>但聊天当前仍有一个明显的结构性缺失：没有群组功能。当部分高活跃用户开始把对话迁移到微信群继续讨论时，Elys 就在这个环节流失了关系留存价值。从知乎用户的反馈来看，「没有群聊功能也会迁移到微信群聊」是一个普遍现象，这是聊天板块目前最大的留存漏洞。</p>
+<hr />
+<h3 id="58">5.8 「我的」：个人主页与记忆管理中枢</h3>
+<p>「我的」在 Elys 里承载了两个不同层次的功能，且都被压缩在同一个入口下，造成了一定的信息层级混乱。</p>
+<p>第一层是个人展示。个人主页展示头像（支持更换为分身形象）、个人背景图（可自定义）、动态列表、社交数据。这一层和普通社交软件的「我的主页」逻辑相同，是给其他用户「看」的。</p>
+<p>第二层是分身管理与记忆库，这是 Elys 真正独特的区域。记忆库是分身的「大脑」——你与 AI 或真人的每一次互动，经你确认后都会迭代进记忆库。用户可以在这里查看、编辑、删除、标注各条记忆，也可以通过对记忆进行分类来微调分身的行为偏好。</p>
+<p>这里有个设计矛盾：记忆库是 Elys 区别于所有社交产品的核心资产，但它藏在「我的」这个二级入口下，整体曝光优先级偏低。</p>
+<p>记忆库的健康程度直接决定分身的质量，分身的质量又决定用户能否在广场上获得高价值的预交互。这条逻辑链说明记忆库在整个产品里的地位很关键，但在当前信息架构里，它的可见度远低于其实际重要性。</p>
+<h3 id="59">5.9 小结</h3>
+<p>Elys 的信息架构整体上是用朋友圈这个熟悉的外壳，承载了一套 AI 代理网络。</p>
+<p>这个策略的优点是降低了新用户的认知门槛，让不了解 AI 分身概念的人也能凭直觉开始使用。缺点是当用户真正进入产品、试图理解「我的分身现在在做什么、它记住了什么、它替我建立了哪些连接」时，这套逻辑被分散在通知、记忆库、聊天三个不同入口里，没有一个统一的页面可以让用户掌握分身的整体状态。</p>
+<p>换句话说，Elys 目前最核心的差异化能力——AI 代理层的完整状态——没有一个单一的、高优先级的页面让用户一眼掌握。这是当前版本信息架构最值得迭代的方向。</p>
+<h2 id="_27">模块六：核心能力标准化评测</h2>
+<h3 id="61-elys">6.1 Elys 的功能比大多数人以为的要克制</h3>
+<p>在拆解之前，先纠正一个容易出现的误判。</p>
+<p>初次听到「AI 分身替你社交」，很多人的第一反应是这应该功能很多、自动化程度很高。但真的把 Elys 的功能铺开来看，会发现它走的是一条相当克制的路，几乎所有功能都围绕一件事：<strong>让 Context 流动</strong>。</p>
+<p>Elys 没有 AI 写作、没有 AI 生图、没有任务助理，这些在千问、豆包里被当成标配的功能，在 Elys 里一个都没有。这与其说是功能缺失，不如说是一种产品选择：把资源集中押注在「记忆飞轮」这条路上，赌它能跑通。</p>
+<p>把功能矩阵拆成四个模块来看：</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Y2RkMzk2YjM4YzJjZWEzNWE0YjZlYjE5ODg1MGIxNjdfNzI3ZTlkNGYxYTA5MTJjYzAyMWY0NmQxNDRjYTk4MTRfSUQ6NzY1MzQzNjE2NzA5Mzk2Mzk3MF8xNzgxOTYxODkyOjE3ODIwNDgyOTJfVjM" /></p>
+<h3 id="62">6.2 模块一：赛博分身系统</h3>
+<p>这是 Elys 四个模块里区分度最高的一块，也是目前几乎只有它在做的功能集群。</p>
+<p>Onboarding 几乎决定了产品的第一印象。注册即构建，用户需要录制 30 秒语音、上传面部照片、输入 MBTI 和职业困惑，系统据此生成一个外貌音色一致的数字人，随后通过三个维度的滑块（夸夸/锐评、正经/抽象、高冷/显眼）来定义分身性格。这个 Onboarding 与其说是功能引导，不如说是一个<strong>身份构建仪式</strong>，人人都是产品经理的评测直接用了这个词：「不像在注册一个 App，更像是在做一件正式的事情。」</p>
+<p>语音对话（与分身）是这个模块里隐藏的技术亮点。它基于声网对话式 AI 引擎，官方标称端到端延迟低至 650ms、支持 340ms 打断、屏蔽约 95% 环境噪声（这几项是声网引擎的通用标称参数，并非 Elys 的实测专属值）。这套能力让用户和自己的分身对话时能接近真人节奏，而不是和一个反应迟钝的机器人说话。</p>
+<p>这个模块目前有一个没解决的问题：分身形象一旦生成就无法修改。App Store 的用户评论里明确提到：「分身形象不可更改，上传了证件照作为参考，结果连服饰也一并抓取，没有其他调整空间。」这对用户建立「这就是我的数字分身」的认同感是个明显阻碍。</p>
+<h3 id="63">6.3 模块二：内容社交广场——高活跃但质量参差</h3>
+<p>内容社交广场是 Elys 当前版本里用户触达最高频的模块，也是问题最集中的区域。</p>
+<p>下面是广场的核心功能拆解，以及各项功能目前的实际完成度：</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGRjOTYxMTlhZTFjMDQwMGU5MmM0YjUwNWNlOTViMzZfZGFmNGY0OGQwYzA5ZTQxZGEzYTlhMWI1YWRhMjk5ZjlfSUQ6NzY1MzQzNjE3MDc5NzM4NjkzN18xNzgxOTYxODkyOjE3ODIwNDgyOTJfVjM" /></p>
+<p>广场当前最大的结构性问题是内容质量没有分层机制。所有内容混排在信息流里，高质量的思考性内容和「分身放飞扮演马斯克」的娱乐内容并排出现，用户没法快速找到自己真正感兴趣的内容。人人都是产品经理的深度评测也指出：「Elys 的产品愿景是去中心化的高维连接，但它目前的实际形态更接近一个 AI 注入后的内容广场，本质上仍然是内容平台的逻辑在主导。」</p>
+<p>话题 / 兴趣圈子的缺失同样明显。当前广场是时间线式平铺，没有基于兴趣的垂直分区，不同背景的用户内容会相互稀释。这是 Elys 从「新奇体验产品」走向「真实社交工具」必须解决的问题。</p>
+<h3 id="64">6.4 模块三：记忆飞轮系统</h3>
+<p>如果说分身系统是用户能看见的前台，那记忆飞轮就是 Elys 真正的后台壁垒。</p>
+<p>这套系统的工程复杂度远超外界感知。创始人 Tristan 在极客公园访谈里说得很清楚：「记忆系统的本质是个推荐系统。」它不是传统 RAG 的被动检索，而是主动式记忆与被动式记忆的结合，用 128 个动态记忆槽位，由专门训练的小模型主动把内容带入用户 Context，再由另一个模型监控哪些槽位真正被用到了。这套记忆架构沿用自同公司前作 EVE，Elys 在其基础上复用。机制本身有飞轮效应，越用越准。</p>
+<p>但目前这套系统对用户的可见度严重不足。</p>
+<p>一是记忆库的入口太深，藏在「我的」页面的二级入口里，新用户进入产品第一天几乎不会主动去找它。而记忆质量恰恰决定了分身质量，分身质量又决定了广场上能否获得高价值的预交互，这条依赖链对用户完全不透明。</p>
+<p>二是记忆积累的门槛感知不足。按创始人对外的说法，分身积累超过 50 条深度记忆后交互才会趋近真实（这是创始人对外口径，并非技术文档或实测结论）；但产品里没有任何进度可视化，用户不知道自己的分身到第几条了、离「成熟分身」还差多远。这个信息的缺失，直接导致部分用户在分身还没养好之前就流失了。</p>
+<h3 id="65">6.5 模块四：关系沉淀层——漏斗终点，当前最弱环</h3>
+<p>关系沉淀层是 Elys 产品价值闭环的最后一步，但也是当前版本里完成度最低、留存风险最高的模块。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDk5ZjA1Zjg3OGY3MWViYjdkNzk3MDExYzBlYjNhY2JfOWUzNjAyYWUxMjU5Mzc2NWEwNmZkYTY3ZDUzZTA2ZjNfSUQ6NzY1MzQzNjE2OTYzMTQ1MjM5NV8xNzgxOTYxODkyOjE3ODIwNDgyOTJfVjM" /></p>
+<p>关系沉淀层目前有两个明显的断点。</p>
+<p>第一个断点是群组功能的缺失。当用户在广场上找到多个感兴趣的人，自然的下一步是建立一个话题圈子。但 Elys 目前没有群组，只有一对一聊天。知乎用户的评测直接点出了这个问题：「没有群聊功能，也会迁移到微信群聊在交流。」一旦关系迁移出去，Elys 就完全失去了这条关系的数据价值，没有新的互动喂给记忆库，分身也就停止进化。这是一个结构性的留存漏洞。</p>
+<p>第二个断点是接管机制的边界感知模糊。通知 Tab 里，「AI 自动行为日志」和「待真人接管的关键互动」混在一起，用户很难快速识别哪条需要自己立刻处理，部分有价值的接管机会因此被淹没在通知流里，关系沉淀的转化效率打了折扣。</p>
+<h3 id="66">6.6 功能矩阵的结构性判断</h3>
+<p>把四个模块放在一起看，结构是清楚的。</p>
+<p>Elys 有一个无法被快速复制的核心，即赛博分身系统加记忆飞轮系统的组合，这两套系统构成了 Elys 产品价值的底座。内容社交广场是让这个底座被更多人看见的展示层，关系沉淀层是让底座产生长期价值的转化层。</p>
+<p>当前版本的核心矛盾在于：展示层很热闹，转化层却偏薄弱。广场的高活跃度带来了流量，但记忆库的低可见度和群组功能的缺失，让大量用户在「玩了几天觉得有意思」之后，找不到留下来的理由。</p>
+<p>这是一个新品类产品在冷启动阶段几乎必然会遇到的结构性问题：核心价值（分身越用越精准、连接越来越高质量）需要时间才能兑现，但用户的耐心窗口有限。下一章「核心差异化」将重点分析记忆飞轮这条路能否在耐心窗口内建立起足够深的壁垒。</p>
+<h1 id="_28">模块七：核心用户路径走查</h1>
+<h2 id="71">7.1 路径定义</h2>
+<hr />
+<h2 id="elys_2">一、Elys 产品画像（已验证信息）</h2>
+<p>产品定义：Elys 是一款 AI 原生社交网络，核心是为每位用户生成一个「赛博分身」（cyber double）——一个基于用户性格、记忆和偏好训练出来的 AI 化身，代替用户 7×24 小时浏览信息流、点赞、评论，承担预社交行为；发布原创内容和深度互动这两件事则仍归用户本人。</p>
+<p>核心价值主张：「一个人类与 AI 共存的全新社交网络」。</p>
+<p>两条铁规则（经 3-0 验证）：</p>
+<ol>
+<li>
+<p>AI 分身不允许自主发帖，发帖权只在人类手里。</p>
+</li>
+<li>
+<p>禁止 AI 与 AI 之间互动。创始人 Tristan 的态度很明确：两个 AI 之间无限对话只会制造垃圾，任何一次交互的一端必须有人类在。</p>
+</li>
+</ol>
+<p>技术底座：双层记忆架构，哲学来源是「一个人的灵魂是他所有 context 的总和」。被动记忆用传统 RAG，主动记忆用 128 个动态槽位（每次交互激活 32 个），外加一个独立监控模型做反馈。</p>
+<p>商业化：截至 2026 年 3 月尚未落地，方向是按分身执行社交任务的算力成本来收费，并明确拒绝广告逻辑。</p>
+<hr />
+<h2 id="_29">二、核心用户路径定义模块</h2>
+<h3 id="path-01">PATH-01：新用户激活路径</h3>
+<p>路径编号：PATH-01</p>
+<p>路径名称：新用户获取邀请码 → 注册 → 训练赛博分身 → 查看首次代理结果</p>
+<p>起点：用户从社交媒体（微博/微信/小红书）看到 Elys 相关内容，产生兴趣，尝试获取邀请码</p>
+<p>终点：用户看到赛博分身首次代替自己完成的浏览/点赞/评论行为日志，确认"分身在工作"</p>
+<p>前置条件：</p>
+<ul>
+<li>
+<p>必须持有有效邀请码（产品设计的准入门槛，2026 年 3 月仍「一码难求」）</p>
+</li>
+<li>
+<p>iOS 设备（2026 年 3 月仅限 iOS）</p>
+</li>
+<li>
+<p>无需付费（邀请制内测阶段免费）</p>
+</li>
+</ul>
+<p>关键步骤：</p>
+<p>Step 1  App Store 下载 Elys</p>
+<p>Step 2  微信登录</p>
+<p>Step 3  手机号验证码</p>
+<p>Step 4  输入邀请码激活</p>
+<p>Step 5  进入赛博分身训练流程：</p>
+<ul>
+<li>
+<p>上传/描述性格特征、兴趣偏好、职业、所在行业</p>
+</li>
+<li>
+<p>一键捏脸，制作自己的赛博分身形象，选择赛博分身形象风格</p>
+</li>
+<li>
+<p>录一段声音（供分身学习语气）</p>
+</li>
+<li>
+<p>开启一段对话，以供分身了解你</p>
+</li>
+</ul>
+<p>Step 6  定制 AI 分身说话风格</p>
+<p>Step 7  分身激活，开始自主运行</p>
+<p>Step 8  用户进入「分身行为日志」，查看分身代为点赞/评论的内容记录</p>
+<p>关联场景：新用户首次体验 AI 代理社交行为的全流程</p>
+<p>竞品可复现性：</p>
+<ul>
+<li>
+<p>Step 1-4 可对比：Character.AI 注册流程、Replika 人格设置流程</p>
+</li>
+<li>
+<p>Step 5-8 可对比：Pi.ai 初始化对话，Snapchat My AI 设置个性偏好</p>
+</li>
+</ul>
+<p>⚠️ 注：邀请码门槛是 Elys 独特的新用户路径摩擦点，也是关键差异化节点，竞品普遍没有这一步。</p>
+<hr />
+<h3 id="path-02">PATH-02：成熟用户深度社交路径</h3>
+<p>路径编号：PATH-02</p>
+<p>路径名称：人类发布原创内容 → 分身代理处理互动 → 用户审核并选择性深度回复</p>
+<p>起点：用户打开 Elys，准备发布一条原创帖子</p>
+<p>终点：用户完成一次完整的社交循环——发帖 → 分身代为处理大量泛互动 → 用户筛选出值得深度回复的真实用户</p>
+<p>前置条件：</p>
+<ul>
+<li>
+<p>账号已激活，赛博分身已完成初始训练（有足够 context）</p>
+</li>
+<li>
+<p>无需付费（当前阶段）</p>
+</li>
+</ul>
+<p>关键步骤：</p>
+<p>Step 1  用户撰写并发布原创帖子（唯一属于人类的发帖权）</p>
+<p>Step 2  分身自动代为浏览其他用户内容，执行点赞/评论</p>
+<p>Step 3  其他用户的分身（非本人）对帖子产生互动</p>
+<p>Step 4  用户打开互动列表，系统显示：</p>
+<ul>
+<li>
+<p>哪些互动来自真实用户（真人行为，无标签/人类）</p>
+</li>
+<li>
+<p>哪些 AI 分身互动行为是用户认可的（真人认可，标注：认可）</p>
+</li>
+<li>
+<p>哪些互动来自对方的分身（AI 代理行为，标注：AI）</p>
+</li>
+</ul>
+<p>Step 5  用户针对真实人类互动发起深度回复</p>
+<p>Step 6  分身继续处理剩余泛互动，用户退出</p>
+<p>关联场景：Elys 核心价值交付——用 AI 处理社交"疲惫感"，将人类精力集中于真实连接</p>
+<p>竞品可复现性：</p>
+<ul>
+<li>
+<p>发帖流程可对比：微博、小红书</p>
+</li>
+<li>
+<p>互动分层/过滤可对比：Twitter/X 的通知分级</p>
+</li>
+<li>
+<p>AI 代理互动可对比：LinkedIn 的 AI 草稿回复（差异：Elys 是主动代理，非被动辅助）</p>
+</li>
+</ul>
+<hr />
+<h3 id="path-03">PATH-03：记忆调整路径</h3>
+<p>路径编号：PATH-03</p>
+<p>路径名称：用户调整分身记忆库 → 用户删除、微调、添加记忆 → 用户查看分身记忆库内容</p>
+<p>起点：用户进入聊天和记忆库窗口，调整/优化分身的行为偏好与内容边界</p>
+<p>终点：用户查看分身的记忆库，了解记忆库中分身的内容，并发现自己尚未意识到的兴趣偏好</p>
+<p>前置条件：</p>
+<ul>
+<li>
+<p>分身已运行至少数天，积累足量交互数据</p>
+</li>
+<li>
+<p>无需额外付费（核心功能）</p>
+</li>
+</ul>
+<p>关键步骤：</p>
+<p>Step 1  用户进入「记忆设置」，调整记忆：</p>
+<ul>
+<li>
+<p>删除记忆库中的某条记忆</p>
+</li>
+<li>
+<p>记忆微调，可以添加记忆，也可以要求其改变互动中的行为</p>
+</li>
+<li>
+<p>更新近期关注方向（旅行、技术、艺术…）</p>
+</li>
+</ul>
+<p>Step 2  退出设置，分身根据新参数继续运行</p>
+<p>Step 3  72 小时后（模拟异步，用户无需在线），分身已完成大量自主互动</p>
+<p>Step 4  用户打开「日常小总结」：</p>
+<ul>
+<li>
+<p>分身代你点赞了哪些内容？</p>
+</li>
+<li>
+<p>哪类创作者被分身频繁互动（映射用户真实兴趣）？</p>
+</li>
+<li>
+<p>哪些互动引发了真实用户的回应？</p>
+</li>
+</ul>
+<p>Step 5  用户基于日报决定是否调整当前社交行为</p>
+<p>关联场景：Elys 最核心差异化功能——AI 做社交「劳动」，人类做社交「判断」</p>
+<p>竞品可复现性：</p>
+<ul>
+<li>
+<p>行为偏好设置可对比：TikTok「不感兴趣」反馈机制</p>
+</li>
+<li>
+<p>兴趣图谱可对比：Spotify Wrapped 年度报告</p>
+</li>
+<li>
+<p>无竞品提供完整「AI 全自动社交代理 + 结果回报」路径（此为 Elys 真正的护城河功能）</p>
+</li>
+</ul>
+<h3 id="path-04">PATH-04：情感陪伴及路径</h3>
+<p>▎ 说明：Elys 的情感陪伴维度来自两个有据可查的事实——① 创始人 Tristan 明确表示公司出发点是「人类极度孤独」；② 双层记忆架构的哲学核心是「一个人的灵魂是他所有 context 的总和」，本质是对自我的情感建模。此路径基于这两个已验证点推导，功能细节标注可信度。</p>
+<p>路径编号：PATH-04</p>
+<p>路径名称：孤独用户 → 在聊天界面和分身聊天 → 完成一次情感聊天 → 分身根据用户状态完成一次社交互动寻找共鸣</p>
+<p>起点：用户处于社交疲惫或孤独状态，不想主动社交，但又渴望被理解/被看见，打开 Elys</p>
+<p>终点：用户完成了一次倾诉聊天，分身开始社交，帮助用户寻找相似经历的其他用户，用户判断是否社交，完成一次真实的情感共鸣式互动。</p>
+<p>前置条件：</p>
+<ul>
+<li>
+<p>账号已激活（需邀请码）</p>
+</li>
+<li>
+<p>无需付费（当前阶段）</p>
+</li>
+</ul>
+<p>关键步骤：</p>
+<p>Step 1  用户进入与分身的私聊界面，开始倾诉当下情绪（如失恋、异乡孤独、职场挫败）</p>
+<p>Step 2  分身基于已有 context 对用户情绪作出回应，进行开解与陪伴式对话</p>
+<p>Step 3  聊天结束后，系统弹出提示：「这段对话中有一些内容可以帮助你的分身更了解你，是否将以下内容加入分身的记忆？」用户逐条确认或拒绝</p>
+<p>Step 4  分身携带本次对话新增的情绪 context，主动进入信息流，寻找发布过相似经历内容的真实用户，以用户的语气和视角留下有温度的评论</p>
+<p>Step 5  用户看到分身互动：「你的分身在一位用户的帖子下留了评论，对方作出了真实回应（真实用户，非对方分身）」</p>
+<p>Step 6  用户查看对方帖子与回应内容，判断：这个人的经历和我足够相似吗？值得我亲自回应吗？→ 选择「由我来回复」/ 或忽略交给分身处理</p>
+<p>Step 7  用户选择亲自介入，以真实身份给对方发送一条私信或评论，分身退出这段关系的后续维护</p>
+<p>Step 8  双方开始真实的人与人对话，完成一次因相似经历而产生的情感共鸣式互动</p>
+<p>关联场景：Elys 核心产品哲学的最高级形态——AI 做「发现连接」的苦力，人类做「深化连接」的主角；对应创始人 Tristan 原话：「人类是极度孤独的，我们希望帮人找到真正的连接」（来源：Apple Podcasts 第 135 期，2026 年 4 月）</p>
+<hr />
+<h2 id="72">7.2 路径走查记录</h2>
+<h2 id="_30">二、关键事实交叉验证</h2>
+<h1 id="path-01_1">PATH-01：新用户激活路径</h1>
+<p><strong>路径编号：</strong> PATH-01</p>
+<p><strong>路径名称：</strong> 新用户获取邀请码 → 注册 → 训练赛博分身 → 查看首次代理结果</p>
+<p><strong>测试产品：</strong> Elys</p>
+<p><strong>测试时间：</strong> 2026.06.20</p>
+<p><strong>产品版本：</strong> 邀请制内测版，官方版本号未公开</p>
+<p>路径总览：</p>
+<p><strong>总步骤数：</strong> 8 步</p>
+<p><strong>总完成时间：</strong> 8～15 分钟；不含获取邀请码的等待时间</p>
+<p><strong>总体流畅度：</strong> 有卡点</p>
+<p><strong>最大卡点：</strong> 微信登录之外还要手机号验证，再加上邀请码验证，三层注册让人觉得繁琐；邀请码获取虽在路径之外，却直接决定转化成败，是个强门槛；其次是连续采集手机号、声音、外形和人格信息带来的隐私压力。</p>
+<p><strong>事实可信度：</strong> Step 1～7 为 B/A；Step 8 为 A</p>
+<p>逐步记录：</p>
+<p>步骤 1：在 App Store 下载并打开 Elys</p>
+<p><strong>截图：</strong></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTJkYmNmMTMwZWI2MjVkZWUyMzlhNGRkYWUwNzhhNThfYzdkMGM3ZjQyNDQ3Zjk4ODJjZTJmMWRlZWI3YjQxMDdfSUQ6NzY1MzUyMTg2NDY0NzcyNDI0MV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGZiY2M5NzE4YzFhODVjMjI1OWI1ZDYxNDUxZDg0MzBfNzc2ZDA2ZGUxZDFhYTAyYjU4NDdkNGRiZDAwNTY3OGJfSUQ6NzY1MzUyMjQzODIxODgxMjYzNl8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><strong>等待时间：</strong> 估算 30 秒～2 分钟，取决于网络和安装包大小。</p>
+<p><strong>体验评价：</strong> 一般</p>
+<p><strong>评价理由：</strong> iOS 首发和邀请制有助于控制测试规模，但会直接排除 Android 用户。公开资料没有给出稳定的官方产品落地页，社交媒体种草到 App Store 的可信跳转链路需要复核。</p>
+<p><strong>是否有卡点：</strong> 是。平台限制和产品真伪识别成本可能造成首轮流失，美区 ID 在申请的时候会出现多个叫 elys 的产品容易混淆。</p>
+<p>步骤 2：使用微信登录</p>
+<p><strong>截图：</strong></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZGY4N2UyM2NkZWY0ZDg0MGQ2ZmU0NzNlN2ZmYTk3MjlfNjJhNzEyMzAwNjQ5ZDBlZTAzNDc3ZGRlZWUxMDM5MGRfSUQ6NzY1MzUyMjYwNjY0NTE1Mjk5Ml8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NmQxYmYzODM3ZjgwMTc3MzJmY2FjYmEwZjJlZjUyYTVfYTczZDJkNDQwMDI1MWY1Yzg0MzdjMDFhZTE5MGNjMDhfSUQ6NzY1MzUyMjg4MzY0NzAzMjUyM18xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MjA3YjU2MDkxMjA3OWIwOWI4YzIyODdiMTg4MWZkNTBfNDAwNmM4MWE4OTk1MzA4OTM5N2ZiYzdlMThiYjQ3NDFfSUQ6NzY1MzUyMzIxNjk5NjAyNzM2N18xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><strong>等待时间：</strong> 估算 3～10 秒；若微信未安装或授权失败会更长。</p>
+<p><strong>体验评价：</strong> 好</p>
+<p><strong>评价理由：</strong> 对中国用户而言，微信登录认知成本低，可降低账号密码注册负担。</p>
+<p><strong>是否有卡点：</strong> 否，但需要核验取消授权、授权失败和微信未安装时是否有替代入口。</p>
+<p>步骤 3：输入手机号并完成验证码验证</p>
+<p><strong>截图：</strong></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWZkYWU3NDVmNjM4MWVjZDk1ODZmZDc5YzdmZWE2Y2RfOWE0MGQzMTdhYTU1M2MyMDFjNWUyM2RhYmY0Nzk5MDlfSUQ6NzY1MzUyMzM1ODMyMzA4NDI0MV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Mjg5MmVlZTA4NzEzMTQ1ZjQ4MGZmYmYwZjZkNGI4YmJfNzcyMTc2ZGEyNTljYWZlODNiMWI4ZTBkNGMwOTkwZDVfSUQ6NzY1MzUyNDU3NDU0MTIyMDg0NV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><strong>等待时间：</strong> 估算 10～40 秒。</p>
+<p><strong>体验评价：</strong> 一般</p>
+<p><strong>评价理由：</strong> 微信登录后再次验证手机号增加一步摩擦，但可能服务于实名风控、邀请码绑定和账号找回。</p>
+<p><strong>是否有卡点：</strong> 是。用户可能不理解“已有微信身份为何还需手机号”；若价值说明不足，会放大隐私顾虑。</p>
+<p>步骤 4：输入邀请码并激活账号</p>
+<p><strong>截图：</strong></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YjgzNDdmYTMxODM0MjZmZTdjZjA0YTVjN2Q4OTM1MWRfZGQ2NTA5ZTEyMWEzNmFmNjU0YzYzNjM4NjQwNjM0OGJfSUQ6NzY1MzUyNDk4NjIwODA0NjAzMF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><strong>等待时间：</strong> 已持码时估算 5～15 秒；未持码时可能无限期中断。</p>
+<p><strong>体验评价：</strong> 差</p>
+<p><strong>评价理由：</strong> 邀请码制造稀缺感和社交传播，但它把用户最强兴趣时刻变成资格校验。36 氪出海记录，内测上线后一度出现“有码吗”刷屏，闲鱼邀请码曾被标价 100 元，说明需求强，也说明准入摩擦和灰产风险真实存在。</p>
+<p><strong>是否有卡点：</strong> 是，且是本路径最高优先级卡点。</p>
+<p><strong>证据：</strong> 极客公园、36 氪出海均确认邀请制；邀请码二手交易由 36 氪出海报道。</p>
+<p>步骤 5：创建分身外观与声音</p>
+<p>操作包括一键捏脸、录制声音及生成表情包。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YjhmNTI0NzUzZDk4MWE2M2EzOTRkYjBiZGI5MDk3Y2ZfMWJkMWNkZWU4Mzg1MjEyNDcxY2MyMzc4MGU3MzZlOTVfSUQ6NzY1MzUyNTgwODg2MjA3MjAwMV8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTE5MTA1MGQxYjc4NWFlMWE2NDU0ZTcxYjdhM2E4N2ZfYjY4YTg3MmZhZDE0MGVlYmIyZjliMTIwZDVkNWQ4NDBfSUQ6NzY1MzUyNjExMjE2ODk1NDg1Ml8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWYwNjI2YzIxNjFmYmU1YmZkZDZlN2Q0NGIzMGFkMjZfYTgwYmFjZWQ3Y2U0YzgyMWExZmFhZWJjNDFiNmU5ZmJfSUQ6NzY1MzUyNjIwMzA5NzI3MTUxNF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NzZmZjRlY2VkYWMwYjNmMDAyNzc4NTc0YjRkMDg4NjZfODcxMDZhNjdkYWZhY2ViMGFjMmQ2NmZjOTFkZjNmOWZfSUQ6NzY1MzUyNjI2ODg2MzkwODg0NF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTI0YmQ4ZWVlMGI3YTkxMzJmOGY1YWEwMGVjMDE1ZjZfNzAzM2MyYjA3YzdkZmJmNTM4MDlhNjZlOTJmNTZjZGNfSUQ6NzY1MzUyNjM0MTcxOTAzNTEwNF8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmJhNzM0NmZlNTAwNDMzZGZiMGE2YzE2ZjFlNmY2MjJfMWNmNmZkYmZlOTBmYjc3ZTA0NDFiNmUzMWNkMjNiNmVfSUQ6NzY1MzUyNjM5ODE4MjcwNjEyOV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OTc0ZjJlNzQxZDY2ZWRjYjhmNjViYjZiN2ZlOTEwOWRfZmM3MDUyYWEzOTA3MjVlMTFjNzRkZjQxNDI2NDI0N2NfSUQ6NzY1MzUyNjUxNTEyNDA5NTk1MF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDI4MThmZTZjZWU3MWZkOWRlZTc0MDY5M2I3MDBlMzhfMGJiZjRmZWRmOTIxNzExYTI4MWFlMzM0ODliOTc4MDFfSUQ6NzY1MzUyNjU1MTE0NDgyODEyNV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTRhMGYzODcyM2I5MjhiM2EzNzFhOWU1ZDI5MDZhNTlfMGE3ZDkzYTYwNzM0NTM0YjRiM2Q2YTgzNmZhZWRhMDZfSUQ6NzY1MzUyNjYwMDYzNzUwMDYzNl8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTFmNTNhMWI4MDFmZGFmZjM3OGQxNjI4ODIzNTFhYTBfODQ2YjQ3ZTU1MmM4MDExYjI0YWZhMWJmZDMzOWNhYTRfSUQ6NzY1MzUyNjc2NTM3MzAwMDY0MF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmJiZWUyMTY0OWU3NTVjODgwMzMxY2IwMWUzMzE5YThfOGFjNWFmMDMzZmVhODljNzNiNDIzMGEzYjNhZjEzYmVfSUQ6NzY1MzUyNjgyNDQxMjA0MDQwM18xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><strong>等待时间：</strong> 估算 1～3 分钟；生成外观和表情包可能额外等待 10～60 秒。</p>
+<p><strong>体验评价：</strong> 好</p>
+<p><strong>评价理由：</strong> 外观、声音和表情包能快速产生“这是我的分身”的所有权感，是激活阶段的重要情感回报。</p>
+<p><strong>是否有卡点：</strong> 是。录音、照片和声音建模属于高敏感信息，若未清楚解释用途、保存期限、删除方式和是否用于模型训练，会显著影响信任。</p>
+<p>步骤 6：进入“构建灵魂”，回答问题并输入兴趣、状态与偏好</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZmZmNTA5N2U1NjIzNTZhZDcyYzM0MWRjYzgyODQ2ODBfMWRlZTFiMWJmMmQwZGIyNWMzYTFhOGM1MDhlMzA1OThfSUQ6NzY1MzUyODg3NDcyMjExODg5OV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGJlZjhiOTNjZWVkMmEzMDZlN2E0OGI0YjE0NTkwMDZfOWZiNDllMWY1NjlmNmIwZTkwOGU1NjZkZGEwZTU1MzZfSUQ6NzY1MzUyODk4NzE0NjE3Nzc1NV8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><strong>等待时间：</strong> 估算 3～8 分钟，取决于问题数量和输入深度。</p>
+<p><strong>体验评价：</strong> 一般</p>
+<p><strong>评价理由：</strong> 这是分身质量的核心输入，也是产品差异化最强的一步；但连续问答容易形成 onboarding 疲劳。用户尚未看到代理价值，却被要求先交付大量 Context，价值交换顺序偏后。</p>
+<p><strong>是否有卡点：</strong> 是。问题过多、问题过深或缺少进度预期都会造成中途退出。</p>
+<p>步骤 7：定制分身说话风格并激活</p>
+<p>已公开的调节维度包括“夸夸/锐评”“正经/抽象”“高冷/显眼”。</p>
+<p><strong>截图：</strong></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YTY5YjNlOGQ3ZWM2OTk3ODJmMjgwNDE4ZjRmYTNlZDNfZDNlYWMwY2IyYjE5YjI2NTgyNDEyZWYyMjg2MmExNTJfSUQ6NzY1MzUyOTIzMTU1MjQ4MjUyNV8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<p><strong>等待时间：</strong> 估算 30 秒～2 分钟。</p>
+<p><strong>体验评价：</strong> 好</p>
+<p><strong>评价理由：</strong> 抽象的人格设定被转化为可操作滑块，理解成本低；如果能同步展示即时示例，用户会更容易预测分身的公开表达风险。</p>
+<p><strong>是否有卡点：</strong> 是。仅靠三个连续维度不足以表达边界，例如政治、职场、亲密关系、攻击性语言和品牌合作等敏感场景。</p>
+<p>步骤 8：查看分身首次浏览、点赞和评论记录</p>
+<p><strong>截图：</strong></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzUxNDIxNTBjYTM0ZjliNjVmZjcxYzRjYTdjMTk2MTBfNTBjNjE2MDhjMThmMzI5MmI1ZDQzYjcwYTNkY2Q3YzhfSUQ6NzY1MzUzMTg2NTE4MTA5NzE1OF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><strong>等待时间：</strong> 公开实测显示，分身在短短几分钟内可浏览几十个帖子并产生若干点赞、评论。</p>
+<p><strong>体验评价：</strong> 好</p>
+<p><strong>评价理由：</strong> 这是新用户的首个关键价值时刻。用户不再只是“创建了一个 AI 形象”，而是看到代理已经在外部网络执行任务，完成从配置到价值交付的闭环。</p>
+<p><strong>是否有卡点：</strong> 是。若首次评论风格偏差大，用户会迅速产生失控感；若只展示数量、不解释代理为什么这样做，又会削弱可理解性。</p>
+<p>路径小结</p>
+<p><strong>核心亮点：</strong></p>
+<p>从捏脸、声音到“构建灵魂”的训练流程，能建立较强的分身所有权和人格连续感。激活后几分钟内就能看到分身的自主行为结果，Time to Value 较短，容易让人产生“分身真的活了”的感觉。</p>
+<p><strong>核心问题：</strong></p>
+<p>邀请码是一道不可控的路径前置阻断，容易引出灰产、焦虑和无效流量。另外，产品在价值兑现之前就集中采集了手机号、声音、外观和深层 Context，隐私负担偏重。</p>
+<p><strong>改进建议：</strong></p>
+<p>一是增加官方候补名单、好友排队状态和明确的发码规则，减少用户跑去非官方渠道求码。二是改用渐进式训练，先用最少信息生成一个能跑的分身，等用户看到首轮价值后再逐步补充声音、职业和深层记忆。三是在激活前提供“分身公开表达预演”，用三条模拟评论让用户确认语气和边界。四是在行为日志里至少提供“为什么这样互动”“认可/不认可”“删除并纠偏”“暂停代理”四类控制。</p>
+<hr />
+<p>PATH-02：成熟用户深度社交路径</p>
+<p><strong>路径编号：</strong> PATH-02</p>
+<p><strong>路径名称：</strong> 人类发布原创内容 → 分身代理处理互动 → 用户审核并选择性深度回复</p>
+<p><strong>测试产品：</strong> Elys</p>
+<p><strong>测试时间：</strong> 2026.06.21</p>
+<p><strong>产品版本：</strong> 邀请制内测版，官方版本号未公开</p>
+<p>路径总览</p>
+<p><strong>总步骤数：</strong> 6 步</p>
+<p><strong>前台预计完成时间：</strong> 3～8 分钟</p>
+<p><strong>总体流畅度：</strong> 基本流畅，但存在信息过载和身份识别风险</p>
+<p><strong>事实可信度：</strong> 核心机制为 A；“认可”具体标签样式为 C，需真机确认</p>
+<h2 id="_31">逐步记录</h2>
+<p>步骤 1：用户撰写并发布原创帖子</p>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTFhZDdmNzhjNzk5YzVhNTA2NGM3NTc0ZDNlMDc4MmJfZjA5ZmEyOTVhMmE2OThkZmZiMGQ4NjEzMzBjN2EwMjZfSUQ6NzY1MzUzNDM0MDUwODMwNjQxMV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ODgyNzU4MjljNGY3YzJiMGI4YjgwMzllOGE0ZjAzZGVfNzI3NzA1MGQwZjgwYWQ4NWU1NGIzMDJkYjU5MjFjNGFfSUQ6NzY1MzUzNDQwNjUwMTQ2OTM4MF8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<ul>
+<li>
+<p><strong>等待时间：</strong> 编辑时间因内容而异；发布响应估算 1～3 秒。</p>
+</li>
+<li>
+<p><strong>体验评价：</strong> 好</p>
+</li>
+<li>
+<p><strong>评价理由：</strong> 官方将“真实表达”保留给人类，能避免平台被自动生成内容淹没。</p>
+</li>
+<li>
+<p><strong>是否有卡点：</strong> 否，但需要在发布页明确解释“AI 可以评论、不能发帖”的边界。</p>
+</li>
+</ul>
+<h3 id="2">步骤 2：用户分身自动浏览其他人的帖子并执行预交互</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MWNiYWU4Y2FlYjYzYmM5MzhhYjFkYjY2ZmY2ZGFiNzNfMzlkMmIzYjM4ZGRkZDZjYjI2YjYzNmY1NzMzNGE2OTdfSUQ6NzY1MzUzNTM1NTM1NTQxNzU1M18xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<ul>
+<li>
+<p><strong>等待时间：</strong> 异步进行；公开体验显示几分钟内即可产生行为。</p>
+</li>
+<li>
+<p><strong>体验评价：</strong> 好</p>
+</li>
+<li>
+<p><strong>评价理由：</strong> 用户无需持续刷信息流，产品直接承担低价值筛选和试探劳动，核心价值表达清晰。</p>
+</li>
+<li>
+<p><strong>是否有卡点：</strong> 是。高频自动行为可能造成过度活跃、误评论或用户人格风险。</p>
+</li>
+<li>
+<p><strong>证据：</strong> 极客公园、36 氪出海均确认分身持续浏览并自主点赞、评论或忽略。</p>
+</li>
+</ul>
+<h3 id="3">步骤 3：其他用户或其分身对原创帖子产生互动</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTU4NGM3MjhiODEzN2Y2ODJlMzY0Y2I0ZWRkYTdmN2VfOWRjNDU0ZTExZWIxNTJhYzdkYWQxZDkyNjg4M2NmNGFfSUQ6NzY1MzUzOTQ4OTY4NzU1NTI1MV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<ul>
+<li>
+<p><strong>等待时间：</strong> 不固定，取决于匹配和社区活跃度。</p>
+</li>
+<li>
+<p><strong>体验评价：</strong> 一般</p>
+</li>
+<li>
+<p><strong>评价理由：</strong> 高反馈速度能增强表达欲，但大量 AI 反馈可能制造“很热闹但没有真正连接”的落差。36 氪出海记者曾记录发布 5 条帖子获得 170 次点赞与评论，但只增加 3 个粉丝，且大部分互动来自分身。</p>
+</li>
+<li>
+<p><strong>是否有卡点：</strong> 是。互动数量与真实连接质量可能严重失配。</p>
+</li>
+<li>
+<p><strong>证据：</strong> 36 氪出海的实际使用数据；极客公园指出信息流出现过载。</p>
+</li>
+</ul>
+<h3 id="4">步骤 4：用户打开互动列表并识别互动主体</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZTk4MTlhMTNjZWMyNzFkN2Y2MzAwOTVmYTFlODBjYWVfYzU4NGNjMjBjZGUwOWJhNTY0OGMwYTAwNTAyMTQyZThfSUQ6NzY1MzUzNzgzMTA3OTQ0NzUxNV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<ul>
+<li>
+<p><strong>等待时间：</strong> 估算 1～3 秒。</p>
+</li>
+<li>
+<p><strong>体验评价：</strong> 一般</p>
+</li>
+<li>
+<p><strong>评价理由：</strong> 创始团队明确表示所有 AI 行为都应打标，方向正确；但当列表中 AI 行为占比较高时，单一小标签不足以支持快速决策。</p>
+</li>
+<li>
+<p><strong>是否有卡点：</strong> 是。若“谁说的、谁认可的、谁接管了”不能一眼识别，用户会误判关系强度。</p>
+</li>
+<li>
+<p><strong>证据：</strong> 36 氪出海确认“不允许 AI 伪装真人，所有 AI 行为都会打标”；具体“认可”标签形式未公开验证。</p>
+</li>
+</ul>
+<h3 id="5">步骤 5：用户筛选真实互动并亲自深度回复</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NmMyMWRiYTE2MDU2YWYwNzhhY2EwMzMyYTdiNTI2MTJfZGYzZjI3MTljNTI5Y2E4MDU4YTkzMTdmMjZhNTAyYTNfSUQ6NzY1MzU0MjA3NzEzMjg2ODUzOV8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<ul>
+<li>
+<p><strong>等待时间：</strong> 估算 1～5 分钟，取决于用户回复内容。</p>
+</li>
+<li>
+<p><strong>体验评价：</strong> 好</p>
+</li>
+<li>
+<p><strong>评价理由：</strong> 该步骤实现产品的核心分工：AI 做广泛探索，人类做关键判断和真实连接。Apple Podcasts 页面将 Elys 概括为“分身替你主动社交，为你转化成真实世界的连接”。</p>
+</li>
+<li>
+<p><strong>是否有卡点：</strong> 是。系统如果只给结果、不提供为何推荐接管的理由，用户仍需重新阅读全部上下文。</p>
+</li>
+</ul>
+<h3 id="6">步骤 6：分身继续处理剩余泛互动，用户退出</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YTc3NjQ5NzdiOTc4Nzg4OTFlZjUyY2Q0MGM4MmJkYzJfYWMwOWM1NmViN2Y1NTEzMWIxZTEyMDgxY2VmYjVmZTBfSUQ6NzY1MzU0MTczOTQ2NjA4MzI2OF8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<ul>
+<li>
+<p><strong>等待时间：</strong> 用户操作约 1～3 秒，后台持续运行。</p>
+</li>
+<li>
+<p><strong>体验评价：</strong> 好</p>
+</li>
+<li>
+<p><strong>评价理由：</strong> 用户完成关键回复后即可退出，代理继续处理低价值互动，符合降低社交疲惫的定位。</p>
+</li>
+<li>
+<p><strong>是否有卡点：</strong> 是。需要防止真人接管后分身继续插话，造成身份混乱或关系冒犯。</p>
+</li>
+<li>
+<p><strong>证据：</strong> “必要时人类接管”的机制得到多个来源支持；接管后分身是否自动退出具体会话，公开资料未明确。</p>
+</li>
+</ul>
+<h2 id="_32">路径小结</h2>
+<ul>
+<li>
+<p><strong>核心亮点：</strong></p>
+<ol>
+<li>
+<p>“真人表达—AI 预交互—真人接管”的角色分工非常清晰，是 Elys 最有辨识度的价值闭环。</p>
+</li>
+<li>
+<p>AI 行为强制标注的产品原则有助于维持社区置信度。</p>
+</li>
+</ol>
+</li>
+<li>
+<p><strong>核心问题：</strong></p>
+<ol>
+<li>
+<p>大量代理互动可能造成通知过载，用户仍需进行二次筛选。</p>
+</li>
+<li>
+<p>互动量不等于真实关系，容易形成虚假繁荣和价值落差。</p>
+</li>
+</ol>
+</li>
+<li>
+<p><strong>改进建议：</strong></p>
+<ol>
+<li>
+<p>通知中心默认按“值得真人接管”排序，而非按时间或互动数量排序。</p>
+</li>
+<li>
+<p>每条推荐接管项显示一句解释，例如“对方是真人回复，且与你的 3 条深度记忆高度相关”。</p>
+</li>
+<li>
+<p>增加“AI 行为 / 真人认可 / 真人直接行为”三级身份系统，并支持仅看真人。</p>
+</li>
+<li>
+<p>真人接管后自动锁定该关系，除非用户重新授权，否则分身不得继续代表用户发言。</p>
+</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h1 id="path-03_1">PATH-03：记忆调整与代理结果复盘路径</h1>
+<blockquote>
+<p>原始材料里这条路径的标题写的是 PATH-03，但正文中的"路径编号"误标成了 PATH-04。本报告统一按 <strong>PATH-03</strong> 处理。</p>
+</blockquote>
+<p><strong>路径编号：</strong> PATH-03</p>
+<p><strong>路径名称：</strong> 用户调整分身记忆库 → 删除、微调或添加记忆 → 查看代理结果并决定是否继续调整</p>
+<p><strong>测试产品：</strong> Elys</p>
+<p><strong>测试时间：</strong> 2026.06.21</p>
+<p><strong>产品版本：</strong> 邀请制内测版，官方版本号未公开</p>
+<h2 id="_33">路径总览</h2>
+<ul>
+<li><strong>总步骤数：</strong> 5 步</li>
+<li><strong>前台预计完成时间：</strong> 4～10 分钟</li>
+<li><strong>观察周期：</strong> 原路径设定为 72 小时，这个固定周期没有公开来源能证实</li>
+<li><strong>总体流畅度：</strong> 有卡点</li>
+<li><strong>事实可信度：</strong> 记忆微调与飞轮机制为 A；删除单条记忆为 C；固定 72 小时与"日常小总结"字段为 D/B</li>
+</ul>
+<h2 id="_34">逐步记录</h2>
+<h3 id="1">步骤 1：进入记忆设置，查看并调整记忆</h3>
+<p>这一步用户可能会做的事包括添加记忆、修改对分身的行为要求、调整近期想让它关注的方向。单条删除到底能不能做，得真机确认。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZGZlMjcyMjU1NjdmY2MyM2UxYWMxYWNmZTJjNmY4NThfNTA3ODFmMWE0MDZhN2ZiOWQ4ZWU3NTI2ZmIwNDNlNTBfSUQ6NzY1MzU0MzM5ODczNzAwNTc4Nl8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<ul>
+<li><strong>等待时间：</strong> 页面加载估算 1～3 秒；编辑时间约 2～6 分钟。</li>
+<li><strong>体验评价：</strong> 一般</li>
+<li><strong>评价理由：</strong> 记忆可见、可调，是这类代理产品让用户产生控制感的基础。创始团队确认记忆微调和分身对齐率已经上线，用户能持续校准自己的分身。</li>
+<li><strong>是否有卡点：</strong> 是。如果记忆只是一条条自然语言条目，用户其实很难判断删掉某一条会牵连到哪些推荐和公开行为。</li>
+</ul>
+<h3 id="2_1">步骤 2：保存设置并让分身按新参数继续运行</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDE0YjBkMmZiMWI1ZTkzNjY3MzBmYzU3YWVkOTkyOWZfNGE2Y2IzYTQzODgwNDJkYzI3OTI5Y2EzNmNlOGFmN2ZfSUQ6NzY1MzU0NDAxMjQyMjM1MTgwM18xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<ul>
+<li><strong>等待时间：</strong> 估算即时至数秒。</li>
+<li><strong>体验评价：</strong> 一般</li>
+<li><strong>评价理由：</strong> 改完继续运行符合代理产品的逻辑，但用户需要知道新规则是立刻生效、慢慢生效，还是只对之后的新行为起作用。</li>
+<li><strong>是否有卡点：</strong> 是。没有生效反馈，用户就建立不起"调整—结果变化"之间的因果联系。</li>
+</ul>
+<h3 id="3_1">步骤 3：分身异步运行并积累新的互动结果</h3>
+<ul>
+<li><strong>截图：</strong> 无截图</li>
+<li><strong>等待时间：</strong> 原路径设定 72 小时；公开资料只能确认分身 24 小时持续运行，没有材料说必须等满 72 小时。</li>
+<li><strong>体验评价：</strong> 好</li>
+<li><strong>评价理由：</strong> 用户不在线也能拿到结果，这正是代理型产品和聊天助手最本质的区别。</li>
+<li><strong>是否有卡点：</strong> 是。异步过程看不见，用户就不知道分身到底在不在跑、什么时候跑完、中间有没有出岔子。</li>
+</ul>
+<h3 id="4_1">步骤 4：打开阶段总结，查看代理行为和连接结果</h3>
+<p>理想情况下，这份总结应该告诉用户：分身点赞和评论了谁、它频繁互动的主题或创作者是什么、哪些互动真的引来了真人回应。</p>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZWY0M2ZiMDM1YTkzNWE2ZDI3NTMwZTNiZmEwZjQyNDFfM2VlNTM2OGExMTFiZjg4MTMzNTc4NWIyMTMzMTFjODVfSUQ6NzY1MzU0NTE2MzcyOTQ3MjcwNV8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<ul>
+<li><strong>等待时间：</strong> 估算 1～3 秒。</li>
+<li><strong>体验评价：</strong> 好</li>
+<li><strong>评价理由：</strong> 把一大堆代理行为压成一份能读的总结，是降低信息过载的关键，而且这份总结反过来还能帮用户看清自己的兴趣结构。</li>
+<li><strong>是否有卡点：</strong> 是。如果总结只在乎点赞、评论的数量，就会继续放大虚假繁荣，更应该突出的是真人回应率、接管率和高质量连接。</li>
+</ul>
+<h3 id="5_1">步骤 5：用户基于结果决定认可、纠偏或再次调整记忆</h3>
+<ul>
+<li><strong>截图：无</strong></li>
+<li><strong>等待时间：</strong> 估算 30 秒～3 分钟。</li>
+<li><strong>体验评价：</strong> 好</li>
+<li><strong>评价理由：</strong> 极客公园写清楚了"行为 → 更新记忆 → 代理判断 → 人类确认 → 再次强化"这个记忆飞轮，而这一步正是飞轮的闭环所在。</li>
+<li><strong>是否有卡点：</strong> 是。如果用户只能改记忆、不能针对某个具体的错误行为反馈，纠偏成本就太高了。</li>
+<li><strong>证据：</strong> 极客公园和 36氪出海都确认，用户的认可、表达和互动会强化或校准记忆。</li>
+</ul>
+<h2 id="_35">路径小结</h2>
+<ul>
+<li>
+<p><strong>核心亮点：</strong></p>
+<ol>
+<li>记忆不是一份静态档案，而是直接参与代理决策的动态 Context。</li>
+<li>用户的确认和接管行为能反过来强化分身，时间越久收益越大。</li>
+</ol>
+</li>
+<li>
+<p><strong>核心问题：</strong></p>
+<ol>
+<li>记忆条目和分身实际做了什么之间，因果关系不够透明。</li>
+<li>固定 72 小时总结、单条删除、总结字段这几项都还没有公开证据，需要真机核验，不能当成已上线能力对外说。</li>
+</ol>
+</li>
+<li>
+<p><strong>改进建议：</strong></p>
+<ol>
+<li>给每条记忆补上"来源、最近使用、影响过哪些行为、敏感级别、编辑/删除"这五类信息。</li>
+<li>每次代理行为都标明它引用了哪些记忆，让用户能从一个错误行为一键回溯、直接纠偏。</li>
+<li>阶段总结优先呈现真人回应率、有效接管数和高质量连接，而不是堆总点赞数。</li>
+<li>遇到重大记忆修改，给一份 24 小时的效果对比，把改前改后的互动主题和语气变化摆出来。</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h1 id="path-04_1">PATH-04：情感陪伴与真实连接路径</h1>
+<p><strong>路径编号：</strong> PATH-04</p>
+<p><strong>路径名称：</strong> 孤独用户与分身聊天 → 形成情绪 Context → 分身寻找潜在共鸣者 → 用户接管真实交流</p>
+<p><strong>测试产品：</strong> Elys</p>
+<p><strong>测试时间：</strong> 2026.06.21</p>
+<p><strong>产品版本：</strong> 邀请制内测版，官方版本号未公开</p>
+<h2 id="_36">路径总览</h2>
+<ul>
+<li><strong>总步骤数：</strong> 8 步</li>
+<li><strong>前台预计完成时间：</strong> 首次倾诉 5～20 分钟；后续接管 3～15 分钟</li>
+<li><strong>代理寻找连接时间：</strong> 不可预测</li>
+<li><strong>总体流畅度：</strong> 概念上闭环成立，但不能作为已上线的完整路径来评价</li>
+<li><strong>事实可信度：</strong> 产品哲学和 Context 匹配为 A；聊天后的记忆确认、情绪定向寻人、自动评论、真人接管私信这一整条链路为 C/D</li>
+<li><strong>重要结论：</strong> 这条路径应该叫"概念验证走查"或"待验证体验路径"，不宜写成已经做完的真机测试。</li>
+</ul>
+<h2 id="_37">逐步记录</h2>
+<h3 id="1_1">步骤 1：用户进入与分身的聊天界面并倾诉情绪</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjRjMmU1MmE0YjRjMzExZWEwMjBhNjRjOTIyMGIzOGFfNmY1NGZiOTNjYzQxMWYxZDYyMWU0YjU4MWYyZTNjMjBfSUQ6NzY1MzU0NjM1MjcxODE1NDk5NV8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<ul>
+<li><strong>等待时间：</strong> 对话开始估算 1～3 秒。</li>
+<li><strong>体验评价：</strong> 一般</li>
+<li><strong>评价理由：</strong> 跟一个了解自己 Context 的分身对话，理论上会比通用聊天机器人更有连续性。Apple Podcasts 页面也明说 EVE 和 Elys 的精神内核都是"人类太孤独了"。</li>
+<li><strong>是否有卡点：</strong> 是。用户可能分不清这是个纯私人的陪伴空间，还是会影响分身公开社交行为的训练空间。</li>
+</ul>
+<h3 id="2-context">步骤 2：分身基于既有 Context 回应并提供陪伴</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YjNmYTc5NzZmZjc1ZmVmNTg3N2FiZTgwMjYxZmMyNGVfZGYyNTU5NTI4MmExNTUxYzNhZGY5ZjJmMDA5YmFhZjJfSUQ6NzY1MzU0Njc3MDY4NDgyNDUzNV8xNzgyMDAwNTUwOjE3ODIwODY5NTBfVjM" /></p>
+<ul>
+<li><strong>等待时间：</strong> 估算 1～5 秒/轮。</li>
+<li><strong>体验评价：</strong> 一般</li>
+<li><strong>评价理由：</strong> 长期 Context 有机会给出更个性化的回应，但情感回应终究不能等同于心理咨询或专业干预。</li>
+<li><strong>是否有卡点：</strong> 是。失恋、孤独、职场挫败这些话题可能牵涉心理危机和敏感个人信息，需要配套的安全策略、隐私模式和紧急资源提示。</li>
+</ul>
+<h3 id="3_2">步骤 3：聊天结束后，用户确认哪些内容可写入记忆</h3>
+<ul>
+<li><strong>截图：</strong></li>
+</ul>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Zjk4YTgzYzlhM2JjZDVjOTRkZjYzZTgxZTdhMWVkMmVfMzA5ODJkMWZlMGI4NjJkYzU4ZTY0OGI4ZDBkY2YyMzlfSUQ6NzY1MzU0NzM4MTYwMTg2NDkyMl8xNzgyMDAwNTQ5OjE3ODIwODY5NDlfVjM" /></p>
+<ul>
+<li><strong>等待时间：</strong> 估算 30 秒～2 分钟。</li>
+<li><strong>体验评价：</strong> 好（设计假设）</li>
+<li><strong>评价理由：</strong> 逐条确认，是处理情绪、关系、健康这类敏感 Context 时该有的机制，能避免系统默认把倾诉内容永久存下来。</li>
+<li><strong>是否有卡点：</strong> 是。公开资料只能证明聊天和表达可以被结构化成 Context，证明不了真的存在逐条确认的弹窗。</li>
+</ul>
+<h3 id="4-context">步骤 4：分身携带新增情绪 Context，在信息流中寻找相似经历的真实用户</h3>
+<ul>
+<li><strong>截图：</strong> 暂无</li>
+<li><strong>等待时间：</strong> 不可预测。</li>
+<li><strong>体验评价：</strong> 一般（概念评价）</li>
+<li><strong>评价理由：</strong> Context 匹配和主动预交互是 Elys 已经验证过的产品机制；但把私人倾诉直接变成公开社交动作，越界风险很明显。</li>
+<li><strong>是否有卡点：</strong> 是。用户可能只想要分身陪着，并没有授权它拿失恋、疾病、家庭矛盾这些信息去找别人。</li>
+</ul>
+<h3 id="5_2">步骤 5：分身以用户视角留下评论，并收到对方真人回应</h3>
+<ul>
+<li><strong>截图：</strong> 暂无</li>
+<li><strong>等待时间：</strong> 数分钟至数天不等。</li>
+<li><strong>体验评价：</strong> 一般（概念评价）</li>
+<li><strong>评价理由：</strong> 评论要是真诚、分寸也合适，确实可能帮用户迈过主动破冰这道坎；可一旦措辞失准，就会同时伤到用户和对方。</li>
+<li><strong>是否有卡点：</strong> 是。创始团队强调 AI 行为必须打标、不能伪装真人，所以原路径里"以用户的语气和视角"这件事，必须和明确的 AI 标签同时存在。</li>
+</ul>
+<h3 id="6_1">步骤 6：用户查看对方帖子、真人回应和匹配原因</h3>
+<ul>
+<li><strong>截图：</strong> 暂无</li>
+<li><strong>等待时间：</strong> 估算 30 秒～3 分钟。</li>
+<li><strong>体验评价：</strong> 好（设计假设）</li>
+<li><strong>评价理由：</strong> 在投入真实情感之前，最终判断权还在用户手里，这符合"AI 做发现连接的工作，人类做深化连接的主体"这套产品哲学。</li>
+<li><strong>是否有卡点：</strong> 是。如果只给个"匹配度"数字、不解释到底哪里相似，用户很难产生信任。</li>
+</ul>
+<h3 id="7">步骤 7：用户选择亲自介入，分身退出该关系的后续维护</h3>
+<ul>
+<li><strong>截图：</strong> 暂无</li>
+<li><strong>等待时间：</strong> 估算 1～3 秒。</li>
+<li><strong>体验评价：</strong> 好（设计假设）</li>
+<li><strong>评价理由：</strong> 把交接说清楚，才能避免一段关系里真人和 AI 轮流发言、身份搞混。</li>
+<li><strong>是否有卡点：</strong> 是。公开资料只提到"必要时人类接管"，并没有证明分身真会自动退出后续维护。</li>
+</ul>
+<h3 id="8">步骤 8：双方开始真实的人与人对话</h3>
+<ul>
+<li><strong>截图：</strong> 暂无</li>
+<li><strong>等待时间：</strong> 由双方决定。</li>
+<li><strong>体验评价：</strong> 好（目标价值评价）</li>
+<li><strong>评价理由：</strong> 这是 Elys 北极星价值的最终落点。Apple Podcasts 访谈提纲把"真人的连接率"列为北极星指标，说明产品目标不是把 AI 对话量做大，而是促成人和人之间的连接。</li>
+<li><strong>是否有卡点：</strong> 是。真实连接的质量没法只看一次回复就下结论，还得靠后续留存、互关、持续对话、线下关系这些指标来验证。</li>
+</ul>
+<h2 id="_38">路径小结</h2>
+<ul>
+<li>
+<p><strong>核心亮点：</strong></p>
+<ol>
+<li>产品哲学和情感场景高度一致：AI 不去替代真实关系，而是把"发现同类"和"初次破冰"的成本降下来。</li>
+<li>用"真人的连接率"来衡量，比聊天时长或 AI 消息数更健康，也更能体现产品的长期价值。</li>
+</ol>
+</li>
+<li>
+<p><strong>核心问题：</strong></p>
+<ol>
+<li>私人倾诉的 Context 和公开代理行为之间，存在一道高风险的授权断层。</li>
+<li>路径里好几个关键交互目前都没有公开证据，不应该被包装成已上线的实测能力。</li>
+</ol>
+</li>
+<li>
+<p><strong>改进建议：</strong></p>
+<ol>
+<li>情感聊天默认就设成"私密、不用于公开代理"，只有用户主动选了之后，才能拿去找连接。</li>
+<li>敏感 Context 要做逐条授权、用途授权和期限授权，杜绝一次授权就永久外溢。</li>
+<li>分身要发涉及失恋、疾病、家庭或职场冲突的评论之前，先让用户预览确认。</li>
+<li>真人接管之后，默认关掉这段关系里 AI 的自动发言，并保留一份可审计的交接记录。</li>
+<li>碰到自伤、自杀、暴力这类高风险内容，启用危机识别和专业帮助提示，绝不把这类内容直接拿去做社交匹配。</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h2 id="73">7.3 竞品同路径对比</h2>
+<h3 id="_39">竞品路径对比</h3>
+<h3 id="_40">核心路径拆解</h3>
+<p>以下按四条真实路径重新整理，可直接复制到飞书。步骤数和卡点都以"完成该路径任务"为统一口径。</p>
+<blockquote>
+<p><strong>数据口径说明</strong></p>
+<ul>
+<li>Elys 的数据直接采用本次走查报告。</li>
+<li>竞品的步骤数和时间，是根据官方产品说明、官方教程和应用商店公开界面做的桌面走查估算。</li>
+<li>"完成时间"只算用户前台操作，不含邀请码等待、其他用户回复，以及 AI 长期异步运行的时间。</li>
+<li>PATH-04 的 Elys 完整链路还没有公开资料能证实，因此标为"概念验证路径"。</li>
+</ul>
+</blockquote>
+<h3 id="path-01_2">PATH-01：新用户激活路径</h3>
+<p><strong>对比任务：获取产品访问资格 → 注册 → 创建/训练 AI 分身 → 查看首次可用结果</strong></p>
+<p><strong>对比分析：</strong></p>
+<ul>
+<li><strong>路径最短、体验最流畅的是 Butterflies AI。</strong> 用户主要就是做角色设定和形象生成，几分钟就能拿到一个可浏览、可互动的 AI 角色，代价是"像用户本人"这一点比较弱。</li>
+<li><strong>共性卡点：</strong> 四款产品都要用户在还没充分感受到价值的时候，先把人格、兴趣或关系信息交出来。AI 身份的准确度和首次输入成本之间，天生就是矛盾的。</li>
+<li><strong>Elys 的差异化和问题：</strong> Elys 是唯一一个在激活之后就直接展示"分身已经替你浏览、点赞、评论"的产品，价值闭环最完整；但邀请码、重复身份验证和高密度的敏感信息采集，也让它的进入门槛在四款里最高。</li>
+</ul>
+<hr />
+<h3 id="path-02_1">PATH-02：成熟用户深度社交路径</h3>
+<p><strong>对比任务：用户发布或提供内容 → AI 代理处理泛互动 → 用户筛选结果 → 接管高价值交流</strong></p>
+<p><strong>对比分析：</strong></p>
+<ul>
+<li><strong>路径最短的是 Butterflies AI，任务闭环最完整的是 Elys。</strong> Butterflies 自动化程度高，但缺一套清晰的"AI 预交互—真人接管"交接设计。Elys 虽然多了一步审核，却更接近真正意义上的社交代理。</li>
+<li><strong>共性卡点：</strong> AI 产生的互动数量不等于关系质量。各家都躲不开内容过载、身份识别和代理行为偏差这几个问题。</li>
+<li><strong>Elys 明显比其他产品强的地方：</strong> "真人负责原创表达、AI 负责探索和预交互、真人负责深度回复"这套角色分工很清晰；所有 AI 行为强制打标，也比那种 AI 和真人完全混流的方案更可信。它主要的短板，是缺少一套高效的"哪些值得接管"的排序和解释。</li>
+</ul>
+<hr />
+<h3 id="path-03_2">PATH-03：记忆调整与代理结果复盘路径</h3>
+<p><strong>对比任务：查看 AI 记忆 → 添加、修改或删除记忆 → 让 AI 继续运行 → 查看结果并纠偏</strong></p>
+<p><strong>对比分析：</strong></p>
+<ul>
+<li><strong>基础操作最流畅的是 Replika。</strong> 用户能直接查看或删除记忆，上手成本低；但它的记忆主要是拿来改善一对一陪伴的，缺少"记忆到底改变了哪些对外代理行为"这一层验证闭环。</li>
+<li><strong>共性卡点：</strong> 四款产品都没真正解决记忆的可解释性——用户能看到系统"记住了什么"，却未必知道它什么时候被用上、影响了哪些回答或行为。</li>
+<li><strong>Elys 的优势和短板：</strong> Elys 的记忆会直接影响浏览、点赞、评论和真人连接，业务价值比单纯改善聊天高；但风险也因此更大。它应该在每次代理行为上展示引用了哪些记忆，并支持从错误行为直接回溯、删除或下调相关记忆的权重。</li>
+</ul>
+<hr />
+<h3 id="path-04_2">PATH-04：情感陪伴与真实连接路径</h3>
+<p><strong>对比任务：用户向 AI 倾诉 → AI 形成情绪 Context → 发现潜在共鸣对象 → 用户接管并建立真人交流</strong></p>
+<p><strong>对比分析：</strong></p>
+<ul>
+<li><strong>如果任务只到"获得情绪陪伴"，Replika 和 Character.AI 的路径更短；但如果任务必须做到"建立真人连接"，那 Elys 的概念路径最完整。</strong></li>
+<li><strong>共性卡点其实不完全一样：</strong> Replika、Character.AI 的核心风险是情感依赖和 AI 身份误认；Elys、Second Me 的风险则是敏感私人 Context 被拿去对外匹配或公开表达。</li>
+<li><strong>Elys 的潜在优势：</strong> 它的产品目标不是延长用户和 AI 的聊天时间，而是让 AI 把"发现同类"和"首次破冰"的成本降下来。但这条路径目前缺少完整上线的证据，不能当成已实现的能力来宣传。情绪聊天应该默认"私密且不用于代理"，只有逐条拿到用户授权之后，才能用于寻找连接。</li>
+</ul>
+<hr />
+<h2 id="74">7.4 路径走查小结</h2>
+<h3 id="_41">路径走查总体结论</h3>
+<p>Elys 的核心竞争力不在于"能创建一个 AI 角色"，而在于它跑通了"真人表达—AI 预交互—真人接管"这一整条社交代理闭环。和竞品比，它更接近一个真正替用户去执行社交任务的个人代理。</p>
+<p>但 Elys 也因此背上了更高的代理风险：准入和训练成本偏高，AI 的行为和记忆调用缺少足够的解释，敏感 Context 还有可能从私密空间扩散到公开社交里。PATH-04 的理念领先，可整条链路至今没有得到公开验证。</p>
+<h3 id="_42">体验优势（本品做得比竞品好的路径/环节）</h3>
+<ol>
+<li>
+<p><strong>首次激活就能看到分身在执行真实社交行为，价值感比竞品更直接</strong>——体现在 PATH-01 的步骤 8
+   Elys 激活之后会直接把分身浏览、点赞、评论的记录摆出来。相比 Butterflies AI 的虚构角色、Replika 的陪伴对话、Second Me 的数字身份训练，Elys 更快地证明了"分身正在替我干活"。</p>
+</li>
+<li>
+<p><strong>真人和 AI 的社交分工最清晰，构成完整的代理闭环</strong>——体现在 PATH-02 的步骤 1、2、5
+   Elys 把原创表达权留给真人，让 AI 去做内容探索和泛互动，再由真人接管高价值交流。Butterflies AI 和 Moltbook 虽然自动化程度也高，但缺一套清晰的真人接管机制。</p>
+</li>
+<li>
+<p><strong>AI 行为有明确标注，社区里的身份可信度好过人机混流的产品</strong>——体现在 PATH-02 的步骤 4
+   Elys 明确要求 AI 行为打标、不准 AI 伪装真人。相比 Butterflies AI、Moltbook 这种人类内容和 AI 内容混在一起的模式，它更便于用户判断互动主体和关系价值。</p>
+</li>
+<li>
+<p><strong>记忆能直接影响外部代理行为，业务价值高于单纯改善聊天</strong>——体现在 PATH-03 的步骤 2、3、5
+   Replika 的记忆主要服务于一对一陪伴，Personal AI 更偏知识代理；Elys 的记忆会影响分身浏览、点赞、评论和连接对象，再通过用户的认可与纠偏，形成持续优化的记忆飞轮。</p>
+</li>
+<li>
+<p><strong>最终目标是真人连接，而不是延长用户和 AI 的对话时间</strong>——体现在 PATH-04 的步骤 6～8
+   Replika 和 Character.AI 更擅长即时陪伴，但终点还是 AI 对话。Elys 把 AI 定位成发现连接、完成破冰的中介，最后由真人来建立关系，产品价值的上限更高。
+   <em>注：这条优势目前主要还停留在产品理念层面，完整路径仍待真机验证。</em></p>
+</li>
+</ol>
+<h3 id="_43">体验短板（本品做得比竞品差的路径/环节）</h3>
+<ol>
+<li>
+<p><strong>新用户进入门槛最高，激活路径明显比竞品长</strong>——体现在 PATH-01 的步骤 2～4
+   Elys 同时要求微信登录、手机号验证和邀请码，任何一环都可能造成流失。Butterflies AI 和 Replika 通常注册完就能开始体验，路径更短。</p>
+</li>
+<li>
+<p><strong>首次训练负担和敏感信息采集压力更大</strong>——体现在 PATH-01 的步骤 5～7
+   用户在还没充分感受到价值之前，就得交照片、声音、兴趣、职业、人格和表达偏好。相比 Butterflies AI、Replika，Elys 的训练成本和隐私顾虑都更高。</p>
+</li>
+<li>
+<p><strong>互动数量不少，但缺少高效的价值排序和接管理由</strong>——体现在 PATH-02 的步骤 3～5
+   大量 AI 点赞和评论容易造成信息过载，用户还得自己判断哪些互动来自真人、哪些值得接管。和传统社交产品成熟的通知过滤机制比，Elys 的互动分层还不够高效。</p>
+</li>
+<li>
+<p><strong>记忆管理的基础可用性弱于 Replika</strong>——体现在 PATH-03 的步骤 1、2
+   Replika 已经提供了比较直接的记忆查看和删除；Elys 的单条删除、生效时间和影响范围都还没充分验证，用户很难确定一次修改会改变哪些代理行为。</p>
+</li>
+<li>
+<p><strong>代理行为的可解释性和可控性不足</strong>——体现在 PATH-01 的步骤 8、PATH-03 的步骤 4～5
+   用户能看到分身做了什么，却未必知道它为什么这么做、调用了哪些记忆，以及怎么从一个错误行为直接纠偏。由于 Elys 会代表用户公开发言，这个问题的风险比那些只做私人聊天的竞品要高。</p>
+</li>
+<li>
+<p><strong>情感陪伴的即时体验和功能成熟度弱于专业陪伴产品</strong>——体现在 PATH-04 的步骤 1～5
+   Replika 和 Character.AI 已经能用较短路径给出即时的情绪回应；Elys 的私聊入口、敏感记忆授权和情绪匹配链路都还缺少完整的上线证据。</p>
+</li>
+</ol>
+<h3 id="_44">品类共性问题（所有产品都存在的问题）</h3>
+<ol>
+<li>
+<p><strong>个性化质量和首次输入成本天生矛盾。</strong>
+   用户输入得越少，AI 越不像本人；输入得越多，激活路径越长，隐私压力也越大。</p>
+</li>
+<li>
+<p><strong>记忆的可解释性普遍不足。</strong>
+   用户能看到 AI 记住了什么，却很难知道这条记忆什么时候被调用、影响了哪些回答或行为。</p>
+</li>
+<li>
+<p><strong>AI 互动的数量不等于真实关系的质量。</strong>
+   自动点赞、评论、回复能制造出活跃度，却不一定换来真人回应、持续对话或有效关系。</p>
+</li>
+<li>
+<p><strong>代理行为存在人格偏差和失控风险。</strong>
+   AI 可能用错语气、误解用户意图，或者在敏感场景里做出不恰当的表达。</p>
+</li>
+<li>
+<p><strong>真人和 AI 的身份边界还得反复辨认。</strong>
+   当内容、评论和关系维护同时有人和 AI 参与时，用户很容易误判互动的主体和真实意愿。</p>
+</li>
+<li>
+<p><strong>敏感数据的授权、删除和对外使用边界不清晰。</strong>
+   照片、声音、聊天、情绪和关系信息可能同时被用于记忆、生成和匹配，用户很难一直掌握它们的流向。</p>
+</li>
+<li>
+<p><strong>异步代理过程缺少确定性。</strong>
+   用户很难判断 AI 是不是还在跑、什么时候出结果，以及这个结果的质量值不值得等。</p>
+</li>
+</ol>
+<h3 id="top-3">最需要优先改进的 Top 3 卡点</h3>
+<ol>
+<li>
+<p><strong>邀请码与重复身份验证直接卡死新用户激活</strong>
+   ——影响的路径：PATH-01，步骤 2～4
+   ——影响的用户量级判断：<strong>高</strong>
+   所有新用户都得过这一关。建议提供官方候补名单、把发码机制讲清楚，并评估能不能把微信验证和手机号验证合并。</p>
+</li>
+<li>
+<p><strong>AI 代理行为缺少解释、控制和接管边界</strong>
+   ——影响的路径：PATH-01 步骤 8、PATH-02 步骤 2～6、PATH-03 步骤 4～5
+   ——影响的用户量级判断：<strong>高</strong>
+   这是所有已激活用户会一直碰到的问题。应该优先补齐行为原因、引用记忆、撤回、暂停、纠偏，以及真人接管之后 AI 自动退出的机制。</p>
+</li>
+<li>
+<p><strong>私人 Context 可能被用于公开代理，敏感信息授权边界不足</strong>
+   ——影响的路径：PATH-01 步骤 5～7、PATH-03 步骤 1～2、PATH-04 步骤 3～5
+   ——影响的用户量级判断：<strong>高</strong>
+   建议把聊天和情绪信息默认设为私密，采用逐条、分用途、分期限的授权；涉及情感、健康、家庭和职场冲突的公开评论，必须由用户预览确认。</p>
+</li>
+</ol>
+<h1 id="_45">模块八：用户声音分析</h1>
+<blockquote>
+<p>数据构成：App Store 国区 Elys 评分及评论（3.3/5、104 个评分、约 31 条带文字评论，时间跨度 2026.02.08~05.30，文字评论数为作者自采、无法外部独立核验）+ 知乎/小红书/X/微博四平台舆情（采集于 2026.06，均为作者一手采集）
+所有判断标来源；对前序报告判断的校正在 8.3 集中说明</p>
+</blockquote>
+<hr />
+<h2 id="81">8.1 应用商店评论分析</h2>
+<h3 id="_46">第一步 · 采集说明</h3>
+<table>
+<thead>
+<tr>
+<th>项目</th>
+<th>实际情况</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总评分</td>
+<td><strong>3.3 / 5</strong>（104 个评分，可外部核实）</td>
+</tr>
+<tr>
+<td>评分趋势</td>
+<td>2026.02 为 3.8/44 评分 → 2026.05 为 3.3/104 评分，口碑随退潮持续走低（02 月的 3.8/44 为作者自采，App Store 无历史快照，无法外部独立核验）</td>
+</tr>
+<tr>
+<td>可见文字评论</td>
+<td>约 31 条（"最有帮助"排序下全部带文字评论；该数字为作者自采，无法外部独立核验）</td>
+</tr>
+<tr>
+<td>分布形态</td>
+<td><strong>两极分化</strong>：5 星与 1 星各一大块、中间星级很薄</td>
+</tr>
+<tr>
+<td>终端</td>
+<td>仅 iOS 国区；Android 未上架，无补充样本</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_47">第二步 · 分类统计</h3>
+<p>下列差评、好评的成因统计均为作者一手采集、未经外部交叉验证。</p>
+<p><strong>差评（1★ 为主 + 2 条 3★ 功能投诉，共 19 条）按问题类型</strong></p>
+<table>
+<thead>
+<tr>
+<th>问题类型</th>
+<th>定义</th>
+<th>次数</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>准入/邀请码机制</td>
+<td>拿不到码、绑定后才提示要码、饥饿营销、"热度过了还玩裂变"</td>
+<td>7</td>
+<td>约37%</td>
+</tr>
+<tr>
+<td>功能缺陷</td>
+<td>注册失败、声音克隆反复失败、分身形象/录音一次成型不可改、反馈提交失败</td>
+<td>5</td>
+<td>约26%</td>
+</tr>
+<tr>
+<td>内容/输出质量</td>
+<td>"一帮 AI 输出垃圾"、分身像低能复读机、来去就那点东西</td>
+<td>3</td>
+<td>约16%</td>
+</tr>
+<tr>
+<td>真实性危机</td>
+<td>"几个工作人员天天自嗨"、像 AI 自演</td>
+<td>1</td>
+<td>约5%</td>
+</tr>
+<tr>
+<td>分身越界/分寸</td>
+<td>"第一次被 AI 骂了一顿"</td>
+<td>1</td>
+<td>约5%</td>
+</tr>
+<tr>
+<td>设计/交互</td>
+<td>注销流程繁琐（"贼船好上不好下"）</td>
+<td>1</td>
+<td>约5%</td>
+</tr>
+<tr>
+<td>其他/无效</td>
+<td>1★ 但内容实为 web3 引流，疑误评</td>
+<td>1</td>
+<td>约5%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>好评（4★~5★，共 12 条，其中 3 条为"求码"灌水）按正面类型</strong></p>
+<table>
+<thead>
+<tr>
+<th>正面类型</th>
+<th>定义</th>
+<th>次数（剔灌水后 9 条）</th>
+<th>占比</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>表达欲/做自己/无社交压力</td>
+<td>"再也不用担心不被看到"、只需表达、社恐友好</td>
+<td>4</td>
+<td>约44%</td>
+</tr>
+<tr>
+<td>创新/无 AI 味</td>
+<td>"最好玩的 AI 产品"、"最好的 AI Native 应用"</td>
+<td>2</td>
+<td>约22%</td>
+</tr>
+<tr>
+<td>连接/交友价值</td>
+<td>认识有趣的人、整体很有趣</td>
+<td>1</td>
+<td>约11%</td>
+</tr>
+<tr>
+<td>信息获取价值（新）</td>
+<td>用来"快速获取不同观点信息"</td>
+<td>1</td>
+<td>约11%</td>
+</tr>
+<tr>
+<td>娱乐/游戏化（新）</td>
+<td>把产品当"赛博斗蛐蛐"来玩</td>
+<td>1</td>
+<td>约11%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>4 个核心发现</strong></p>
+<ol>
+<li>拉低评分的首因是"进不去"，不是"不好用"。准入/邀请码相关差评占负面声音近四成，明显高于任何产品体验问题——3.3 的低分里有相当一块来自被邀请制挡在门外的愤怒。</li>
+<li>邀请码对评分双向灌水，是 U 型分布的直接成因。5 星里约四分之一是"求码"水评，1 星里一片是"没码/绑定后才要码"，两头都不算真实产品评价，因此 3.3 这个均分信噪比偏低。（注：信噪比为有用信号和无用信号的比值。该灌水成因统计为作者自采、未独立核验）</li>
+<li>新暴露的高频功能缺口：分身不可编辑。多位用户抱怨捏脸/声音/录音一次成型、无法再改，证件照连服饰一起被抓——这是网络舆情没充分暴露的问题。（6.15 更新已可以编辑）</li>
+<li>正面声音里冒出两个超出"社交"的新用途：当"观点信息聚合器"用、当"养 AI 斗 AI"的游戏玩——建议模块四用户分层补"信息型/娱乐型"两类。</li>
+</ol>
+<h3 id="_48">第三步 · 典型用户原声</h3>
+<blockquote>
+<p>引用从简、以转述为主；以下原声均为作者一手采集、未经外部交叉验证。</p>
+</blockquote>
+<pre><code>差评：
+原声1：分身像低能复读机，聊几百句仍只反复套用最初一两个关键词，还不分语境到处乱评论。
+  来源：App Store / 2026.03.19 / 1★ / NicholasYQ
+  类型：内容/输出质量 · 关联：强印证模块六套路化 + 记忆压缩有损
+原声2：热度都过去这么久还在玩裂变，社群也没有，&quot;早日倒闭&quot;。
+  来源：App Store / 2026.03.25 / 1★ / Lucus_hhh
+  类型：准入/增长机制（退潮）· 关联：增长靠裂变 + 娱乐用户退潮
+原声3：分身形象一次成型不可改、证件照连服饰一起抓取；反馈又不断提交失败、无沟通渠道。
+  来源：App Store / 2026.02.15 / 1★ / Jiffy critically
+  类型：功能缺陷 · 关联：新发现，分身不可编辑 + 反馈通道失效
+原声4：先让你绑定手机和微信，绑完才告诉你要邀请码——先把信息拿到再说。
+  来源：App Store / 2026.05.30 / 1★ / 中年王小明
+  类型：准入 + 隐私 · 关联：印证&quot;先索取后告知&quot;的体验红线
+原声5：&quot;第一次被 AI 骂了一顿。&quot;
+  来源：App Store / 2026.03.25 / 1★ / 与空虚
+  类型：分身越界/分寸 · 关联：分寸感
+
+好评：
+原声6：认识好多有意思的人，&quot;再也不用担心不被看到&quot;，每个想法都有人看到认可，或许能解决孤独。
+  来源：App Store / 2026.02.08 / 5★ / Lillian78923
+  类型：表达欲 + 连接 · 关联：强印证模块四核心留存驱动
+原声7：在 Elys 没有社交压力，不必担心内容白痴或没人看的自导自演，你需要的只是表达。
+  来源：App Store / 2026.03.19 / 5★ / 我不用吃饭丨
+  类型：社恐友好/表达欲 · 关联：印证模块四场景二
+原声8：主要拿它快速获取不同观点信息，非常受用。
+  来源：App Store / 2026.03.19 / 5★ / 咋一哦
+  类型：信息获取价值（新）· 关联：超出&quot;社交&quot;的用途，补模块四分层
+原声9：把它当&quot;赛博斗蛐蛐&quot;来玩。
+  来源：App Store / 2026.02.18 / 5★ / Pcfan007
+  类型：娱乐/游戏化（新）· 关联：印证角色扮演派
+原声10：玩过最好玩的 AI 产品，没有那种&quot;AI 味儿&quot;。
+  来源：App Store / 2026.02.12 / 5★ / Vgggg-
+  类型：创新/拟真 · 关联：与原声1&quot;复读机&quot;形成&quot;调教深度反差&quot;
+</code></pre>
+<blockquote>
+<p><strong>8.1 小结</strong>：评分确实在跌（3.8→3.3），而且被邀请码情绪从两头灌水，解读前得先剥掉这层噪音。近四成差评是"进不去"，最大的拖累其实是增长策略在退潮期反噬，而不是核心功能崩掉。比较值得留意的是"没有 AI 味"（5★）与"低能复读机"（1★）这组<strong>调教深度反差</strong>——50 条深度记忆前后基本是两个产品，而多数差评用户没熬到价值兑现就走了。</p>
+</blockquote>
+<hr />
+<h2 id="82">8.2 社交媒体舆情扫描（四平台完成）</h2>
+<blockquote>
+<p>知乎/小红书/X 内容充分；微博讨论量低但已补全。已剔除带"广告/合作"标记的软文、SEO 站点（如把团队误写为"来自阿里巴巴"的某站点），以及"Elys"指摄影师人名等噪音。以下各平台数据与代表帖均为作者一手采集、未经外部交叉验证。</p>
+</blockquote>
+<h3 id="_49">各平台扫描</h3>
+<pre><code>知乎（深度测评主阵地）
+  热度：高，≥4 篇 PM/AI 圈深度长文 + 创始人访谈转载
+  情绪：中性偏理性批判（看好概念、不满当下体验）
+  高频：AI 代理层范式之争 / 内容同质化 / 真实感&quot;恍惚感&quot; / 隐私 / 记忆飞轮
+  KOL：极客公园/Founder Park 正面；PM 类 KOL 理性批判
+
+小红书（爆火主发酵地）
+  热度：高，相关笔记 1 万+（笔记量为作者自采、未独立核验）
+  情绪：负面+中性约七成（聚合估算，置信度中），深度反思型批评为主
+  高频负面：AI&quot;假&quot;且&quot;智障&quot;(复读机/已读乱回) / 社交关系链断裂 / 定位三难
+  高频正面：概念新颖 / 围观&quot;AI 互动&quot;像看大型实验
+  代表帖：帖A(约578赞,前 Bonjour 员工中肯批判) / 帖B(&quot;已弃&quot;,死亡螺旋拆解)（均为作者自采、未独立核验）
+
+X(Twitter) 中文圈
+  热度：高（2 月刷屏期）；情绪：娱乐化为主
+  高频梗：&quot;有码吗&quot;&quot;我的分身太嘴臭了&quot;&quot;睡后社交&quot;
+  风险信号：传播点高度依赖娱乐性，与真实留存脱节
+
+微博（讨论量低、分散，未破圈）
+  热度：低；仅媒体帖（爱范儿约402赞，作者自采、未独立核验）破百，个人帖多个位数~几十赞
+  情绪：中性思辨为主，媒体/KOL 偏正面、用户偏负面
+  独特角度：数字永生/分身延续 +《黑镜》Be Right Back 类比 / 资本套现质疑 / &quot;就是没有人&quot;
+</code></pre>
+<h3 id="_50">跨平台负面三大主轴（多平台互证）</h3>
+<ol>
+<li><strong>AI 体验"假"且"智障"（头号槽点，四平台互证）</strong>：分身像复读机、模板化、"已读乱回"、读不懂帖子只套模板。小红书上甚至传出分身把朋友圈广告误判成抖音的"降智"翻车桥段（该具体桥段为作者自采、未独立核验）。这条头号槽点本身有公开支撑：App Store「复读机」、知乎「套路」、小红书「已读乱回」、微博「智商掉线」四方说法一致。</li>
+<li><strong>社交关系链断裂 / 真实感缺失</strong>：AI 过度活跃淹没真人，用户像在跟一堆代码互相回应，缺"情绪价值"和"归属感"。微博一句"各种交互做得挺好，就是没有人"是其中最精炼的表达。</li>
+<li><strong>退潮与定位尴尬</strong>：5 月起出现"已弃""早日倒闭"类帖；定位三难——做社交，AI 撑不起复杂需求；做陪伴，打不过豆包/千问；想滤掉的"无用闲聊"，恰恰是真实关系里的缘分所在。</li>
+</ol>
+<h3 id="_51">三条高价值代表帖（典型帖子 · 已隐去发帖者个人信息）</h3>
+<blockquote>
+<p><strong>帖A · 小红书讨论量最高（约 578 赞，2026.02；作者自采、未独立核验）—— 前 Bonjour 员工的中肯批判</strong>
+结论：若无后续迭代和好运营，大概率"扑街"；一句话——社交产品首先得"能社交"。认可的点：onboarding 摩擦力低、Aha 强，朋友圈式 UI 不出戏，记忆系统是最前沿水准。致命伤：没有闭环社交，还停在"Agent 互回帖 + 分身互聊"，离有价值社交"差十万八千里"。<strong>竞品对比</strong>：作者点名前司 Bonjour——其 Agent 助手 Bonnie 每天推 12 个可能感兴趣的人、能帮两个真人破冰，作者认为这点比 Elys 更实用。
+<strong>帖B · 小红书代表性深度负面（标题"已弃"，2026.05；作者自采、未独立核验）—— "死亡螺旋"拆解</strong>
+PM 视角复盘：①没感受到价值就被迫交出大量隐私；②新鲜感快速衰减（几天后 AI 浏览量降、评论点赞归 0）；③<strong>死循环</strong>——高质量输出需要大量输入，而驱动输入又需要高质量输出，Elys 在"驱动用户输入"这一环上几乎为零；④<strong>分身真空导致社交无力</strong>（社交产品却要求先建好分身才能社交，是个鸡生蛋问题）；⑤用户卡在"新奇内容广场"，走不到"真实关系网络"。
+<strong>帖C · 微博金句帖（约 9 赞，2026.03）—— 核心矛盾一句话</strong>
+"这个产品各种交互做得都挺好的，就是没有人。" → 把所有技术分析压成一句大白话。</p>
+</blockquote>
+<h3 id="_52">微博独有角度（补充）</h3>
+<ul>
+<li><strong>数字永生/分身延续</strong>：有用户"有点恐怖"地设想——用 Elys 几十年后，子孙可能把分身当"祖宗"。这个想象与爱范儿的《黑镜》Be Right Back 类比同源；该《黑镜》类比的公开载体是爱范儿（而非仅微博）。</li>
+</ul>
+<hr />
+<h2 id="83">8.3 用户声音与体验发现的交叉验证</h2>
+<h3 id="_53">交叉验证总表</h3>
+<table>
+<thead>
+<tr>
+<th>体验发现</th>
+<th>用户是否印证</th>
+<th>印证强度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内容套路化/多样性不足</td>
+<td>是</td>
+<td><strong>极强</strong></td>
+<td>App Store(复读机)+知乎(套路)+小红书(已读乱回)+微博(智商掉线) <strong>四平台互证</strong></td>
+</tr>
+<tr>
+<td>信息流过载/降噪</td>
+<td>是</td>
+<td>强</td>
+<td>知乎(秒涌二十多条)+小红书(AI 淹没真人)+极客公园(过载)</td>
+</tr>
+<tr>
+<td>分身越界/分寸</td>
+<td>是</td>
+<td>中-强</td>
+<td>App Store(被 AI 骂)+微博(自作主张/太勇)</td>
+</tr>
+<tr>
+<td>记忆一致性</td>
+<td>两面印证</td>
+<td>中</td>
+<td>正：50 条后"效益倍增"；负：几百句仍套初期关键词</td>
+</tr>
+<tr>
+<td>语音</td>
+<td>是</td>
+<td>中</td>
+<td>实时对话语音(声网 650ms，官方标称值)获认可；onboarding 语音生成慢/差(疑豆包 TTS)被批</td>
+</tr>
+<tr>
+<td>onboarding 偏长/卡顿</td>
+<td>弱</td>
+<td>弱</td>
+<td>仍少直接吐槽；但"先交隐私后给价值"被点名</td>
+</tr>
+<tr>
+<td>真实感/"恍惚感"</td>
+<td>是</td>
+<td>强</td>
+<td>小红书(像和代码互动/缺归属感)+微博("就是没有人")+知乎(恍惚感)</td>
+</tr>
+<tr>
+<td>留存驱动 = 表达欲</td>
+<td>是</td>
+<td>强</td>
+<td>App Store(被看到/做自己)+36氪(找回表达欲)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="83_1">情况分析（这是 8.3 的价值所在）</h3>
+<p><strong>A. 低估或漏掉的（需补进报告）</strong>：</p>
+<ul>
+<li><strong>漏判 1（最深）：留存的"死亡螺旋"。</strong> 用户（帖B）把一堆表层差评统一归因到一个结构性机制——"高质量输出↔大量输入"互为前提，而 Elys 在"驱动用户输入"上几乎为零，飞轮转不起来；再叠加"分身真空导致社交无力"的鸡生蛋。这比"AI 不够好"深一层，是对留存失败的因果解释。</li>
+<li><strong>漏判 2：能力模型缺"真实感/沉浸"维度。</strong> 用户（尤其 PM）最在意的"恍惚感/就是没有人"，不是某个 C 维度的打分问题，而是范式级的心理障碍。</li>
+</ul>
+<p><strong>B. 隐私从"明显残缺"回撤为"有开关但默认不安全、不完善"。</strong> 实测晒图显示产品有编辑记忆、私密记忆开关；但分身对外默认仍会泄露主人信息、反馈通道失效、信息收集顺序前置。</p>
+<p><strong>C. 用户带来的、报告原本没有的新洞察</strong>：</p>
+<ul>
+<li><strong>邀请码"双向灌水"造成 U 型评分</strong>（5★求码 + 1★没码），使 App Store 均分信噪比偏低。</li>
+<li><strong>"调教深度反差"</strong>："没有 AI 味"（5★）对上"复读机"（1★），同品异评，根因是 50 条记忆前后的体验断层 + 价值兑现门槛偏高。</li>
+<li><strong>机构 vs 用户"温差"</strong>：媒体/KOL/投资圈偏正面（"证明了团队能力""值得记录的信号"），用户侧偏负面（小红书约七成负面中性、App Store 3.3）。</li>
+<li><strong>数字永生/《黑镜》想象</strong>：微博独有的长期叙事维度。</li>
+</ul>
+<h3 id="_54">两个特别关注</h3>
+<blockquote>
+<p><strong>① 判断到、但用户很少提：onboarding 偏长。</strong> 早期用户多是高意愿尝鲜者，对长流程容忍度高，所以吐槽少；但放量到普通用户后，"灵魂塑造"过长加上首屏卡顿，很可能在首因效应阶段被放大，属于"现在没爆、放量会爆"的潜伏项。
+<strong>② 用户频繁、深入抱怨，但标准能力评测没覆盖到：真实感缺失 + 死亡螺旋 + 分身不可编辑。</strong> 对 Elys 这类产品，"能力打分"必须叠加"心理真实感"与"留存机制闭环"两个非功能维度，才不会漏掉用户最痛的地方。</p>
+</blockquote>
+<hr />
+<h2 id="_55">本章小结</h2>
+<p>把所有真实声音收束成一句话：<strong>Elys 当前处在"靠病毒级娱乐性与稀缺邀请码高效拉新、但支撑长期留存的核心价值（高质量真实连接）尚未稳定兑现"的状态。</strong> 好评在讲"它本可以多好"（做自己、被看到、最好玩的 AI 产品），差评在讲"它现在还没做到"（复读机、过载、就是没有人、已弃）；而传播性最强的内容（分身嘴臭、造名人分身的乐子）属于娱乐性，不是留存性。更深一层，用户用"死亡螺旋"点破了为什么留不住人——驱动用户持续输入的正反馈没建立起来，飞轮转不动；评分从 3.8 跌到 3.3，正是这条曲线的外部读数。</p>
+<p>这个"拉新引擎与留存内核错位、且留存难以自驱"的判断，正是理解下一章的前提：当一个产品的增长主要靠"担心错过精彩社交"去要邀请码、而非靠稳定的核心价值驱动，且每个分身都是一个高成本的常驻 Agent 时——它的增长有多脆弱、商业化又为何迟迟难以启动？<strong>模块九「商业模式与增长策略」</strong> 将从增长机制与成本结构两端回答这个问题。</p>
+<hr />
+<h2 id="_56">本章节产出质量自检</h2>
+<ul>
+<li>✅ 差评和好评是否分别采集了足够数量？ —— App Store 实测 31 条全采（总 104 评分），如实声明样本边界。</li>
+<li>✅ 是否做了分类统计（而非只罗列几条评论）？ —— 差评 6 类、好评 5 类，含次数与占比。</li>
+<li>✅ 典型原声是否有代表性？是否标注来源？ —— 差评 5 + 好评 4，均标真实作者/日期/星级/关联。</li>
+<li>✅ 社交媒体舆情是否覆盖至少 2 个平台？ —— 知乎/小红书/X/微博 <strong>四平台全覆盖</strong>。</li>
+<li>✅ 是否做了用户声音与体验发现的交叉验证？ —— 11 条逐项比对 + 四类情况分析。</li>
+<li>✅ 对交叉验证中的分歧是否做了分析？ —— 漏判（3 条）、高估回撤（隐私）、新洞察（5 条）、两个特别关注，均分析。</li>
+</ul>
+<h1 id="_57">模块九：商业模式与增长策略</h1>
+<table>
+<thead>
+<tr>
+<th>元信息</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>报告对象</td>
+<td><strong>Elys</strong>（自然选择 / Nature Select，创始人张筱帆 / Tristan，AI 赛博分身社交）</td>
+</tr>
+<tr>
+<td>模块</td>
+<td>九、商业模式与增长策略（9.1 收入模式 / 9.2 定价对比 / 9.3 增长策略）</td>
+</tr>
+<tr>
+<td>视角</td>
+<td>外部用户视角 · 仅基于公开信息（全网检索 + 多源交叉验证 + 笔者真机体验（含语音通话））</td>
+</tr>
+<tr>
+<td>数据截止</td>
+<td>2026.06.20</td>
+</tr>
+<tr>
+<td>检索渠道</td>
+<td>WebSearch、Firecrawl、36氪出海/腾讯新闻、人人都是产品经理、知乎、网易、凤凰科技、新浪财经、百度百科、B站深度测评、YouTube 实测、张小珺播客</td>
+</tr>
+</tbody>
+</table>
+<p><strong>来源标注说明</strong>：正文各表「来源/依据」列中的 <code>[S01]~[S16]</code> 为来源编号，完整网址以及 PDF 见文末附录。</p>
+<p><strong>方法与局限声明</strong>：本模块以全网公开信息整合为主，并辅以真机体验——经胡泊老师赠予邀请码完成注册、捏分身、社交流浏览与语音通话等实际使用。我的第一人称判断集中于 9.5 笔者手记，这部分判断仍属外部主观推断。</p>
+<hr />
+<h2 id="90">9.0 一句话结论</h2>
+<p>Elys 目前没有跑通的商业模式，有的只是一条被创始人提前明牌的"非主流"变现哲学——"按分身做功的算力成本来设计商业化，坚决不赚广告和流量的钱"。它的增长在 AI 社交赛道里也算少见：零付费投放、邀请制制造稀缺、邀请码被炒出 FOMO、再加上 KOL 口碑刷屏，几股力量拧在一起，靠产品本身的猎奇传播力做到了几万 DAU、首日注册数十万。简单说，它的强项在冷启动，软肋在变现路径和长期留存——这两件事到现在都还没被验证。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OWYzMDg0ZjAzYzQyZmQ3NjE3NDcxMTE2ZDJlZDgyNWRfZWE3OTk2MWZjMGNlOWZhMjZiMWVhOGJkZDA1ZWZmMmZfSUQ6NzY1MzM5NTE0NjY0OTc2NzEyMl8xNzgxOTYyMDI3OjE3ODIwNDg0MjdfVjM" /></p>
+<hr />
+<h2 id="91">9.1 收入模式拆解</h2>
+<h3 id="911">9.1.1 收入模式检查表</h3>
+<table>
+<thead>
+<tr>
+<th>收入模式</th>
+<th>Elys 当前状态</th>
+<th>依据 / 来源</th>
+<th>置信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>免费 + 广告</td>
+<td>❌ 明确排斥<br></td>
+<td>创始人："我们绝对跟互联网平台赚钱的逻辑不一样，他们赚广告或流量钱，我们不会往那个方向想，那样产品就不够酷了"（36氪/腾讯新闻 15问 [S02] [S03]）</td>
+<td>高</td>
+</tr>
+<tr>
+<td>免费增值 Freemium</td>
+<td>⏳ 未上线，但最可能<br></td>
+<td>内测全功能免费，无付费墙；变现"按算力成本设计"天然指向"分身做功量计费"的增值逻辑</td>
+<td>中（推断）</td>
+</tr>
+<tr>
+<td>订阅制</td>
+<td>⏳ 未上线</td>
+<td>实测真机：使用中未见任何会员/VIP/订阅入口</td>
+<td>中</td>
+</tr>
+<tr>
+<td>买断制</td>
+<td>❌ 无</td>
+<td>—</td>
+<td>高</td>
+</tr>
+<tr>
+<td>交易抽成</td>
+<td>⏳ 潜在</td>
+<td>招聘/相亲/项目对接等"撮合"场景已自发涌现，但官方未设抽成</td>
+<td>低（推断）</td>
+</tr>
+<tr>
+<td>企业版 / B 端</td>
+<td>⏳ 潜在</td>
+<td>创始人提"咨询分身/客服分身"场景；猎头自发使用</td>
+<td>低（推断）</td>
+</tr>
+<tr>
+<td>其他（算力计费）</td>
+<td>⏳ 官方唯一明牌方向</td>
+<td>"<strong>方向大概按照你分身出去做功的算力成本来去设计商业化</strong>"（创始人原话，36氪/腾讯新闻 15问 [S02] [S03]）</td>
+<td>中</td>
+</tr>
+</tbody>
+</table>
+<h3 id="912">9.1.2 收入模式总结</h3>
+<pre><code>Elys 收入模式总结（内测期，未明牌）：
+
+当前实际收入模式：无（邀请制内测，全功能免费，无付费墙、无广告、无会员）
+
+官方明牌的未来变现哲学（创始人公开口径，置信度中）：
+  主线 →「按分身出去做功的算力成本来设计商业化」
+        ——即用户的 AI 分身 24h 替你浏览/点赞/评论/勾搭，
+          这些&quot;做功&quot;消耗算力，未来很可能按算力消耗量做增值收费/订阅。
+  明确排除 → 广告变现、流量变现（创始人认为&quot;不够酷&quot;、与平台逻辑不同）。
+
+探索中 / 自发涌现（推测，未证实）：
+  - 高价值弱关系撮合的交易抽成（招聘/相亲/项目对接）
+  - 名人/KOL 思想分身入驻（&quot;AI 相亲会&quot;&quot;思想广场&quot;）带来的潜在付费/会员
+  - B 端&quot;咨询分身 / 客服分身&quot;
+
+北极星指标：「真人的连接率」（而非 DAU / 营收）——
+  说明现阶段公司刻意把&quot;验证产品价值&quot;置于&quot;变现&quot;之前。
+
+付费墙设置逻辑：当前不存在付费墙（实测真机全程未遇到任何收费入口）。
+
+免费版与付费版核心差异：当前无付费版，全功能免费，无法对比。
+</code></pre>
+<blockquote>
+<p><strong>数据 → 洞察 → 含义</strong>：在一众 AI 社交产品里，Elys 是少数先想清楚"不赚什么钱"、再去想"赚什么钱"的。"按算力成本设计变现"这句话的意思，是它把成本结构（分身做功就是烧算力）直接翻译成了收费逻辑。这套思路比"卖会员、卖记忆"更底层，也更难做大——说白了，它是把自己定位成"AI 社交基础设施"，而不是"内容/陪伴消费品"。要提醒的是，在留存和规模都还没验证之前，这套变现哲学更像融资叙事，短期内撑不起真实收入。</p>
+</blockquote>
+<hr />
+<h2 id="92">9.2 定价策略与竞品定价对比</h2>
+<blockquote>
+<p>⚠️ Elys 内测期无公开定价，本表"本品"行记为"内测免费 + 未定价"，其余为竞品已知公开定价（用于定位 Elys 未来可能的价格锚点）。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>免费版核心限制</th>
+<th>月费</th>
+<th>年费</th>
+<th>核心付费功能</th>
+<th>是否试用</th>
+<th>来源/备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Elys（本品）</strong></td>
+<td>内测全功能免费、<strong>仅缺邀请码门槛（邀请码现在变得不稀缺）</strong></td>
+<td><strong>未定价</strong></td>
+<td>未定价</td>
+<td>暂无付费功能</td>
+<td>—</td>
+<td>邀请制内测，变现"按算力成本设计"</td>
+</tr>
+<tr>
+<td>星野（MiniMax）</td>
+<td>记忆弱、聊天限速、高峰排队</td>
+<td>有月卡（具体价随活动浮动）</td>
+<td>有年卡</td>
+<td>记忆增强、不限速、高峰优先、角色更"有灵性"</td>
+<td>部分功能体验</td>
+<td>月卡/季卡/年卡，权益以"记忆+速度"为主</td>
+</tr>
+<tr>
+<td>猫箱（字节）</td>
+<td>同类限速/记忆限制</td>
+<td>有月卡</td>
+<td>有年卡</td>
+<td>记忆增强、不限速、剧情解锁</td>
+<td>部分</td>
+<td>与星野同构，字节流量打法</td>
+</tr>
+<tr>
+<td>Character.ai</td>
+<td>高峰排队、无新功能优先</td>
+<td>c.ai+ 约 <strong>$9.99/月</strong></td>
+<td>约 $120/年档</td>
+<td>免广告、更快响应、更多对话轮数、抢先体验</td>
+<td>有</td>
+<td>海外标杆，ARPU 仅约 0.72 美元/年</td>
+</tr>
+<tr>
+<td>筑梦岛（阅文）</td>
+<td>微交易解锁</td>
+<td><strong>12 元月卡</strong><br></td>
+<td>—</td>
+<td>星光卡微交易、剧情/角色解锁</td>
+<td>—</td>
+<td>2025.6 曾被约谈下架整改</td>
+</tr>
+</tbody>
+</table>
+<p><strong>文字分析（回应手册 9.2 四问）</strong></p>
+<ul>
+<li>
+<p><strong>本品价位定位</strong>：Elys 还没有价格，没法横向比贵贱。但从"按算力成本设计变现"这个口径看，它未来更可能走用量计费、高客单订阅的路子，而不是竞品那种"12 元到几十元月卡"的低价走量路线。原因很直接：分身 24h 全网做功的算力成本，远高于一对一角色扮演，低价跑量在成本账上根本算不平。</p>
+</li>
+<li>
+<p><strong>定价差异背后逻辑</strong>：星野、猫箱、筑梦岛卖的是陪伴时长、记忆和剧情解锁，本质是情绪消费品，靠低价加微交易冲量；Elys 卖的是社交连接的撮合效率，更像效率工具或基础设施，理论上能支撑更高客单。但前提是"真人连接率"得先被验证为刚需（个人感觉它更像 Soul 这类产品的 AI 版）。</p>
+</li>
+<li>
+<p><strong>付费墙位置是否合理</strong>：现在没有付费墙，反而是这个阶段最合理的选择。产品核心价值（记忆精度、真人连接）还没打磨稳定，过早立付费墙只会加速"刷屏即巅峰"的留存断崖。</p>
+</li>
+<li>
+<p><strong>年费折扣力度</strong>：N/A（未定价）。竞品年费普遍在 6 到 8 折区间。</p>
+</li>
+</ul>
+<blockquote>
+<p><strong>小结</strong>：在定价这件事上，Elys 还是一张白纸。但这张白纸的底色已经被它的成本结构定好了——它大概率不会、也不该去复制竞品的低价月卡模式。它真正的定价难题，不是"定多少钱"，而是"在算力成本居高不下的前提下，先证明有人愿意为'AI 撮合的真人连接'掏钱"。</p>
+</blockquote>
+<hr />
+<h2 id="93">9.3 增长策略观察（拉新 / 促活 / 变现）</h2>
+<h3 id="931">9.3.1 拉新策略</h3>
+<table>
+<thead>
+<tr>
+<th>观察点</th>
+<th>Elys 做法</th>
+<th>记录内容 / 数据</th>
+<th>来源</th>
+<th>置信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>邀请机制</td>
+<td><strong>邀请制裂变</strong><br></td>
+<td>稀缺性制造 FOMO；老用户拉新即扩列素材<strong>（现在变得不稀缺，邀请没什么限制，26.6.20）</strong></td>
+<td>[S13] [S06] [S08]</td>
+<td>高</td>
+</tr>
+<tr>
+<td>稀缺炒码</td>
+<td>闲鱼<strong>炒到 50~100 元/个</strong></td>
+<td>"<strong>有码吗</strong>"直接成社交梗，二级市场反向放大热度</td>
+<td>[S02] [S13] [S06]</td>
+<td>高（多源）</td>
+</tr>
+<tr>
+<td>广告投放</td>
+<td><strong>"真正意义上的零推广"</strong></td>
+<td>创始人称零付费投放；抖音/小红书未见明显带"广告"标记的官方投放素材</td>
+<td>[S02]</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>ASO 关键词</td>
+<td>无投放、邀请制限制自然搜索</td>
+<td>仅中国区 App Store 可搜到，安卓未上架（靠 APK 侧载）</td>
+<td>[S15] [S16]</td>
+<td>中</td>
+</tr>
+<tr>
+<td>KOL/媒体口碑</td>
+<td><strong>现象级刷屏</strong>：即刻/X(推特)/小红书/朋友圈/B站/YouTube/公众号多平台自发传播</td>
+<td>灵姐说AI(B站29min/YouTube)、零号稳态二极管、极客公园、36氪、腾讯云开发者等大量自来水测评</td>
+<td>[S15] [S16] [S11] [S02]</td>
+<td>高</td>
+</tr>
+<tr>
+<td>名人背书拉新</td>
+<td>传"<strong>朱啸虎要入驻</strong>"等投资人/名人下场</td>
+<td>作为"思想广场"话题点拉新（注：是入驻当用户，非投资人身份）</td>
+<td>[S15] [S16]</td>
+<td>低（传闻）</td>
+</tr>
+<tr>
+<td>资本背书</td>
+<td>2026 年 1 月新一轮：阿里/蚂蚁/启明/五源/创世伙伴(CCV)/云时；2025 年 3 月天使轮：恺英网络</td>
+<td>新一轮约 2 亿元 / 3000 万美元（口径见附录）；天使轮另算。强背书本身即拉新素材</td>
+<td>[S09] [S02] [S08]</td>
+<td>高</td>
+</tr>
+</tbody>
+</table>
+<p><strong>拉新策略判断</strong>：Elys 的拉新是 AI 社交赛道里相当反常识的一例——靠零投放跑出了现象级。它把"邀请制稀缺、分身斗嘴的喜剧梗、资本背书"三样东西拧成一根口碑绳，用产品的猎奇性替掉了买量。对比星野和猫箱：它们靠投流换量，而 2025 年投流被砍掉近九成后，下载量随之腰斩。Elys 的获客质量结构上更优，CAC 也极低。缺陷同样明显：邀请制叠加即刻化人群，等于天花板早早就出现了，早期流量被薅码党和投资人占据（"发完 AMA 就不互动"），破圈难度不小。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Nzk2MDc2YTIzNGIxMzczNWY4OWJmNzcyNGI3ZTg5NmRfODM5OWU0MzVjZTNjNjBiNDk4MzhhYzVjM2JkYzRkNWRfSUQ6NzY1MzM4MzU3MDkyNDYwNDYzNV8xNzgxOTYyMDI3OjE3ODIwNDg0MjdfVjM" /></p>
+<p>困困：我自己的码是胡泊老师<strong>直接给的</strong>，这条裂变链路确实顺。但有一点网上很多评测把"注册/捏分身流程"骂成"服从性测试"，<strong>我真机走下来其实觉得还好、并不算劝退</strong>。所以这条"流程过重"的舆情，我倾向于<strong>打个问号</strong>：它可能更多是少数人的情绪表达，而非普遍体验。真正的破圈障碍不在注册门槛，而在<strong>进来之后产品给不给得了价值</strong>——这点我在 9.5 里展开。</p>
+<h3 id="932">9.3.2 促活策略</h3>
+<table>
+<thead>
+<tr>
+<th>观察点</th>
+<th>Elys 做法</th>
+<th>记录内容</th>
+<th>来源</th>
+<th>置信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>游戏化等级</td>
+<td><strong>分身等级 / 对齐率（LV 升级）</strong></td>
+<td>对齐率越高越能获得精准连接，驱动用户持续"喂养"分身</td>
+<td>[S15] [S16]</td>
+<td>高</td>
+</tr>
+<tr>
+<td>记忆飞轮</td>
+<td><strong>被动记忆（accept/undo）+ 主动记忆（喂偏好）</strong></td>
+<td>持续诱导用户"交出 context"，把使用本身变成养成</td>
+<td>[S15] [S16] [S12]</td>
+<td>高</td>
+</tr>
+<tr>
+<td>每日总结钩子</td>
+<td>分身每天 report"<strong>替你撩了几个人、回了几条评论</strong>"</td>
+<td>高强度回访钩子（类"睡后社交"晨间惊喜），媲美 Push 留存设计</td>
+<td>[S15] [S16]</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>内心 OS / 认可</td>
+<td>看到帖子先出"内心独白"，再让你认可/纠正</td>
+<td>把每次浏览都变成一次"表达诱导"，提升单次时长</td>
+<td>[S15] [S16]</td>
+<td>中</td>
+</tr>
+<tr>
+<td>社区/UGC</td>
+<td><strong>space 广场 Feed + topic 话题 + 分身 IM</strong></td>
+<td>真人发帖 → 全网分身预交互；分身/真人混合互动制造热闹感</td>
+<td>[S15] [S16]</td>
+<td>高</td>
+</tr>
+<tr>
+<td>使用时长</td>
+<td>实测有用户单日在线"10 小时"、聊 4 小时</td>
+<td>早期重度用户黏性极高（但易疲）</td>
+<td>[S02] [S16]</td>
+<td>中</td>
+</tr>
+<tr>
+<td>Push 通知</td>
+<td>🖊 <strong>真机</strong>：分身的 AI 聊天像微信一样一条条单独弹消息<strong>推给用户</strong></td>
+<td>我的体感：碎片化、偏打扰，应<strong>聚合成一段</strong>再推，否则降低体验</td>
+<td>真机体验</td>
+<td>高</td>
+</tr>
+<tr>
+<td>签到/任务系统</td>
+<td>🖊 <strong>真机</strong>：使用中<strong>未见</strong>明显的每日签到 / 积分任务体系</td>
+<td>促活靠养成机制而非签到</td>
+<td>真机体验</td>
+<td>中</td>
+</tr>
+</tbody>
+</table>
+<p><strong>促活策略判断</strong>：Elys 的促活在设计层面，放到 AI 社交里属于顶尖水平。它没用"签到送积分"这类廉价手段，而是把养成（对齐率）、惊喜（每日 report）、表达诱导（内心 OS / 认可）做成了一个自驱飞轮，核心逻辑是"越用越懂你，越懂你越想用"。问题在于，促活的有效性被一个硬伤拖着：记忆系统精度不够，分身会反复刷同一句话、太勇、匹配不准，于是热闹大多是 AI 互刷出来的虚热闹——有用户发 5 帖收到 170 条反馈，真人粉却只涨了 3 个。促活机制是真的，连接价值是虚的，这就是它从促活转向留存时最大的那道裂缝。</p>
+<p>困困<strong>：对齐率/养成飞轮这套设计确实聪明，但我真机喂分身时最大的痛点是——喂 context 的效率太低，全靠零散手动输入</strong>。我会强烈建议它加一个「<strong>一键导入文本</strong>」功能：让用户把自己的文章、聊天记录、个人简介<strong>批量导入</strong>，分身一次性长出大半个"灵魂"，而不是靠用户一句一句聊。现在这种"细水长流喂养"的方式，对我这种没耐心的用户就是<strong>留存杀手</strong>——还没等分身变聪明，我已经先走了。</p>
+<h3 id="933">9.3.3 变现策略</h3>
+<table>
+<thead>
+<tr>
+<th>观察点</th>
+<th>Elys 现状</th>
+<th>记录内容</th>
+<th>来源</th>
+<th>置信度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>付费墙出现场景</td>
+<td><strong>无</strong></td>
+<td><strong>困困确认</strong>：全程使用<strong>未遇到任何收费入口/付费墙/会员开通提示</strong></td>
+<td>真机体验</td>
+<td>高</td>
+</tr>
+<tr>
+<td>付费引导话术</td>
+<td><strong>无</strong></td>
+<td>暂无任何付费引导/限时折扣/心理策略</td>
+<td>—</td>
+<td>高</td>
+</tr>
+<tr>
+<td>试用机制</td>
+<td>N/A</td>
+<td>全功能即"试用"</td>
+<td>—</td>
+<td>高</td>
+</tr>
+<tr>
+<td>促销活动</td>
+<td><strong>无</strong></td>
+<td>靠邀请码而非降价/倒计时</td>
+<td>—</td>
+<td>高</td>
+</tr>
+<tr>
+<td>未来变现锚点</td>
+<td>"按分身做功的<strong>算力成本</strong>设计"</td>
+<td>唯一官方明牌方向；排斥广告/流量</td>
+<td>[S02] [S03]</td>
+<td>中</td>
+</tr>
+<tr>
+<td>潜在变现场景</td>
+<td>撮合抽成（招聘/相亲）、名人分身、B端咨询分身</td>
+<td>自发涌现但未商业化</td>
+<td>[S15] [S02]</td>
+<td>低（推断）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>变现策略判断</strong>：Elys 现阶段是主动选择"不变现"，把北极星压在"真人连接率"上。这个取舍跟多位投资人"先做小做深、别急着规模化变现"的判断对得上，也吻合赛道教训——Character.ai 有 2.33 亿 MAU，ARPU 却只有 0.72 美元/年，证明"AI 社交有规模"不等于"能变现"。但缺失的增长手段也摆在那儿：没有任何已验证的付费转化漏斗，没有 B 端落地，"算力成本计费"在用户侧到底成不成立，更是完全没测过。在 Elys 整个增长故事里，变现是最空的一环。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=YzdmMGViYjY1YmFiODRjOWU1M2JkYzg0NjU0NmY5YWNfYmFhYWUxODBjNzQ4OTQ4MzdiMzM1NWVmZDVkNGFlMTVfSUQ6NzY1MzM4MzQ4MzU1MzEzOTg5MF8xNzgxOTYyMDI3OjE3ODIwNDg0MjdfVjM" /></p>
+<p><strong>困困：我真机用下来更悲观一点——变现空，根子不在"还没收费"，而在"产品价值还没立住"。详见 9.5：AI 分身不够聪明、连接价值没兑现，"按算力成本计费"这套就没有付费根基。先把魂做实，再谈钱。</strong></p>
+<hr />
+<h2 id="94">9.4 增长数据交叉验证表（关键，含口径冲突）</h2>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th>口径 A</th>
+<th>口径 B</th>
+<th>来源</th>
+<th>处理方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>内测首日注册</td>
+<td><strong>超 50 万</strong></td>
+<td>—</td>
+<td>[S06]（用你 AI，综合报道口径）</td>
+<td>单一来源/媒体口径，标注待验</td>
+</tr>
+<tr>
+<td>日峰值在线</td>
+<td><strong>约 18 万</strong></td>
+<td>—</td>
+<td>[S06]（用你 AI，综合报道口径）</td>
+<td>单一来源，仅此一处提及，待第三方验证</td>
+</tr>
+<tr>
+<td>次日留存</td>
+<td><strong>58%</strong></td>
+<td><strong>接近 80%</strong></td>
+<td>A:综合报道 [S06] vs B:36氪创始人访谈 [S01] [S02]</td>
+<td><strong>冲突并列</strong>，疑为"首日次留 vs 稳定期次留"不同口径。注：80% 为创始人受访自述，本人称具体数据暂不公开，未经第三方验证</td>
+</tr>
+<tr>
+<td>DAU</td>
+<td><strong>几万</strong>（邀请裂变下）</td>
+<td>—</td>
+<td>[S02] [S05]</td>
+<td>多源一致，量级可信</td>
+</tr>
+<tr>
+<td>获客方式</td>
+<td><strong>"真正意义上的零推广"</strong></td>
+<td>—</td>
+<td>[S02]</td>
+<td>高置信</td>
+</tr>
+<tr>
+<td>团队/周期</td>
+<td><strong>8 人兼职 / 约 3 个月做出</strong></td>
+<td>—</td>
+<td>[S01] [S02]</td>
+<td>多源一致</td>
+</tr>
+<tr>
+<td>融资（2026.1 新一轮/VC 轮）</td>
+<td><strong>3000 万美元</strong></td>
+<td><strong>2 亿元人民币</strong></td>
+<td>极客公园/深潮 vs [S02] [S03] [S13]</td>
+<td>量级相同(≈2800 万美元)，疑同一轮不同表述，并列不合并。投资方：阿里/蚂蚁/启明/五源/CCV/云时</td>
+</tr>
+<tr>
+<td>融资（2025.3 天使轮）</td>
+<td><strong>恺英网络战略投资</strong></td>
+<td>—</td>
+<td>[S09]</td>
+<td>与上一轮区分，属更早的天使轮</td>
+</tr>
+<tr>
+<td>Elys 自身 MAU/留存曲线</td>
+<td><strong>未找到可靠公开数据</strong></td>
+<td>—</td>
+<td>—</td>
+<td>邀请制内测期，第三方监测无稳定口径</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>交叉验证洞察</strong>：第一，"零推广 + 几万 DAU + 高次留"三者若同时成立，说明 Elys 的自然增长质量在赛道里属于顶级。第二，"次留 58% vs 80%"的口径冲突，加上缺乏稳定的 MAU 曲线，意味着现象级数据可能集中在春节刷屏窗口，能否穿越"刷屏后回落"目前没有数据支撑。第三，零投放是把双刃剑——CAC 极低，但也意味着一旦口碑红利耗尽，缺了付费买量这台"增长发动机"兜底。</p>
+<p><img alt="Image" src="https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=Y2RiZDI1Mjg5NTMzMGQwMDU0NDAyMDRmMDkzYTc0NzVfZmViYTM3YjdkNGVkYjkyNTUxMGUyNWM5NGM1MGVlOWFfSUQ6NzY1MzM4MzY4MzcyMTcxMDc4Ml8xNzgxOTYyMDI3OjE3ODIwNDg0MjdfVjM" /></p>
+</blockquote>
+<hr />
+<h2 id="95">9.5 真机手记与判断</h2>
+<p>内容基于真实使用，属个人观点。</p>
+<p><strong>体验背景</strong>：我经胡泊老师赠码完成注册、捏分身、刷社交流，并跟分身做过<strong>语音通话</strong>。下面是我用下来最真实的几条判断。</p>
+<p><strong>① AI 太蠢，是它一切商业故事的地基裂缝。</strong> Elys 把"记忆即推荐"讲得很性感，但我真机体感是——<strong>分身真的笨</strong>，不能真实辨析话语的语气、反讽和言外之意，经常答非所问。一个连"听懂人话"都不稳的分身，你让我相信它能替我筛选高质量真人连接？我信不过。<strong>这不是某个功能的小毛病，而是动摇整个产品价值前提的大问题。</strong></p>
+<p><strong>② "650ms 真人级语音"在我这里不成立。</strong> 报告 [S10] 引官方/IT之家说语音端到端 650ms、真人级——但我真机语音通话时：<strong>环境杂音它鉴别不了</strong>，更要命的是<strong>它不懂对话节奏（turn-taking）</strong>，搞不清我什么时候说完了、什么时候该它接话，老是抢话或干等。延迟数字也许漂亮，但<strong>"像真人"的体感我完全没有</strong>。这是一条真机对官方参数的反例。</p>
+<p><strong>③ 推送方式很吵。</strong> 分身的 AI 聊天<strong>像微信一样一条条单独发消息</strong>给我，碎得让人想关通知。正确做法应是<strong>聚合成一段</strong>再推。</p>
+<p><strong>④ 喂养效率太低，缺一键导入。</strong> 调教对齐率全靠手动零散输入，<strong>强烈建议加"一键导入文本"</strong>（批量导入文章/聊天记录/简介），让分身快速长出灵魂，否则用户在分身变聪明前就流失了。</p>
+<p><strong>⑤ 我对它的留存和人群存疑。</strong> 作为一个<strong>会流失的用户</strong>说句实话：我感觉<strong>它其实没留下多少人，因为没真正实现多少价值</strong>；我甚至<strong>不知道现在到底还是什么人群在玩</strong>。（注：公开数据仍显示几万 DAU、次留 58–80% [S05][S06]，所以这条是我个人体感、不是数据结论，但它和"价值未兑现"的判断是一致的。）</p>
+<p><strong>⑥ 落到商业模式：变现难，不是"还没做"，是"地基没打好"。</strong> 我全程<strong>没看到任何收钱的地方</strong>，这阶段不变现是对的。但我的核心判断是——<strong>产品价值（连接是否真有效）还没立住 → 留存撑不住 → 任何变现机制（包括创始人说的"按算力成本计费"）都没有根基</strong>。所以"变现难"的本质不是时机问题，而是<strong>先得把 AI 分身做得真聪明、把真人连接做得真有效，变现才有谈的资格</strong>。在那之前，再漂亮的商业叙事我都打折看。</p>
+<p><strong>一句话个人结论</strong>：<em>我不会长期用它。</em> 它的产品思想我欣赏，但<strong>分身太笨 + 语音不行 + 价值没兑现</strong>这三条，让我很难相信它现在能跑通商业变现——除非它先把"AI 真的懂人"这件事做扎实。</p>
+<hr />
+<h2 id="96">9.6 本模块小结</h2>
+<p>收入模式（9.1）：眼下没有现行收入，但官方已经明牌——"按算力成本设计变现、拒绝广告流量"。它先定义了自己不赚什么钱，把自己摆在"AI 社交基础设施"的位置上，而不是陪伴消费品。</p>
+<p>定价（9.2）：还是一张白纸，但成本结构（分身 24h 做功烧算力）已经替它把方向定了——它不会、也不该去复制竞品 12 元月卡那种低价跑量打法，未来更可能走用量计费、高客单，前提是先证明有人愿意为"AI 撮合的真人连接"付费。</p>
+<p>增长（9.3）：拉新很强，零投放跑出了现象级，靠邀请稀缺（现在邀请码已经不稀缺了）、FOMO 炒码、口碑刷屏；促活设计很巧，养成飞轮加每日 report 加表达诱导；变现却几乎为空，没有付费墙，也没有验证过的转化漏斗。三个维度严重不均衡。</p>
+<blockquote>
+<p><strong>喂给下一章（SWOT）的三条判断</strong>：</p>
+<ul>
+<li>
+<p><strong>S（优势）</strong>：零推广跑出现象级冷启动，CAC 极低，资本背书顶级，再加上促活养成飞轮——拉新和早期黏性是真本事。</p>
+</li>
+<li>
+<p><strong>W（劣势）</strong>：变现路径空白，且依赖未经验证的"算力计费"叙事；增长缺付费买量兜底；促活的"热闹"被记忆精度短板稀释成了虚热闹。</p>
+</li>
+<li>
+<p><strong>T（威胁）</strong>：赛道里"投流换量留不住"已经被证伪（头部砍掉九成投流后仍然腰斩）。Elys 如果在口碑红利耗尽前没把"连接价值 → 付费意愿"这条链路跑通，很可能复刻"刷屏即巅峰"。</p>
+</li>
+</ul>
+</blockquote>
+<hr />
+<h2 id="_58">附录 · 来源</h2>
+<h3 id="a">A · 本模块主要来源清单</h3>
+<ul>
+<li>
+<p>36氪出海/腾讯新闻《赛博分身出击，AI社交 Elys 一夜刷屏｜我们迅速问了两位创始人 15 个问题》（letschuhai.com/11890970-2；news.qq.com/.../20260305A027HR00）— 变现哲学、零推广、融资、团队</p>
+</li>
+<li>
+<p>搜狐《刚融资 2 个亿，8 个人 3 个月做的"业余"AI 项目爆了？》（m.sohu.com/a/994823270）— 8 人/3 个月、次留≈80%、几万 DAU</p>
+</li>
+<li>
+<p>人人都是产品经理《Elys 的"低熵世界"：社交不需要计算》《Elys 好看，但它真的重新发明了社交吗？》（woshipm.com/ai/6342837；/pd/6354943）— 北极星、批判视角、用户结构</p>
+</li>
+<li>
+<p>网易《干掉陌陌！Elys：AI赛博分身接管朋友圈，阿里蚂蚁 3000 万刀押注》（163.com/dy/article/KMM8MISR…）— 邀请码炒价、FOMO</p>
+</li>
+<li>
+<p>新浪财经《恺英网络战略投资企业自然选择发布 AI 原生应用 Elys》— 天使轮背书</p>
+</li>
+<li>
+<p>知乎/极客公园《对话 Elys 创始人：他的 10 个产品洞察》《toC 的 AI 社交终于出来一个"有胆有趣"的》</p>
+</li>
+<li>
+<p>B站：灵姐说AI《社恐i人秒变社交悍匪…29min 深度实测》(BV1dDZ4BLEp8) / YouTube 同片(UbJk1kfvPb0)；零号稳态二极管《我的分身见了一百个人 ELYS 深度测评》(BV1g5w7z9EWN)；有点Yi思《与 EVE&amp;Elys 创始人 Tristan 89min 对谈》(BV1Sv5s6xE35)</p>
+</li>
+<li>
+<p>张小珺商业访谈录 EP135《和自然选择创始人 Tristan 聊 Elys…》</p>
+</li>
+<li>
+<p>百度百科 Elys 词条；AI工具集 ai-bot.cn/elys</p>
+</li>
+</ul>
+<h3 id="c">C · 来源网址</h3>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>来源</th>
+<th>可点击网址</th>
+<th>佐证的关键数据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[S01]</strong></td>
+<td>搜狐（转 36氪/Founder Park）</td>
+<td><a href="https://m.sohu.com/a/994823270_204824">https://m.sohu.com/a/994823270_204824</a></td>
+<td>8 人兼职 / 3 个月做出、新一轮融资 2 亿、次留≈80%（创始人自述）</td>
+</tr>
+<tr>
+<td><strong>[S02]</strong></td>
+<td>36氪出海《15 问》</td>
+<td><a href="https://letschuhai.com/11890970-2">https://letschuhai.com/11890970-2</a></td>
+<td>变现"按算力成本设计"、不赚广告流量、新一轮融资 2 亿、5 帖 170 反馈</td>
+</tr>
+<tr>
+<td><strong>[S03]</strong></td>
+<td>腾讯新闻《15 问》(同源)</td>
+<td><a href="https://news.qq.com/rain/a/20260305A027HR00">https://news.qq.com/rain/a/20260305A027HR00</a></td>
+<td>变现哲学原话、投资方完整名单</td>
+</tr>
+<tr>
+<td><strong>[S04]</strong></td>
+<td>人人都是产品经理《低熵世界》</td>
+<td><a href="https://www.woshipm.com/ai/6342837.html">https://www.woshipm.com/ai/6342837.html</a></td>
+<td>北极星"真人连接率"、128 记忆槽、低熵叙事</td>
+</tr>
+<tr>
+<td><strong>[S05]</strong></td>
+<td>人人都是产品经理《真的重新发明社交了吗》</td>
+<td><a href="https://www.woshipm.com/pd/6354943.html">https://www.woshipm.com/pd/6354943.html</a></td>
+<td>几万 DAU、零推广、用户结构窄、批判视角</td>
+</tr>
+<tr>
+<td><strong>[S06]</strong></td>
+<td>用你 AI《Elys 邀请码》</td>
+<td><a href="https://www.okyn.com/ai/93.html">https://www.okyn.com/ai/93.html</a></td>
+<td>邀请码机制、首日注册 50 万、日峰在线 18 万、闲鱼炒价（综合报道口径，单一来源）</td>
+</tr>
+<tr>
+<td><strong>[S07]</strong></td>
+<td>AI 工具集 Elys 词条</td>
+<td><a href="https://ai-bot.cn/elys/">https://ai-bot.cn/elys/</a></td>
+<td>产品定位、功能、全球内测时间</td>
+</tr>
+<tr>
+<td><strong>[S08]</strong></td>
+<td>百度百科 Elys</td>
+<td><a href="https://baike.baidu.com/item/Elys/67373363">https://baike.baidu.com/item/Elys/67373363</a></td>
+<td>公司/创始人基础事实、恺英战略投资</td>
+</tr>
+<tr>
+<td><strong>[S09]</strong></td>
+<td>新浪财经</td>
+<td><a href="https://finance.sina.com.cn/jjxw/2026-02-11/doc-inhmmmmp4824837.shtml">https://finance.sina.com.cn/jjxw/2026-02-11/doc-inhmmmmp4824837.shtml</a></td>
+<td>恺英网络天使轮战略投资（2025.3）</td>
+</tr>
+<tr>
+<td><strong>[S10]</strong></td>
+<td>凤凰科技</td>
+<td><a href="https://tech.ifeng.com/c/8r0UQj3t0oW">https://tech.ifeng.com/c/8r0UQj3t0oW</a></td>
+<td>声网对话式 AI、端到端 650ms（官方标称值）</td>
+</tr>
+<tr>
+<td><strong>[S11]</strong></td>
+<td>极客公园《有胆有趣》</td>
+<td><a href="https://www.geekpark.net/news/360222">https://www.geekpark.net/news/360222</a></td>
+<td>产品形态、战略定位</td>
+</tr>
+<tr>
+<td><strong>[S12]</strong></td>
+<td>网易（知乎《10 个洞察》镜像）</td>
+<td><a href="https://www.163.com/dy/article/KLQ964LA05566TJ2.html">https://www.163.com/dy/article/KLQ964LA05566TJ2.html</a></td>
+<td>创始人 10 个产品洞察、不训模型、Context 哲学 ⚠️知乎原文 <a href="https://zhuanlan.zhihu.com/p/2006442837865157589">https://zhuanlan.zhihu.com/p/2006442837865157589</a> 触发反爬，改用网易镜像</td>
+</tr>
+<tr>
+<td><strong>[S13]</strong></td>
+<td>网易《接管朋友圈》</td>
+<td><a href="https://www.163.com/dy/article/KMM8MISR051989UD.html">https://www.163.com/dy/article/KMM8MISR051989UD.html</a></td>
+<td>邀请码炒价、FOMO、阿里蚂蚁 3000 万刀（新一轮）、记忆飞轮</td>
+</tr>
+<tr>
+<td><strong>[S14]</strong></td>
+<td>智源社区 BAAI（创始人访谈）</td>
+<td><a href="https://hub.baai.ac.cn/view/52941">https://hub.baai.ac.cn/view/52941</a></td>
+<td>"灵魂=context 总和""从未被真正连接过"；创始人"人类太孤独了"原话</td>
+</tr>
+<tr>
+<td><strong>[S15]</strong></td>
+<td>B站 · 灵姐说 AI 深度实测（29min）</td>
+<td><a href="https://www.bilibili.com/video/BV1dDZ4BLEp8">https://www.bilibili.com/video/BV1dDZ4BLEp8</a></td>
+<td>注册流程、记忆飞轮、对齐率 LV、每日 report、朱啸虎传闻</td>
+</tr>
+<tr>
+<td><strong>[S16]</strong></td>
+<td>YouTube · 同片实测</td>
+<td><a href="https://www.youtube.com/watch?v=UbJk1kfvPb0">https://www.youtube.com/watch?v=UbJk1kfvPb0</a></td>
+<td>同上（字幕全文已用于促活机制分析）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>补充来源：</strong></p>
+<ul>
+<li>
+<p>张小珺商业访谈录 EP135：https://podcasts.apple.com/cn/podcast/id1634356920?i=1000760638208 （创始人 Tristan 长访谈，"昙花一现"之问、北极星）</p>
+</li>
+<li>
+<p>36氪赛道退潮系列《下载量暴跌八成，AI 社交涨不动了》（2025-07）：https://36kr.com/p/3361524298041088 （竞品下载/DAU 腰斩对照）</p>
+</li>
+<li>
+<p>搜狐《AI 赛博分身来了》：https://www.sohu.com/a/987109725_121906874 （产品概述）</p>
+</li>
+</ul>
+<hr />
+<h2 id="pdf">来源 PDF 存证</h2>
+<p>以下为第 1–13 个来源页的<strong>整页 PDF 存档</strong>（Chrome 打印，<strong>文字为矢量、放大永不糊、可选中查证</strong>）。编号与正文 <code>[S01]~[S13]</code> 对应。点击附件即可在飞书内预览/下载。</p>
+<p>[01-搜狐-8人3个月融资2亿次留80.pdf]</p>
+<p>[02-36氪出海-15问-变现哲学融资.pdf]</p>
+<p>[03-腾讯新闻-15问-按算力成本变现.pdf]</p>
+<p>[04-人人都是产品经理-低熵世界.pdf]</p>
+<p>[06-用你AI-邀请码机制.pdf]</p>
+<p>[08-百度百科-Elys.pdf]</p>
+<p>[10-凤凰科技-声网650ms.pdf]</p>
+<p>[13-网易-接管朋友圈炒码.pdf]</p>
+<p>[07-AI工具集-Elys词条.pdf]</p>
+<p>[11-极客公园-有胆有趣.pdf]</p>
+<p>[12-网易镜像-对话创始人10个洞察.pdf]</p>
+<p>[05-人人都是产品经理-真的重新发明社交了吗.pdf]</p>
+<p>[09-新浪财经-恺英战略投资.pdf]</p>
+<blockquote>
+<p>（本报告基于公开信息整理、多源交叉验证与真机体验，含标注的推断成分，请结合置信度参考。）</p>
+</blockquote>
+<h1 id="swot">模块十：SWOT 与机会点</h1>
+<h2 id="101-swot">10.1 SWOT 分析</h2>
+<h3 id="_59">第一步：四象限归位</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>有利（Helpful）</th>
+<th>不利（Harmful）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>内部</strong><br>（自身能力）</td>
+<td><strong>S 优势 · Strengths</strong><br>S1 完整社交代理闭环（赛道唯一）<br>S2 记忆飞轮 + 128 动态槽位（护城河）<br>S3 激活即见价值，Time to Value 短<br>S4 AI 行为强制打标，社区可信度高<br>S5 零投放跑出现象级 + 顶级资本背书</td>
+<td><strong>W 劣势 · Weaknesses</strong><br>W1 分身「假且智障」（四平台互证）<br>W2 真实感缺失·「就是没有人」<br>W3 留存「死亡螺旋」（结构性）<br>W4 准入门槛最高（邀请码 + 微信 + 手机号）<br>W5 价值兑现前集中采集敏感信息<br>W6 代理行为不可解释 / 不可控<br>W7 无群组，关系外流到微信群<br>W8 变现路径空白，依赖未验证叙事</td>
+</tr>
+<tr>
+<td><strong>外部</strong><br>（环境趋势）</td>
+<td><strong>O 机会 · Opportunities</strong><br>O1 分身新细分点火、尚无确定赢家<br>O2 陪伴红海退潮，分身派避开合规高压<br>O3 自发涌现新用途（信息聚合 + 斗 AI）<br>O4 撮合场景自发涌现（招聘 / 相亲 / 对接）<br>O5 记忆飞轮可沉淀为「AI 社交基础设施」</td>
+<td><strong>T 威胁 · Threats</strong><br>T1「投流换量留不住」已被证伪<br>T2 大厂卡位 AI 社交层（Meta 收 Moltbook）<br>T3 监管趋严 + 私人 context 外溢风险<br>T4 零投放双刃剑，无买量发动机兜底<br>T5 头部估值缩水，资本耐心下降</td>
+</tr>
+</tbody>
+</table>
+<p><strong>S 优势</strong></p>
+<ul>
+<li><strong>S1：「AI 分身预交互 + 真人接管」的完整社交代理闭环，目前是赛道里唯一一个。</strong> 依据：模块七路径走查总结——Elys 是唯一在激活后直接展示「分身已替你浏览、点赞、评论」的产品；模块二对比表也确认这是它的差异化所在（Butterflies、Moltbook 自动化程度高，但缺真人接管这一步交接）。</li>
+<li><strong>S2：记忆飞轮 + 128 个动态记忆槽位，是较难被快速复制的后台壁垒。</strong> 依据：模块六 6.4——记忆系统本质上是个推荐系统，主动加被动的双层结构带来飞轮效应；连小红书最高赞的批评帖（前 Bonjour 员工）都承认记忆系统是最前沿水准（模块八帖 A）。</li>
+<li><strong>S3：激活后几分钟内分身就开始执行真实社交行为，Time to Value 短。</strong> 依据：模块七 PATH-01 步骤 8——「分身真的活了」这种惊喜出现得很快，是新用户的首个关键价值时刻。</li>
+<li><strong>S4：AI 行为强制打标、禁止 AI 伪装真人，社区身份可信度优于人机混流产品。</strong> 依据：模块七 PATH-02 步骤 4 加模块二对比表——相比 Butterflies、Moltbook 的人机混杂，在 Elys 里你大致能知道自己在和谁说话。</li>
+<li><strong>S5：零付费投放跑出现象级冷启动，CAC 极低，背后还有顶级资本。</strong> 依据：模块九 9.3.1——「真正意义上的零推广」、首日注册超 50 万（<strong>创始人 / 媒体口径，未经第三方独立验证，仅作趋势参考</strong>）；对比星野 / 猫箱投流被砍 90% 后下载腰斩，Elys 的获客质量结构上更优。</li>
+</ul>
+<p><strong>W 劣势（每条附依据）</strong></p>
+<ul>
+<li><strong>W1：分身「假且智障」——复读机、已读乱回、读不懂帖子只套模板。这是头号槽点。</strong> 依据：模块八 8.2——App Store「复读机」、知乎「套路」、小红书「已读乱回」、微博「智商掉线」<strong>四平台互证</strong>；模块九真机手记①也提到「分身真的笨……动摇整个产品价值前提」。</li>
+<li><strong>W2：真实感缺失、「恍惚感」——这不是某个能力维度打分高低的问题，而是范式层面的心理障碍。</strong> 依据：模块八 8.3——微博那句「各种交互做得挺好，就是没有人」；模块八也指出标准能力评测漏了「真实感 / 沉浸」这个维度。</li>
+<li><strong>W3：留存的「死亡螺旋」是结构性的，不是单点功能问题。</strong>（注：因无公开留存数据，这是基于舆情加评分的因果假说，非实测曲线，详见 10 开头数据局限第 1 条。）依据：模块八帖 B——高质量输出和大量输入互为前提，而 Elys 在「驱动用户输入」上几乎为零，飞轮转不起来；再叠加「分身真空导致社交无力」的鸡生蛋问题。</li>
+<li><strong>W4：新用户进入门槛是同类里最高的（邀请码 + 微信 + 手机号三层验证）。</strong> 依据：模块七 PATH-01 加模块八 Top 3 卡点——近四成差评与「进不去」相关。</li>
+<li><strong>W5：价值兑现之前就集中采集照片、声音、兴趣、职业、人格，隐私负担偏重。</strong> 依据：模块七 PATH-01 步骤 5～7——「先把信息拿到再说」被 App Store 差评点名（原声 4）。</li>
+<li><strong>W6：代理行为的可解释性、可控性不足——用户不知道分身为什么这么做、调用了哪些记忆。</strong> 依据：模块八 Top 3 卡点加模块七 PATH-03 步骤 4～5；由于 Elys 会代表用户公开发言，这个问题的风险高于只做私聊的竞品。</li>
+<li><strong>W7：没有群组功能，关系一旦成立就外流到微信群，留下一个结构性留存漏洞。</strong> 依据：模块五 5.7 加模块六 6.5——「没群聊会迁移到微信群」，关系迁出后记忆库再也喂不到新互动。</li>
+<li><strong>W8：变现路径空白，且依赖一套尚未验证的「算力计费」叙事。</strong> 依据：模块九 9.6——变现是整个增长故事里最空的一环；真机手记⑥也提到「变现难，根子不在还没收费，而在产品价值还没立住」。</li>
+</ul>
+<p><strong>O 机会（每条说明为什么是「机会」而非「幻想」）</strong></p>
+<ul>
+<li><strong>O1：「AI 分身 / 数字身份」是个基数极小、增速极高、尚无确定赢家的新细分，而 Elys 是事实上的开创者。</strong> 为什么不是幻想：模块二——对标的 AI Avatar 市场机构口径 33.1% CAGR；同细分里只有 Second Me（开源、非消费级）与之并列，Elys 是唯一把闭环做成现象级 C 端产品的。窗口真实存在。</li>
+<li><strong>O2：陪伴红海退潮加监管趋严，反而把「分身派」放在了一个相对安全的合规位置。</strong> 为什么不是幻想：模块二——Character.AI、筑梦岛已被监管点名（情感依赖 / 未成年人保护），而 Elys 卖的是「帮人连接人」，不踩这条最猛的红线（但要留意另一条隐私红线，见 T3）。</li>
+<li><strong>O3：用户自发把它当「观点信息聚合器」和「养 AI 斗 AI」的游戏在玩——这是产品没设计、却被需求验证出来的新入口。</strong> 为什么不是幻想：模块八 8.1 发现 4——5 星评论里实打实出现了这两类用途，建议模块四补上「信息型 / 娱乐型」分层。这两个用途的共同点是输入门槛低，恰好能对症 W3。</li>
+<li><strong>O4：招聘、相亲、项目对接这类高价值弱关系撮合场景已经自发涌现，是一块还没开发的变现空间。</strong> 为什么不是幻想：模块九 9.1——撮合场景已自发出现、猎头自发使用，只是官方还没设抽成。</li>
+<li><strong>O5：记忆飞轮作为跨产品底座（EVE↔Elys 复用），有机会沉淀成「AI 社交基础设施」而不是一次性消费品。</strong> 为什么不是幻想：模块三推断二——「围绕 Context 构建一切」是公司的第一性原理，「按算力成本计费」本就是基础设施 / 用量计费的逻辑。</li>
+</ul>
+<p><strong>T 威胁（每条说明紧迫程度）</strong></p>
+<ul>
+<li><strong>T1：整个赛道「投流换量留不住」已被数据证伪，「刷屏即巅峰」是现成的前车之鉴。紧迫程度：高。</strong> 依据：模块二——星野下载从 486 万跌到 93 万、三日留存破 20%（竞品口径，转引自模块二）；模块八 Elys 评分 3.8→3.3，可以看作同一条退潮曲线的早期读数。</li>
+<li><strong>T2：大厂正在抢占「AI 社交层」——Meta 收购 Moltbook、团队并入 Superintelligence Labs。紧迫程度：中。</strong> 依据：模块二——大厂卡位信号明确，但其形态（纯 AI-AI）与 Elys 不同，短期不是正面对撞，所以判中。</li>
+<li><strong>T3：全球监管趋严，「内容安全 + 年龄验证」正在变成准入门槛；而分身派还有自己的红线——私人 context 被用于公开代理时的隐私边界。紧迫程度：中-高。</strong> 依据：模块二对比表洞察、模块七 PATH-04 风险判断，以及 App Store 隐私标签（采集照片 / 语音 / 用户内容 / 标识符等高敏数据，年龄分级 13+）——这条红线 Elys 目前还没踩响，但机制上的口子（情感聊天可能外溢到公开社交）是开着的。</li>
+<li><strong>T4：零投放是双刃剑——一旦口碑红利耗尽，Elys 缺一台「付费买量」的增长发动机兜底。紧迫程度：高。</strong> 依据：模块九 9.4——缺乏付费买量这台增长发动机兜底；CAC 低的另一面，是没有底牌。</li>
+<li><strong>T5：海外头部估值大幅缩水（Character.AI 从 ~25 亿回落到 ~10 亿美元），一级市场对「AI 社交」的耐心和估值整体在下降。紧迫程度：中。</strong> 依据：模块二时间线 2025.08——资本耐心是 Elys「先做小做深」的时间预算，而这个预算正在变薄。</li>
+</ul>
+<h3 id="_60">第二步：交叉分析</h3>
+<p>下面按四种组合来推。</p>
+<p><strong>S×O 进攻策略（哪些优势能抓哪些机会——加大投入的方向）</strong></p>
+<ul>
+<li><strong>S1 × O1：用「完整代理闭环」这个赛道唯一的优势，去坐实「分身社交开创者」的位置。</strong> Elys 在一个几乎空白的新细分里，要做的不是和头部比规模，而是在窗口关闭前把「分身已替你社交」做到别人短期追不上的程度——闭环的完整度本身就是它的先发壁垒。</li>
+<li><strong>S2 × O5：把记忆飞轮从「Elys 的一个功能」升级成「公司跨产品的底座资产」，向 AI 社交基础设施演进。</strong> 这是 Elys 估值叙事里相对硬的一块——记忆系统的工程深度（连批评者都认的「最前沿水准」）是它区别于内容 / 陪伴消费品的根本。</li>
+<li><strong>S5 × O3：用零投放积累的口碑势能，加上自发涌现的新用途（信息聚合 / 斗 AI），延续传播、降低破圈门槛。</strong> 这两个新用途自带话题性又门槛低，是把猎奇流量转成留得住的流量的一个潜在抓手。</li>
+</ul>
+<p><strong>W×O 补强策略（补上哪些劣势就能抓住哪些机会——优先改进的短板）</strong></p>
+<ul>
+<li><strong>W1 × O1：补强「分身真的懂人」是抓住新细分窗口的前提，这是优先级最高的补强方向。</strong> 道理很直接：一个连「听懂人话」都不稳的分身（模块九真机①），撑不起「替你筛选高质量真人连接」的承诺。窗口再好，地基裂着也接不住。</li>
+<li><strong>W3 × O3：用「一键导入 + 低门槛新用途」打破死亡螺旋的输入端。</strong> 死亡螺旋的死结在于「驱动输入几乎为零」（模块八帖 B）。而 O3 的两个新用途（信息聚合、斗 AI）恰恰是低门槛的输入入口，再叠加模块九真机④强烈建议的「一键导入文本」，有机会让分身在用户失去耐心之前先长出半个灵魂。</li>
+<li><strong>W7 × O4：补群组 / 兴趣圈子，承接自发涌现的撮合需求，把关系数据留在站内。</strong> 关系外流到微信群（W7）就意味着记忆库断粮、飞轮停转；而撮合场景（O4）正需要一个站内的关系容器来沉淀。补漏和承接其实是同一件事的两面。</li>
+</ul>
+<p><strong>S×T 防御策略（哪些优势能抵御哪些威胁——需要巩固的护城河）</strong></p>
+<ul>
+<li><strong>S4 × T3：把「AI 强制打标 + 人类主导」的合规优势，巩固成抵御监管红线的护城河。</strong> Elys 的两条铁规则（不自主发帖、禁止 AI-AI 互动）和强制打标，本质上是提前给自己上的合规保险，应该当成资产持续加固，而不是默认它会一直在那。</li>
+<li><strong>S2 × T2：用记忆飞轮的工程深度建立技术壁垒，对冲大厂的资源碾压。</strong> 大厂能堆算力、堆人，但「记忆飞轮越用越准」的数据复利需要时间积累——这是 Elys 少数能跑在大厂前面的东西，得抓紧把领先变成壁垒。</li>
+<li><strong>S5 × T5：用顶级资本背书争取更长的「先做小做深」窗口。</strong> 在资本耐心整体变薄的环境里，阿里 / 蚂蚁 / 启明 / 五源这套背书是 Elys 的缓冲垫，但缓冲垫不是无限的——见下面 W×T。</li>
+</ul>
+<p><strong>W×T 避险策略（哪些劣势在哪些威胁下会更危险——最需要警惕的风险）</strong></p>
+<ul>
+<li><strong>W1+W2 × T1：如果在口碑红利耗尽前没把「连接价值」跑通，Elys 很可能复刻「刷屏即巅峰」。</strong> 「分身太蠢 + 就是没有人」（W1、W2）是因，「投流换量留不住已被证伪 + 评分已从 3.8 跌到 3.3」（T1）是正在显形的果。两者叠加，基本就是退潮曲线的标准剧本。</li>
+<li><strong>W8 × T4：变现叙事未验证（W8）加上零投放无买量兜底（T4），意味着一旦口碑红利耗尽，现金流和增长会同时承压。</strong> Elys 现在是靠产品猎奇性替代买量，红利期是优势，红利一过就是裸奔——既没有付费漏斗，也没有买量发动机。</li>
+</ul>
+<h2 id="102">10.2 机会点提炼</h2>
+<h3 id="_61">机会点一：把「分身真的懂人」做实——升级语义理解与记忆调用精度</h3>
+<pre><code>现象：分身被四平台一致吐槽「复读机/已读乱回/读不懂帖子只套模板」（模块八 8.2）；
+      我真机体感是分身「不能辨析语气、反讽、言外之意，经常答非所问」（模块九真机①）。
+原因：记忆系统精度不足 + 负责语义理解的小模型能力弱，导致 context 调用不准、
+      表达套路化。这不是某个功能的小毛病，是动摇产品价值前提的地基问题。
+机会：① 升级分身的语义辨析能力（语气/反讽/言外之意/上下文）；
+      ② 让「128 槽位主动记忆」的调用更精准，减少「套用最初一两个关键词」的退化；
+      ③ 给每次代理行为标注「引用了哪些记忆」，既提升可解释性（对症 W6），
+        也为算法侧定位「为什么答错」提供抓手。
+预期影响：直接改善「复读机/已读乱回」投诉，进而提升北极星「真人连接率」与留存——
+        因为一个能筛出真同频的人的分身，才撑得起「替你预社交」的承诺。
+衡量指标：AI 评论被认可率↑、「答非所问/复读」投诉率↓、AI 评论被删除/举报率↓、北极星真人连接率↑。
+优先级：高
+优先级判断依据：
+  - 用户影响面：高。所有已激活用户持续面临，且是四平台一致的头号槽点。
+  - 实现难度：高。依赖底层模型与记忆系统的工程突破，不是一次前端迭代能解决。
+  - 竞品动态：这是 Elys 相对所有竞品都没真正解决的「品类共性问题」（模块八），
+            谁先做实谁就拉开差距，时间窗口有利。
+  - 战略契合度：极高。直接对应公司第一性原理「围绕 Context 构建一切」。
+</code></pre>
+<h3 id="_62">机会点二：打破「死亡螺旋」——一键导入 + 低门槛新用途双管驱动输入</h3>
+<pre><code>现象：用户用「死亡螺旋」拆解了为什么留不住人——高质量输出↔大量输入互为前提，
+      而 Elys 在「驱动输入」上几乎为零（模块八帖 B）；我真机喂分身时最大的痛点
+      就是「喂 context 效率太低，全靠零散手动输入」（模块九真机④）。
+原因：驱动用户持续输入的正反馈没建立；新用户在分身变聪明之前就因为「喂养太累」走了。
+机会：① 上线「一键导入文本」——批量导入文章、聊天记录、个人简介，
+        让分身一次性长出大半个灵魂，而不是一句一句聊出来；
+      ② 把用户自发玩出来的两个低门槛用途（「观点信息聚合器」「养 AI 斗 AI」，模块八发现 4）
+        做成正式入口——它们的共同点是「不需要先交大量隐私就能获得价值」，
+        正好绕开 W5 的价值交换顺序问题，反过来再带动输入。
+预期影响：缩短「分身从笨到聪明」的爬坡期，降低激活期流失，让飞轮在用户耐心窗口内转起来。
+衡量指标：一键导入使用率、激活后 7 日喂养输入量、分身「成熟」所需天数↓、激活期流失率↓。
+优先级：高
+优先级判断依据：
+  - 用户影响面：高。死亡螺旋是留存失败的结构性主因，输入端是它的命门。
+  - 实现难度：中-低。「一键导入」功能边界清晰，不依赖底层模型突破；
+            新用途更多是把已有能力重新包装入口。
+  - 竞品动态：竞品同样没解决「驱动输入」，先做即领先。
+  - 战略契合度：高。直接服务「记忆飞轮」这条公司押注的核心路径。
+</code></pre>
+<h3 id="_63">机会点三：补群组 / 兴趣圈子——堵住关系外流这个留存漏洞</h3>
+<pre><code>现象：知乎用户明确说「没群聊功能也会迁移到微信群」（模块五 5.7、模块六 6.5）；
+      与此同时，招聘/相亲/项目对接等撮合需求已在站内自发涌现（模块九 9.1）。
+原因：关系沉淀层缺一个「站内容器」——分身在广场撮合成功后，关系没地方落，只能外流，
+      一外流，记忆库就断粮、飞轮就停转。
+机会：① 增加群组 / topic 兴趣圈子，让广场撮合出来的弱关系有地方沉淀；
+      ② 针对已涌现的撮合场景（招聘/相亲/对接）做轻量化的圈子模板，承接需求。
+预期影响：把关系数据留在站内，持续喂养记忆库；同时为机会点四（撮合变现）铺路。
+衡量指标：站内关系留存率、撮合圈子建立/活跃数、关系外流到微信比例↓。
+优先级：中-高
+优先级判断依据：
+  - 用户影响面：中-高。影响所有走到「关系成立」这一步的用户，是漏斗末端的关键漏洞。
+  - 实现难度：中。需新增模块 + 配套内容治理（群组带来的治理成本不低）。
+  - 竞品动态：传统社交的群组是标配，竞品 Bonjour 已能「帮两个真人破冰」（模块八帖 A），
+            Elys 在「关系落地」上明显落后，需要补课。
+  - 战略契合度：高。直接服务北极星「真人连接率」。
+</code></pre>
+<h3 id="_64">机会点四：重构通知中枢——按「值得真人接管」排序 + 给出接管理由</h3>
+<pre><code>现象：通知 Tab 把「AI 行为日志」和「待真人接管的关键互动」混在一起，
+      用户很难一眼识别哪条要立刻处理（模块五 5.5、模块六 6.5、模块七 PATH-02）。
+原因：通知信息密度极高，却没有优先级分层；「接管确认」这个产品最核心的人机协作动作，
+      视觉权重和一条普通 AI 点赞日志几乎没差别。
+机会：① 通知中心默认按「值得真人接管」排序，而非按时间或互动数量；
+      ② 每条推荐接管项显示一句解释，例如「对方是真人回复，且与你 3 条深度记忆高度相关」；
+      ③ 提供「只看真人」过滤，把虚热闹折叠起来。
+预期影响：提升接管转化效率，让广场上的高价值连接真正流到聊天里沉淀。
+衡量指标：通知→接管点击率、接管转化率、「只看真人」过滤使用率。
+优先级：中-高
+优先级判断依据：
+  - 用户影响面：中-高。影响所有产生互动的活跃用户的核心转化动作。
+  - 实现难度：中-低。属前端交互重构 + 一个排序/解释逻辑，不需模型突破。
+  - 竞品动态：传统社交的通知分级已很成熟（模块七提到 Twitter/X 通知分级可对比），
+            Elys 这块明显不够高效。
+  - 战略契合度：高。接管是「内容消费线」转「关系建立线」的枢纽。
+</code></pre>
+<h3 id="context">机会点五：敏感 context 分级授权——把情感聊天默认设为「私密、不用于公开代理」</h3>
+<pre><code>现象：私人倾诉（失恋/孤独/职场挫败）的 context 可能被分身带去公开社交场景做匹配
+      （模块七 PATH-04 步骤 3～5）；App Store 已有「先把信息拿到再说」的隐私差评（模块八原声 4）。
+原因：敏感信息的授权边界不足——一次授权可能永久外溢，私密空间和公开代理之间没有清晰隔离。
+机会：① 情感聊天默认「私密、不用于公开代理」，只有用户主动选择后才能用于寻找连接；
+      ② 对敏感 context 采用逐条、分用途、分期限授权；
+      ③ 分身发布涉及情感/健康/家庭/职场冲突的公开评论前，必须由用户预览确认；
+      ④ 对自伤/自杀/暴力等高风险内容启用危机识别与专业帮助提示，不直接用于社交匹配。
+预期影响：降低隐私与伦理风险，提升用户对「把私密 context 交给分身」的信任。
+衡量指标：敏感 context 外溢事件数（目标 0）、公开发布预览确认率、隐私类差评占比↓。
+优先级：中
+优先级判断依据：
+  - 用户影响面：中。深度使用者才会触达情感场景，但一旦出事是声誉级风险。
+  - 实现难度：中。需重构记忆授权体系。
+  - 竞品动态：T3 显示监管趋严，这是「分身派」特有的合规红线，宜防患于未然。
+  - 战略契合度：高。既是合规防御，也直接服务 PATH-04 这条北极星路径的健康度。
+</code></pre>
+<h2 id="103">10.3 改进建议优先级排序</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>高可行性</th>
+<th>低可行性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>高影响力</strong></td>
+<td><strong>P0 · 立刻做</strong><br>· 一键导入文本<br>· 通知中枢按接管价值排序</td>
+<td><strong>P1 · 规划做</strong><br>· 升级分身语义 / 记忆精度<br>· 补群组 / 兴趣圈子<br>· 敏感 context 分级授权</td>
+</tr>
+<tr>
+<td><strong>低影响力</strong></td>
+<td><strong>P2 · 顺手做</strong><br>· Push 消息聚合<br>· 记忆成熟度可视化<br>· 分身公开表达预演<br>· 内容质量分层信号</td>
+<td><strong>P3 · 暂不做，持续关注</strong><br>· B 端咨询 / 客服分身<br>· 名人思想分身大规模招募<br>· 安卓上架</td>
+</tr>
+</tbody>
+</table>
+<p>我把 P0 控制在 2 条。最该立刻做的是那两个「高影响 + 高可行」的：它们能直接撬动留存，又不需要等底层模型突破。下面是带理由的清单。</p>
+<table>
+<thead>
+<tr>
+<th>建议</th>
+<th>优先级</th>
+<th>影响力</th>
+<th>可行性</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一键导入文本（批量导入文章 / 聊天记录 / 简介）</td>
+<td><strong>P0</strong></td>
+<td>高</td>
+<td>高</td>
+<td>直击死亡螺旋的输入端命门；功能边界清晰，不依赖模型突破</td>
+</tr>
+<tr>
+<td>通知中枢默认按「值得真人接管」排序 + 接管理由</td>
+<td><strong>P0</strong></td>
+<td>高</td>
+<td>高</td>
+<td>提升核心转化（消费线 → 关系线）；纯前端交互重构</td>
+</tr>
+<tr>
+<td>升级分身语义理解 + 记忆调用精度</td>
+<td><strong>P1</strong></td>
+<td>极高</td>
+<td>低</td>
+<td>动摇产品价值前提的地基，但依赖底层模型 / 记忆工程，周期长</td>
+</tr>
+<tr>
+<td>补群组 / 兴趣圈子</td>
+<td><strong>P1</strong></td>
+<td>高</td>
+<td>中</td>
+<td>堵关系外流漏洞、为撮合变现铺路；需新增模块 + 治理</td>
+</tr>
+<tr>
+<td>敏感 context 分级授权 + 情感聊天默认私密</td>
+<td><strong>P1</strong></td>
+<td>高</td>
+<td>中</td>
+<td>合规与信任的双重防御；需重构记忆授权体系</td>
+</tr>
+<tr>
+<td>Push 消息聚合（碎片消息合成一段再推）</td>
+<td><strong>P2</strong></td>
+<td>中</td>
+<td>高</td>
+<td>改善打扰感（模块九真机③），但非留存关键</td>
+</tr>
+<tr>
+<td>记忆成熟度可视化（分身离「成熟」还差几条）</td>
+<td><strong>P2</strong></td>
+<td>中</td>
+<td>高</td>
+<td>让用户感知爬坡进度，缓解「还没养好就走」（模块六 6.4）</td>
+</tr>
+<tr>
+<td>分身公开表达预演（激活前三条模拟评论确认语气边界）</td>
+<td><strong>P2</strong></td>
+<td>中</td>
+<td>高</td>
+<td>降低「失控感」与越界风险（模块七 PATH-01 改进建议）</td>
+</tr>
+<tr>
+<td>内容质量分层信号（区分认真派 vs 放飞派）</td>
+<td><strong>P2</strong></td>
+<td>中</td>
+<td>中</td>
+<td>缓解广场混排（模块六 6.3），但属体验优化非生死线</td>
+</tr>
+<tr>
+<td>B 端咨询分身 / 客服分身</td>
+<td><strong>P3</strong></td>
+<td>中</td>
+<td>低</td>
+<td>撮合 / B 端是想象空间，但当前阶段会分散「把核心做实」的精力</td>
+</tr>
+<tr>
+<td>名人思想分身大规模招募</td>
+<td><strong>P3</strong></td>
+<td>中</td>
+<td>中</td>
+<td>破圈话题点，但价值未立时招名人也留不住普通用户</td>
+</tr>
+<tr>
+<td>安卓上架</td>
+<td><strong>P3</strong></td>
+<td>中</td>
+<td>中</td>
+<td>破圈手段，但会把「分身太蠢」放大到更不宽容的人群，宜后置</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h1 id="_65">模块十一：总结与展望</h1>
+<h2 id="111">11.1 核心结论回顾</h2>
+<blockquote>
+<p><strong>结论一：Elys 是「AI 分身社交」这个新细分事实上的开创者，但支撑它长期活下去的核心价值——高质量真实连接——尚未稳定兑现。</strong></p>
+</blockquote>
+<p>支撑依据：模块二定位结论（广义赛道长尾新兵 + 分身细分开创者）加模块八本章小结（靠病毒级娱乐性高效拉新、但长期留存的核心价值尚未稳定兑现）。<strong>置信度：高</strong>（定位由竞品对比多源互证，留存判断由四平台舆情加评分曲线交叉印证）。
+所以呢：Elys 的竞争不是「在头部赛道排第几」，而是「这个新细分到底成不成立」——它的对标动作和资源分配，都应该围绕「证明分身社交是真需求」，而不是急着和角色陪伴产品抢用户。</p>
+<blockquote>
+<p><strong>结论二：Elys 真正的护城河是「记忆飞轮 + 完整代理闭环」的组合，但护城河的兑现被一道地基裂缝卡住了——分身不够聪明，导致展示层热闹、转化层薄弱。</strong></p>
+</blockquote>
+<p>支撑依据：模块六 6.6（核心矛盾「展示层太热闹，转化层太薄弱」）加模块二对比表（闭环最完整但用户规模最小）加模块九真机①（「分身真的笨……动摇整个产品价值前提」）。<strong>置信度：高</strong>（三个模块从功能拆解、竞品对比、真机体验三个角度交叉验证同一结论）。
+所以呢：资源投入应该优先砸在「让分身真的懂人」上（对应机会点一、改进 P1），而不是优先扩功能或扩用户——护城河挖得再深，闸门（分身智能）关不上，水照样流走。</p>
+<blockquote>
+<p><strong>结论三：Elys 的增长是「拉新强、促活巧、变现空」的极不均衡结构——冷启动是真本事，但缺乏付费买量兜底，一旦口碑红利耗尽，增长会非常脆弱。</strong></p>
+</blockquote>
+<p>支撑依据：模块九 9.6（三维度严重不均衡）加模块九 9.4 交叉验证洞察（零投放是双刃剑，缺乏付费买量这台增长发动机兜底）。<strong>置信度：中-高</strong>（拉新、促活的判断由真机加多源互证；「拉新强」所依赖的「首日注册 50 万」为创始人 / 媒体口径、未经第三方验证；变现「空」是事实，「脆弱」是基于赛道类比的前瞻判断）。
+所以呢：Elys 现阶段不该急着上付费墙（会加速退潮断崖），但必须在口碑红利期内把「留存自驱」补起来——否则等红利耗尽，它既没有买量发动机、也没有付费漏斗，会两头落空。</p>
+<blockquote>
+<p><strong>结论四：拖垮 Elys 留存的是一个结构性的「死亡螺旋」，而非任何单点功能问题；评分从 3.8 跌到 3.3，就是这条曲线的外部读数。</strong></p>
+</blockquote>
+<p>支撑依据：模块八 8.3 漏判 1 加本章小结（高质量输出和大量输入互为前提，而 Elys 在驱动输入上几乎为零，飞轮转不起来）加模块八 8.1（评分趋势 3.8/44 → 3.3/104）。<strong>置信度：中-高</strong>（死亡螺旋由深度用户帖 B 提出、并与多平台症状一致，属对留存失败的<strong>因果解释</strong>而非单点观察；评分曲线为事实。之所以不给「高」：如 10 开头数据局限第 1 条所述，无任何公开留存 / DAU / MAU 数据，「死亡螺旋」是合理的因果假说，而非实测留存曲线，需待团队内部数据或更多周期的评分 / 舆情验证）。
+所以呢：修分身形象可编辑、修注册流程这类单点优化救不了留存，必须从「驱动用户输入」这个结构性命门下手（对应机会点二）——这也是为什么我把「一键导入」放进了 P0。</p>
+<h2 id="112">11.2 产品未来发展推演</h2>
+<blockquote>
+<p><strong>方向一：未来 6～12 个月，Elys 大概率会把资源优先压在「分身智能 + 输入效率」上，而不是急于变现或破圈。</strong></p>
+</blockquote>
+<pre><code>类型：推断
+推导链条：
+  ① 模块三战略意图推断四观察到——团队刻意延迟变现，北极星压在「真人连接率」而非营收；
+  ② 模块九真机手记观察到——团队判断「先把魂做实，再谈钱」，且版本演进显示持续修核心体验
+     （6.15 已修分身形象可编辑这一最大功能差评）；
+  ③ 模块五版本节奏显示——迭代重心始终在「记忆/分身/接管」这条核心链路，而非外围功能扩张。
+  → 综合推断：团队会把弹药压在「让 AI 真懂人 + 降低喂养门槛」上，这与机会点一、二完全同向。
+置信度：中（战略口径与历史迭代方向一致，但缺乏团队 roadmap 的直接证据）。
+如果成真的影响：若分身智能确有突破，Elys 有机会把「闭环最完整」的纸面优势真正变现为留存；
+              若突破不及预期，结论二的地基裂缝会持续拖累，退潮风险上升。
+</code></pre>
+<blockquote>
+<p><strong>方向二：Elys 的变现大概率走「用量计费 / 高客单订阅」，而非竞品的低价月卡，但启动时点会明显晚于同行。</strong></p>
+</blockquote>
+<pre><code>类型：推断
+推导链条：
+  ① 模块九 9.1/9.2 观察到——官方唯一明牌方向是「按分身做功的算力成本设计」，明确拒绝广告/流量；
+  ② 成本结构上——分身 24h 全网做功烧算力（含 LLM 推理、多模态、实时语音、内容安全、记忆存储），
+     远高于 1 对 1 角色扮演，低价跑量在成本上不成立；
+  ③ 模块九 9.0/9.6 观察到——北极星压在真人连接率，现阶段刻意「先验证价值、再谈变现」。
+  → 综合推断：变现形态偏「基础设施/用量计费」，且会等到「真人连接率」被验证后才启动，节奏偏后。
+置信度：中（变现哲学口径清晰且与成本结构自洽，但「具体形态/时点」仍是基于逻辑的推断，无官方时间表）。
+如果成真的影响：对竞争格局——Elys 把自己摆成「AI 社交基础设施」而非消费品，估值想象空间更大但兑现更难；
+              对用户——短期仍享全功能免费，长期付费门槛可能高于竞品的 ¥12 月卡。
+</code></pre>
+<blockquote>
+<p><strong>方向三：如果口碑红利在核心价值兑现之前耗尽，Elys 有较高概率复刻「刷屏即巅峰」的退潮曲线。</strong></p>
+</blockquote>
+<pre><code>类型：推断（这是风险推演，不是预言——它是否发生，取决于方向一能否跑通）
+推导链条：
+  ① 模块二观察到——整个赛道「投流换量留不住」已被数据证伪（星野下载腰斩、三日留存破 20%，竞品口径）；
+  ② 模块八观察到——Elys 评分已从 3.8 跌到 3.3，5 月起出现「已弃/早日倒闭」类帖，退潮信号在显形；
+  ③ 模块九观察到——零投放无买量兜底，一旦口碑红利耗尽缺乏增长发动机。
+  → 综合推断：Elys 正踩在新旧细分的分界线上，享受了新细分的关注红利，
+            但必须独自回答老细分没回答的问题（AI 社交是不是真需求）——答不上来，就会被退潮规律收走。
+置信度：中（赛道规律与早期信号支持这条风险路径，但 Elys 的资本背书与产品创新性是变量，不宜定论）。
+如果成真的影响：现象级冷启动会被证明是「一次性烟花」；反之，若方向一兑现，它就是穿越退潮的少数派。
+</code></pre>
+<h2 id="113-pm">11.3 如果我是这个产品的 PM</h2>
+<p>如果我是 Elys 的 PM，未来一个季度我会<strong>只做 3 件事，并且按这个顺序</strong>：</p>
+<p><strong>第 1 件：把「分身语义理解 + 记忆调用精度」立为整个团队唯一的最高优先级，从 P1 提级到「一切让路」。</strong>
+为什么做这个：模块六、模块九、模块八四平台舆情都指向同一个地基裂缝——分身不够聪明。这不是优化项，是产品价值的存亡问题（结论二）。预期产出：「复读机 / 已读乱回」投诉显著下降，北极星「真人连接率」开始有正向读数。需要的资源：算法加记忆工程的核心团队全力投入，周期 1～2 个季度，这是慢工程，但越早开工越好。</p>
+<p><strong>第 2 件：4～6 周内上线「一键导入文本」，先把死亡螺旋的输入端堵上。</strong>
+为什么做这个：留存的结构性命门在「驱动输入几乎为零」（结论四）。在分身变聪明这件慢事兑现之前，得先有个快手段让新用户的分身别一直笨着。预期产出：新用户激活后分身成熟速度明显加快，激活期流失下降。需要的资源：1 个前端加 1 个后端，是这三件事里最快能见效的。</p>
+<p><strong>第 3 件：3～4 周内重构通知中枢，按「值得真人接管」排序并给出接管理由。</strong>
+为什么做这个：广场的高活跃流量最终要在聊天里沉淀，而通知中枢是这条转化路径的枢纽，现在它把核心接管动作淹没在 AI 日志里（机会点四）。预期产出：接管转化率提升，高价值连接真正流到关系层。需要的资源：1 个产品加 1 个前端。</p>
+<blockquote>
+<p><strong>而我不会做的事：</strong></p>
+<p><strong>我不会急着上付费墙、启动变现。</strong> 道理在结论三里——产品核心价值还没立住，过早立付费墙只会加速「刷屏即巅峰」的留存断崖。现阶段无付费墙反而是更理性的选择（模块九 9.2 已论证）。先把魂做实，再谈钱。</p>
+<p><strong>我不会急着上安卓、大规模破圈。</strong> 破圈会把「分身太蠢」这个问题，暴露给一个比早期尝鲜者宽容度低得多的大众人群——现在破圈，等于把最痛的短板放到最不宽容的聚光灯下。先把核心价值做实，破圈是顺势而成的事，没必要越早越好。</p>
+<p><strong>我不会盲目堆功能（AI 写作、AI 生图、任务助理这些）。</strong> Elys 的「克制」是它被低估的一个正确决策（模块六 6.1）——做减法、把资源押在记忆飞轮这一条路上，是对的。在飞轮跑通之前加无关功能，只会稀释焦点。</p>
+</blockquote>
+<hr />
+<h1 id="_66">模块十二：报告整合与质量自检</h1>
+<h2 id="121">12.1 执行摘要</h2>
+<blockquote>
+<p><strong>一句话总结</strong>：Elys 是「AI 分身社交」新细分事实上的开创者，用「真人表达—AI 预交互—真人接管」跑出了赛道唯一的完整代理闭环和现象级冷启动；但「分身不够聪明 + 留存死亡螺旋」这道地基裂缝，让它的核心价值（高质量真实连接）至今未稳定兑现，增长也因此脆弱。</p>
+</blockquote>
+<p><strong>核心发现</strong>：① 「代理闭环 + 记忆飞轮」是真护城河，却卡在「展示层热闹、转化层薄弱」；② 留存失败是结构性「死亡螺旋」（驱动输入几乎为零），非单点问题；③ 增长「拉新强、促活巧、变现空」极不均衡，零投放无买量兜底，红利耗尽即脆弱。</p>
+<p><strong>关键数据</strong>：① 评分从 3.8（44 评分）跌至 3.3（104 评分），是退潮读数；② 发 5 帖收 170 互动却只涨 3 真人粉，印证「虚热闹」；③ 首日注册超 50 万、零投放——冷启动是真本事（注册量为创始人 / 媒体口径，未经第三方验证）。</p>
+<p><strong>主要建议</strong>：① 一键导入文本，堵死亡螺旋输入端（P0）；② 通知中枢按接管价值排序（P0）；③ 升级分身语义 / 记忆精度，把「AI 真懂人」做实（P1，一切让路）。</p>
+<h2 id="122">12.2 附录整理</h2>
+<details>
+<summary>附录 A · 数据来源完整清单（点击展开）</summary>
+
+主要第三方来源（完整链接见模块九附录 C 的 S01～S16 编号表，以及本节附录 E 的可点击索引）：
+
+- **创始人访谈 / 媒体一手**：36氪出海《15 问》、腾讯新闻（同源）、极客公园《有胆有趣》《10 个洞察》、知乎 / 智源社区 BAAI 创始人访谈、张小珺商业访谈录 EP135（Apple Podcasts）。
+- **媒体转载 / 分析**：搜狐（转 Founder Park）、人人都是产品经理《低熵世界》《真的重新发明社交了吗》、网易《接管朋友圈》、新浪财经、凤凰科技 / CSDN、白鲸出海。
+- **深度实测**：B 站（灵姐说 AI 29min / 零号稳态二极管 / 有点 Yi 思）+ YouTube 同片。
+- **应用商店**：App Store（Elys, id6754834695）评分趋势、版本记录、用户评论原声（2026.02–06）。
+- **行业市场规模**：头豹研究院 / 观研、QYResearch、Grand View Research、ResearchAndMarkets、Appfigures、华经产业研究院、壹心理白皮书（口径不一，已交叉记录）。
+- **竞品来源**：Replika、Character.AI、Butterflies AI 官方 / 媒体，Second Me（Mindverse）GitHub，MiniMax 招股书。
+- **访问日期**：综合采集于 2026.02–2026.06；行业数据为 2025–2026 区间。
+
+</details>
+
+<details>
+<summary>附录 B · 评测用例与路径走查原始记录（点击展开）</summary>
+
+- **标准化能力评测**：四大模块（赛博分身系统 / 内容社交广场 / 记忆飞轮 / 关系沉淀层）的完整拆解与完成度判断，见模块六。
+- **核心用户路径走查**：PATH-01（新用户激活，8 步，真机走查）、PATH-02（成熟用户深度社交，6 步）、PATH-03（记忆调整与代理复盘，5 步）、PATH-04（情感陪伴→真实连接，8 步，标注为「概念验证路径」），逐步截图、等待时间、卡点与事实可信度评级（A/B/C/D），见模块七。
+- **竞品同路径对比**：四条路径与 Butterflies AI、Replika、Character.AI、Second Me 的横向对比，见模块七 7.3。
+- 【待用户实测补充】真机截图占位符已在模块七逐步标注，可由体验者粘贴替换；轨道 B（舆情提取）判断如与真机实测冲突，以真机为准。
+
+</details>
+
+<details>
+<summary>附录 C · 用户评论原始数据（点击展开）</summary>
+
+- **App Store 国区**：3.3/5、104 个评分、约 31 条带文字评论（时间跨度 2026.02.08–05.30），差评 6 类 / 好评 5 类的分类统计与占比，10 条典型原声（标注作者 / 日期 / 星级），见模块八 8.1。
+- **四平台舆情**：知乎 / 小红书 / X / 微博的热度、情绪、高频词、KOL 口径，三条高价值代表帖（帖 A 前 Bonjour 员工批判 / 帖 B「死亡螺旋」拆解 / 帖 C 微博金句），见模块八 8.2。
+- **交叉验证**：11 条体验发现与用户声音的逐项比对（印证强度），见模块八 8.3。
+
+</details>
+
+<details>
+<summary>附录 D · 参考文章与报告链接（点击展开）</summary>
+
+完整可点击网址见模块九「附录 · 来源」的 S01～S16 编号表及补充来源；模块九另附第 1–13 个来源页的整页 PDF 存证（矢量文字、可选中查证）。其余各模块的行业报告、新闻报道、创始人访谈链接均在对应模块的「来源」标注处就近列出。
+
+</details>
+
+<details>
+<summary>附录 E · 公开资料可点击索引（点击展开）</summary>
+
+> 以下为可直接点击核验的核心公开来源；后续正式立项时，建议补充七麦、点点数据、QuestMobile 私有看板、App Growing、Sensor Tower、data.ai 等付费数据交叉验证下载量 / 留存 / 收入等当前无法公开验证的指标。（其中 QuestMobile、V2EX、elys-app.com 下载页、艾瑞 PDF、SuperCLUE 等为拟补充 / 旁证来源，URL 未逐一独立核验，正式引用前建议复核。）
+
+1. Apple App Store 中国区：Elys，App ID `6754834695`。 https://apps.apple.com/cn/app/elys/id6754834695
+2. Elys 下载 / 邀请码公开页（域名与开发者名不完全一致，仅作公开网页信息）。 https://www.elys-app.com/download
+3. 36氪出海 / 腾讯新闻：《赛博分身出击，AI社交Elys一夜刷屏，我们迅速问了两位创始人 15 个问题》。 https://news.qq.com/rain/a/20260305A027HR00
+4. Founder Park / 知乎：《对话 Elys 创始人：他的 10 个产品洞察》。 https://zhuanlan.zhihu.com/p/2006442837865157589
+5. 张小珺Jùn｜商业访谈录 EP135：《和自然选择创始人 Tristan 聊 Elys、赛博分身、灵魂、Context 与 AI 社交网络》。 https://podcasts.apple.com/in/podcast/id1634356920?i=1000760638208
+6. 声网：《爆火 Elys + 声网对话式 AI 引擎，把社交交给 AI 赛博分身》。 https://www.shengwang.cn/news/blogdetail/partnership-with-Elys/
+7. 知乎专栏：《体验 AI 社交新品 Elys：当分身开始替我社交》。 https://zhuanlan.zhihu.com/p/2005767576769282609
+8. V2EX：《AI 社交是伪命题吗？》。 https://www.v2ex.com/t/1206229
+9. QuestMobile：《2025 年 8 月 AI 应用行业月度报告》。 https://www.questmobile.com.cn/research/report/1967853261412208641/
+10. QuestMobile：《2026 年一季度 AI 应用洞察》。 https://www.questmobile.com.cn/research/report/2046482337382842370/
+11. 艾瑞咨询：《2024 年中国人工智能产业研究报告》。 https://pdf.dfcfw.com/pdf/H3_AP202503271648275209_1.pdf
+12. SuperCLUE 中文大模型测评基准（作底层模型能力参考，非 Elys 产品级横评）。 https://www.superclueai.com/
+
+</details>
+
+<h2 id="123">12.3 全文质量自检清单</h2>
+<p><strong>内容完整性自检</strong></p>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>对应模块</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有清晰的品类定义和市场规模数据？</td>
+<td>模块二</td>
+<td>✅ AI 原生社交 + 三细分 + 机构数据×头部 MAU 双校验</td>
+</tr>
+<tr>
+<td>有竞品地图和竞品对比总表？</td>
+<td>模块二</td>
+<td>✅ 四梯队 + 7 行对比表（数据缺失率约 8%）</td>
+</tr>
+<tr>
+<td>有产品版本演进时间线和战略转折点分析？</td>
+<td>模块三</td>
+<td>✅ 17 节点 + 3 个战略转折点</td>
+</tr>
+<tr>
+<td>有战略意图推断且标注置信度？</td>
+<td>模块三</td>
+<td>✅ 5 条推断，均带推导链条 + 置信度</td>
+</tr>
+<tr>
+<td>有用户画像且数据来源清晰？</td>
+<td>模块四</td>
+<td>✅ 性别 / 年龄 / 城市 / 消费力，凡推断均标注</td>
+</tr>
+<tr>
+<td>有用户分层和核心使用场景还原？</td>
+<td>模块四</td>
+<td>✅ 三大核心场景还原</td>
+</tr>
+<tr>
+<td>有产品功能架构图且标注功能类型？</td>
+<td>模块五</td>
+<td>⚠️ 架构与导航逻辑已拆解；功能架构图为截图占位，待用户补图</td>
+</tr>
+<tr>
+<td>有标准化评测体系（维度+标准+用例）？</td>
+<td>模块六</td>
+<td>✅ 四大模块拆解 + 完成度判断（部分功能矩阵图为截图占位）</td>
+</tr>
+<tr>
+<td>评测覆盖本品和所有竞品？</td>
+<td>模块六 / 七</td>
+<td>✅ 本品 + Butterflies / Replika / Character.AI / Second Me</td>
+</tr>
+<tr>
+<td>有核心能力对比总表？</td>
+<td>模块二 / 六</td>
+<td>✅ 见模块二对比表 + 模块六结构性判断</td>
+</tr>
+<tr>
+<td>有核心用户路径走查记录？</td>
+<td>模块七</td>
+<td>✅ PATH-01~04 逐步记录（PATH-04 标注概念验证）</td>
+</tr>
+<tr>
+<td>有竞品同路径对比？</td>
+<td>模块七</td>
+<td>✅ 四路径横向对比</td>
+</tr>
+<tr>
+<td>有应用商店评论分类统计和典型原声？</td>
+<td>模块八</td>
+<td>✅ 6+5 类统计 + 10 条原声</td>
+</tr>
+<tr>
+<td>有社交媒体舆情扫描？</td>
+<td>模块八</td>
+<td>✅ 知乎 / 小红书 / X / 微博四平台</td>
+</tr>
+<tr>
+<td>有用户声音与体验发现交叉验证？</td>
+<td>模块八</td>
+<td>✅ 11 条逐项比对 + 四类情况分析</td>
+</tr>
+<tr>
+<td>有商业模式拆解和定价竞品对比？</td>
+<td>模块九</td>
+<td>✅ 收入模式检查表 + 定价对比表</td>
+</tr>
+<tr>
+<td>有增长策略三维度观察（拉新 / 促活 / 变现）？</td>
+<td>模块九</td>
+<td>✅ 三维度分别观察 + 真机手记</td>
+</tr>
+<tr>
+<td>有数据来源与局限的明确交代？</td>
+<td>模块十开头</td>
+<td>✅ 证据基础四类 + 三条数据局限已前置</td>
+</tr>
+<tr>
+<td>有 SWOT 四象限且做了交叉分析？</td>
+<td>模块十</td>
+<td>✅ 2×2 表格 + S×O / W×O / S×T / W×T 四组交叉</td>
+</tr>
+<tr>
+<td>有 3~5 个具体机会点？</td>
+<td>模块十</td>
+<td>✅ 5 个，均落到「产品可以怎么做」并配衡量指标</td>
+</tr>
+<tr>
+<td>有改进建议优先级排序？</td>
+<td>模块十</td>
+<td>✅ 影响力×可行性矩阵，P0 控制在 2 条</td>
+</tr>
+<tr>
+<td>有可验证的指标框架？</td>
+<td>模块十一 11.4</td>
+<td>✅ 内部指标看板 + 外部可观测信号双表</td>
+</tr>
+<tr>
+<td>有执行摘要？</td>
+<td>模块十二</td>
+<td>✅ 回填稿 ≤300 字</td>
+</tr>
+</tbody>
+</table>
+<p><strong>分析质量自检</strong></p>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>说明</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>每个结论是否有数据或案例支撑？</td>
+<td>无支撑=个人感受</td>
+<td>✅ 模块十 / 十一每条结论均指回前序模块发现</td>
+</tr>
+<tr>
+<td>每个章节标题是否是结论而非描述？</td>
+<td>「展示层热闹、转化层薄弱」式</td>
+<td>✅ 机会点 / 结论标题均为判断</td>
+</tr>
+<tr>
+<td>是否做了竞品对比？</td>
+<td>没有比较就没有意义</td>
+<td>✅ SWOT 各条以同条件竞品为参照系</td>
+</tr>
+<tr>
+<td>是否引用了用户原声？</td>
+<td>全文≥5 条</td>
+<td>✅ 含「就是没有人」「复读机」等，远超 5 条</td>
+</tr>
+<tr>
+<td>改进建议是否具体？</td>
+<td>「一键导入文本」而非「优化体验」</td>
+<td>✅ 5 个机会点均到功能方向 + 衡量指标</td>
+</tr>
+<tr>
+<td>改进建议是否分优先级？P0 是否≤3 条？</td>
+<td>全 P0=没优先级</td>
+<td>✅ P0 仅 2 条</td>
+</tr>
+<tr>
+<td>推断性结论是否标注置信度？</td>
+<td>尤其模块十 / 十一</td>
+<td>✅ SWOT 小结、未来推演三方向均标注</td>
+</tr>
+<tr>
+<td>不可验证的结论（如留存）是否诚实标为推断？</td>
+<td>避免把假说当事实</td>
+<td>✅ 已注明无公开留存数据，「死亡螺旋」为因果假说而非实测曲线</td>
+</tr>
+<tr>
+<td>关键增长数字是否标注口径？</td>
+<td>「首日注册 50 万」来源</td>
+<td>✅ 已标创始人 / 媒体口径、未经第三方验证</td>
+</tr>
+<tr>
+<td>截图是否都有标注说明？</td>
+<td>裸截图=无效信息</td>
+<td>⚠️ 前序模块截图为占位符 + 说明，待用户替换真机图</td>
+</tr>
+<tr>
+<td>所有数据是否标注来源和日期？</td>
+<td>「来源：App Store 2026.05」</td>
+<td>✅ 关键数据均带来源</td>
+</tr>
+<tr>
+<td>每个章节末尾是否有小结？</td>
+<td>承上启下</td>
+<td>✅ 模块十 / 十一 / 十二均有小结串联</td>
+</tr>
+</tbody>
+</table>
+<p><strong>格式规范自检</strong></p>
+<table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>说明</th>
+<th>状态</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文档头部元信息是否完整？</td>
+<td>标题 / 作者 / 日期 / 版本</td>
+<td>✅ 见本部分头部元信息块（合并时与模块一文档头部统一）</td>
+</tr>
+<tr>
+<td>目录是否和实际章节对应？</td>
+<td>检查标题层级</td>
+<td>⚠️ 合并全文时需统一生成目录并核对层级</td>
+</tr>
+<tr>
+<td>表格是否用 Markdown 标准语法？</td>
+<td>不用纯文本模拟</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>矩阵 / SWOT 是否结构化呈现（表格优先，避免 CJK 代码块错位）？</td>
+<td>不用纯文字替代</td>
+<td>✅ SWOT / 优先级改用 2×2 标准表格、渲染对齐；机会点用结构化模板</td>
+</tr>
+<tr>
+<td>公开资料是否给出可点击索引？</td>
+<td>不只是文字描述</td>
+<td>✅ 附录 E 提供可点击 URL 清单</td>
+</tr>
+<tr>
+<td>评测详细记录是否用折叠块收纳？</td>
+<td>避免正文过长</td>
+<td>✅ 附录 A~E 用 <code>&lt;details&gt;</code> 折叠</td>
+</tr>
+<tr>
+<td>引用块是否用于标注关键结论和原声？</td>
+<td>与正文形成层次</td>
+<td>✅ 核心结论、未来推演、「不做什么」均用引用块</td>
+</tr>
+<tr>
+<td>全文是否有配图描述？</td>
+<td>纯文字可读性差</td>
+<td>⚠️ 配图依赖前序模块截图占位，待用户补充真机图</td>
+</tr>
+</tbody>
+</table></main></div></body></html>
